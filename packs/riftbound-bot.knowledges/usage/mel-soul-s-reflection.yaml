@@ -1,0 +1,76 @@
+legend: Mel, Soul's Reflection
+decks: 2
+cards:
+- card: Applied Researchers
+  share: 100
+  copies: 3.0
+- card: Dredge Up
+  share: 100
+  copies: 3.0
+- card: Gust
+  share: 100
+  copies: 2.0
+- card: Hwei, Brooding Painter
+  share: 100
+  copies: 3.0
+- card: Mel, Defiant Soul
+  share: 100
+  copies: 1.0
+- card: Rebuttal
+  share: 100
+  copies: 3.0
+- card: Ride the Wind
+  share: 100
+  copies: 2.5
+- card: Shock Blast
+  share: 100
+  copies: 3.0
+- card: Singularity
+  share: 100
+  copies: 1.5
+- card: Star-Crossed
+  share: 100
+  copies: 1.5
+- card: Stupefy
+  share: 100
+  copies: 3.0
+- card: Tideturner
+  share: 100
+  copies: 3.0
+- card: Up from the Deep
+  share: 100
+  copies: 2.5
+- card: Baron Nashor
+  share: 50
+  copies: 1.0
+- card: Fizz, Trickster
+  share: 50
+  copies: 1.0
+- card: Flash
+  share: 50
+  copies: 2.0
+- card: Patched Porobot
+  share: 50
+  copies: 2.0
+- card: Ravenbloom Student
+  share: 50
+  copies: 3.0
+- card: Smoke Screen
+  share: 50
+  copies: 1.0
+- card: Switcheroo
+  share: 50
+  copies: 1.0
+- card: Time Warp
+  share: 50
+  copies: 2.0
+- card: Traveling Merchant
+  share: 50
+  copies: 3.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 5.0
+- card: Mind Rune
+  share: 100
+  copies: 7.0

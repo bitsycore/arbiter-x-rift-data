@@ -1,0 +1,53 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 3
+# placement: Top 16
+# note: re-checked against the 2026-11-23 ban list
+
+Legend
+1 Kennen, Heart of the Tempest (VEN-155/246)
+
+Champion
+1 Kennen, Storm of Shuriken (VEN-113/246)
+
+Main Deck
+2 Bedeviling Stranger (RAD-107/167)
+2 Fizz, Trickster (SFD-140/221)
+2 Reckless Innovator (RAD-105/167)
+3 Tail-Cloaked Matriarch (VEN-104/246)
+1 Tideturner (OGN-199/298)
+3 Tornado Warrior (VEN-99/246)
+3 Traveling Merchant (OGN-185/298)
+3 Trifarian Captain (RAD-129/167)
+2 Gust (OGN-169/298)
+1 Hard Bargain (SFD-136/221)
+3 Lightning Rush (VEN-156/246)
+2 Ride The Wind (OGN-173/298)
+1 Salvage (OGN-224/298)
+2 Star-Crossed (UNL-128/219)
+2 Switcheroo (SFD-145/221)
+1 Edge of Night (SFD-139/221)
+2 Last Rites (SFD-150/221)
+3 Seal of Discord (OGN-204/298)
+1 The Good Stuff (RAD-106/167)
+
+Battlefields
+1 Minefield (SFD-212/221)
+1 Ruined Monastery (RAD-166/167)
+1 Zaun Warrens (OGN-298/298)
+
+Rune Pool
+9 Chaos Rune (OGN-166/298)
+3 Order Rune (OGN-214/298)
+
+Sideboard
+1 Abandon (UNL-131/219)
+1 An Offer You Can't Refuse (RAD-101/167)
+1 Burn Away (RAD-124/167)
+2 Decree of Unity (VEN-131/246)
+1 Existential Dread (UNL-134/219)
+1 Ravenbloom Prefect (VEN-102/246)
+1 Rebuke (OGN-172/298)
+2 Vex, Apathetic (UNL-150/219)

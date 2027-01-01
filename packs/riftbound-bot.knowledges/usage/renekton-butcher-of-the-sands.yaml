@@ -1,0 +1,76 @@
+legend: Renekton, Butcher of the Sands
+decks: 2
+cards:
+- card: Ferrous Forerunner
+  share: 100
+  copies: 1.0
+- card: First Mate
+  share: 100
+  copies: 3.0
+- card: Inferna
+  share: 100
+  copies: 3.0
+- card: Irresistible Faefolk
+  share: 100
+  copies: 2.5
+- card: Kai'Sa, Survivor
+  share: 100
+  copies: 3.0
+- card: Kinkou Initiate
+  share: 100
+  copies: 2.5
+- card: Nidalee, Cat Form
+  share: 100
+  copies: 3.0
+- card: Noxus Hopeful
+  share: 100
+  copies: 3.0
+- card: Pit Rookie
+  share: 100
+  copies: 3.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Rampage
+  share: 100
+  copies: 2.0
+- card: Renekton, Rage Fueled
+  share: 100
+  copies: 1.0
+- card: Rengar, Trophy Hunter
+  share: 100
+  copies: 3.0
+- card: Sabotage
+  share: 100
+  copies: 2.0
+- card: Cleave
+  share: 50
+  copies: 1.0
+- card: Darius, Trifarian
+  share: 50
+  copies: 1.0
+- card: Falling Star
+  share: 50
+  copies: 1.0
+- card: Graves, Blasting Through
+  share: 50
+  copies: 1.0
+- card: Onslaught
+  share: 50
+  copies: 1.0
+- card: Seal of Rage
+  share: 50
+  copies: 1.0
+- card: Seal of Strength
+  share: 50
+  copies: 3.0
+- card: Tools of Empire
+  share: 50
+  copies: 1.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 7.0
+- card: Fury Rune
+  share: 100
+  copies: 5.0

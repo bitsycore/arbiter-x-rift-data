@@ -1,0 +1,48 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/#mazzo-4bd3e10e
+# also: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-13/
+# event or product: Budapest Showdown 2026 - Main event (545 players, TopDeck.gg; tournament data courtesy of TopDeck.gg)
+# date: 2026-11-28/29
+# level: 3
+# placement: 13th (Top 16)
+# note: legal under the 2026-11-23 Standard ban list
+
+Legend
+1 Riven, The Exile
+
+Champion
+1 Riven, Deserter
+
+Main Deck
+3 Astral Heron
+3 Bedeviling Stranger
+3 Reckless Innovator
+3 Tideturner
+3 Traveling Merchant
+3 Vex, Apathetic
+3 Ziggs, Explosive
+2 Back Off
+2 Battle Preparations
+2 Defy
+3 Discipline
+2 Rebuke
+1 Switcheroo
+3 Blade of the Exile
+3 The Good Stuff
+
+Battlefields
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Rakelstake
+
+Rune Pool
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard
+1 Blitzcrank, Impassive
+1 Defy
+2 Disarming Rake
+2 Gust
+2 Hush
+1 Not So Fast
+1 Switcheroo

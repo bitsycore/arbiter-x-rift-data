@@ -1,0 +1,969 @@
+[
+	{
+		"card": "unl-205-219",
+		"me": {"battlefield": "unl-205-219", "at_first": ["ogn-219-298", "ogn-049-298"], "base": ["ogn-175-298"], "hand": ["ven-049-166"]},
+		"held": ["me", null],
+		"steps": ["{ven-049-166}", "Use it", "{ogn-219-298}"],
+		"log": ["+1 Might"],
+		"never": ["{ogn-175-298}"],
+		"might": {"ogn-219-298": 5}
+	},
+	{
+		"card": "unl-205-219",
+		"name": "{unl-205-219}: their spell",
+		"me": {"battlefield": "unl-205-219", "hand": []},
+		"them": {"at_first": ["ogn-219-298"], "hand": ["ven-049-166"]},
+		"held": ["them", null],
+		"they_start": true,
+		"steps": ["them: {ven-049-166}", "them: Use it"],
+		"log": ["{ven-049-166}", "{ogn-219-298} & +1 Might"],
+		"never": ["Use it"]
+	},
+	{
+		"card": "unl-206-219",
+		"me": {"battlefield": "unl-206-219", "at_first": ["ogn-175-298"]},
+		"them": {"base": ["ogn-142-298"]},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1", "Recycle Fury + Chaos + Chaos", "look"],
+		"log": ["{ogn-175-298} [yours] & healed", "{ogn-175-298} [yours] is recalled"]
+	},
+	{
+		"card": "unl-206-219",
+		"name": "{unl-206-219}: not paid",
+		"me": {"battlefield": "unl-206-219", "at_first": ["ogn-175-298"]},
+		"them": {"base": ["ogn-142-298"]},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1", "Let it die"],
+		"log": ["{ogn-175-298} [yours] dies"]
+	},
+	{
+		"card": "ogn-275-298",
+		"me": {"battlefield": "ogn-275-298", "at_first": ["ogn-171-298"]},
+		"held": ["me", null],
+		"steps": ["menu: {ogn-275-298}"],
+		"log": ["Recruit"],
+		"points": [1, 0]
+	},
+	{
+		"card": "unl-207-219",
+		"me": {"battlefield": "unl-207-219", "at_first": ["ogn-219-298"]},
+		"them": {"at_second": ["ogn-175-298"], "base": ["ogn-049-298"]},
+		"held": ["me", "them"],
+		"steps": ["Use it", "{ogn-175-298}"],
+		"log": ["{ogn-175-298} & base"],
+		"never": ["{ogn-049-298}"],
+		"points": [1, 0]
+	},
+	{
+		"card": "ogn-277-298",
+		"me": {"battlefield": "ogn-277-298", "at_first": ["ogn-219-298", "ogn-049-298"]},
+		"held": ["me", null],
+		"steps": ["Move units → your base"],
+		"might": {"ogn-219-298": 5, "ogn-049-298": 5}
+	},
+	{
+		"card": "rad-157-167",
+		"me": {"battlefield": "rad-157-167", "at_first": ["ogn-219-298"], "hand": ["unl-042-219"]},
+		"held": ["me", null],
+		"steps": ["Hide {unl-042-219}"],
+		"log": ["hide a card", "Gold"]
+	},
+	{
+		"card": "ogn-278-298",
+		"me": {"battlefield": "ogn-278-298", "legend": "rad-149-167", "hand": ["ogn-168-298", "rad-100-167"], "at_first": ["ogn-219-298"], "deck": ["rad-041-167", "ogn-197-298"]},
+		"held": ["me", null],
+		"steps": ["Hide {ogn-168-298}", "Hide {rad-100-167}", "look", "End turn"],
+		"log": ["You hide a card", "You hide a card", "Turn 3", "You draw {ogn-197-298}"],
+		"never": ["Hide Teemo"]
+	},
+	{
+		"card": "ogn-278-298",
+		"name": "{ogn-278-298}: another battlefield",
+		"me": {"battlefield": "ogn-276-298", "legend": "rad-149-167", "hand": ["ogn-168-298"], "at_first": ["ogn-219-298"], "deck": ["rad-041-167", "ogn-197-298"]},
+		"held": ["me", null],
+		"steps": ["Hide {ogn-168-298}", "End turn"],
+		"log": ["You hide a card", "Turn 3", "You draw {ogn-197-298}"],
+		"never": ["Hide Teemo"]
+	},
+	{
+		"card": "unl-208-219",
+		"me": {"battlefield": "unl-208-219", "at_first": ["ogn-274-298"]},
+		"them": {"base": ["ogn-175-298"]},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1"],
+		"log": ["{ogn-175-298} [theirs] takes 4 damage"]
+	},
+	{
+		"card": "unl-208-219",
+		"name": "{unl-208-219}: a unit without Temporary",
+		"me": {"battlefield": "unl-208-219", "at_first": ["ogn-175-298"]},
+		"them": {"base": ["ogn-175-298"]},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1"],
+		"log": ["{ogn-175-298} [yours] dies"]
+	},
+	{
+		"card": "rad-159-167",
+		"me": {"battlefield": "rad-159-167", "legend": "ogn-253-298", "hand": ["ogs-003-024", "ven-010-166"], "at_first": ["ogn-171-298", "ogn-139-298"]},
+		"held": ["me", null],
+		"steps": ["Cast {ogs-003-024} @ {ogn-171-298}", "Cast {ven-010-166}", "{ogn-139-298}"],
+		"log": ["{ogn-171-298} [yours] dies", "You play a Recruit", "{ogn-139-298} [yours] dies"]
+	},
+	{
+		"card": "rad-159-167",
+		"name": "{rad-159-167}: a token first",
+		"me": {"battlefield": "rad-159-167", "legend": "ven-139-166", "hand": ["unl-033-219", "ogs-003-024", "ven-010-166"], "at_first": ["ogn-171-298"]},
+		"held": ["me", null],
+		"steps": ["Play {unl-033-219} @ {rad-159-167}", "Cast {ogs-003-024} @ Bird", "Cast {ven-010-166} @ {ogn-171-298}"],
+		"log": ["Bird [yours] dies", "{ogn-171-298} [yours] dies", "{rad-159-167} & triggers", "You play a Recruit"]
+	},
+	{
+		"card": "rad-159-167",
+		"name": "{rad-159-167}: both players",
+		"me": {"battlefield": "rad-159-167", "base": ["ogn-175-298"]},
+		"them": {"at_first": ["ogn-175-298"]},
+		"held": ["them", null],
+		"steps": ["Move units → BF1"],
+		"log": ["{ogn-175-298} & dies", "You play a Recruit"]
+	},
+	{
+		"card": "rad-160-167",
+		"me": {"battlefield": "rad-160-167", "at_first": ["ogn-219-298"], "runes": 12},
+		"held": ["me", null],
+		"steps": ["menu: {rad-160-167}"],
+		"log": ["{rad-160-167}"],
+		"points": [2, 0]
+	},
+	{
+		"card": "rad-160-167",
+		"name": "{rad-160-167}: a rune left",
+		"me": {"battlefield": "rad-160-167", "at_first": ["ogn-219-298"], "runes": 11},
+		"held": ["me", null],
+		"steps": ["menu: {rad-160-167}"],
+		"points": [1, 0]
+	},
+	{
+		"card": "ven-157-166",
+		"me": {"battlefield": "ven-157-166", "legend": "unl-187-219", "hand": ["sfd-188-221"], "deck": ["ogn-219-298", "sfd-094-221", "ogn-088-298"], "runes": 10},
+		"steps": ["{sfd-188-221}", "{sfd-094-221}", "{ven-157-166}"],
+		"log": ["{sfd-094-221} & {ven-157-166}"]
+	},
+	{
+		"card": "ven-157-166",
+		"name": "{ven-157-166}: from your hand",
+		"me": {"battlefield": "ven-157-166", "legend": "unl-187-219", "hand": ["sfd-094-221"], "runes": 12},
+		"steps": ["Play {sfd-094-221} @ {ven-157-166}"],
+		"log": ["You play {sfd-094-221} → BF1 {ven-157-166}"],
+		"asks": ["and 2 Power"]
+	},
+	{
+		"card": "ven-157-166",
+		"name": "{ven-157-166}: not a Dragon",
+		"me": {"battlefield": "ven-157-166", "legend": "unl-187-219", "hand": ["sfd-188-221"], "deck": ["ogn-219-298", "ogn-088-298", "ogn-049-298"], "runes": 10},
+		"steps": ["{sfd-188-221}", "{ogn-088-298}"],
+		"never": ["Roost"]
+	},
+	{
+		"card": "ven-157-166",
+		"name": "{ven-157-166}: theirs",
+		"me": {"battlefield": "ven-157-166"},
+		"them": {"hand": ["sfd-094-221", "ogn-088-298"], "runes": 12},
+		"they_start": true,
+		"steps": ["them: {sfd-094-221}", "them: {ven-157-166}"],
+		"log": ["{sfd-094-221} & {ven-157-166}"]
+	},
+	{
+		"card": "rad-161-167",
+		"name": "{rad-161-167}: a unit that joins",
+		"me": {"legend": "ogn-253-298", "battlefield": "rad-161-167", "hand": ["unl-002-219"], "at_first": ["ogn-175-298", "ogn-171-298"]},
+		"them": {"base": ["ogn-142-298"], "legend": "ogs-021-024"},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1", "Target → {ogn-175-298}", "Play {unl-002-219}"],
+		"log": ["{rad-161-167}'s ability triggers", "You play {unl-002-219}"]
+	},
+	{
+		"card": "unl-209-219",
+		"me": {"battlefield": "unl-209-219", "at_first": ["ogn-219-298"], "base": ["ogn-049-298"], "deck": ["rad-041-167"]},
+		"held": ["me", null],
+		"steps": ["Kill a friendly unit here"],
+		"log": ["{ogn-219-298} & dies", "draw {rad-041-167}"],
+		"never": ["{ogn-049-298}"],
+		"points": [0, 0]
+	},
+	{
+		"card": "unl-209-219",
+		"name": "{unl-209-219}: not used",
+		"me": {"battlefield": "unl-209-219", "at_first": ["ogn-219-298"]},
+		"held": ["me", null],
+		"steps": ["Don't use it"],
+		"might": {"ogn-219-298": 4},
+		"points": [1, 0]
+	},
+	{
+		"card": "rad-162-167",
+		"me": {"battlefield": "rad-162-167", "legend": "ogs-023-024", "base": ["ogn-049-298"], "hand": ["ogn-219-298", "ogn-215-298"], "runes": 12},
+		"steps": ["Move units → BF1", "{ogn-219-298}", "ccelerate", "{ogn-215-298}", "Move units → BF1"],
+		"log": ["conquer", "play {ogn-219-298}", "play {ogn-215-298}", "move {ogn-219-298}"]
+	},
+	{
+		"card": "unl-210-219",
+		"me": {"battlefield": "unl-210-219", "at_first": ["ogn-049-298"]},
+		"them": {"base": ["ogn-219-298"]},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1"],
+		"log": ["{ogn-219-298} [theirs] takes 3 damage", "{ogn-049-298} [yours] dies"],
+		"might": {"ogn-219-298": 4}
+	},
+	{
+		"card": "unl-210-219",
+		"name": "{unl-210-219}: theirs, and you attack alone",
+		"me": {"battlefield": "unl-210-219", "base": ["ogn-175-298"]},
+		"them": {"at_first": ["ogn-219-298"]},
+		"held": ["them", null],
+		"steps": ["Move units → BF1"],
+		"log": ["{ogn-219-298} [theirs] takes 3 damage", "{ogn-219-298} [theirs] dies"],
+		"might": {"ogn-175-298": 3},
+		"points": [1, 0]
+	},
+	{
+		"card": "unl-210-219",
+		"name": "{unl-210-219}: two units",
+		"me": {"battlefield": "unl-210-219", "at_first": ["ogn-219-298", "ogn-139-298"]},
+		"them": {"base": ["ogn-049-298"]},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1"],
+		"log": ["{ogn-049-298} [theirs] takes 5 damage", "{ogn-049-298} [theirs] dies"]
+	},
+	{
+		"card": "sfd-208-221",
+		"me": {"battlefield": "sfd-208-221", "legend": "ogs-023-024", "at_first": ["ogn-219-298"], "base": ["sfd-161-221"]},
+		"held": ["me", null],
+		"steps": ["menu: {ogs-023-024}", "Use {ogs-023-024}", "{ogn-219-298}"],
+		"log": ["attached"],
+		"might": {"ogn-219-298": 7}
+	},
+	{
+		"card": "sfd-208-221",
+		"name": "{sfd-208-221}: not controlled",
+		"me": {"battlefield": "sfd-208-221", "legend": "ogs-023-024", "base": ["sfd-161-221", "ogn-219-298"]},
+		"steps": ["menu: {ogs-023-024}"],
+		"never": ["Use Garen"]
+	},
+	{
+		"card": "unl-211-219",
+		"me": {"battlefield": "unl-211-219", "legend": "ogs-023-024", "at_first": ["ogn-219-298"], "hand": ["ogn-138-298"], "deck": ["rad-041-167", "ogn-088-298", "ogn-049-298"]},
+		"held": ["me", null],
+		"steps": ["{ogn-138-298}", "Recycle it"],
+		"log": ["{ogn-138-298}", "recycle {ogn-049-298}"]
+	},
+	{
+		"card": "unl-211-219",
+		"name": "{unl-211-219}: a cheaper spell",
+		"me": {"battlefield": "unl-211-219", "legend": "ogs-023-024", "at_first": ["ogn-219-298"], "hand": ["ogn-134-298"]},
+		"held": ["me", null],
+		"steps": ["{ogn-134-298}"],
+		"never": ["Recycle it"]
+	},
+	{
+		"card": "sfd-209-221",
+		"me": {"battlefield": "sfd-209-221", "at_first": ["ogn-219-298"]},
+		"held": ["me", null],
+		"steps": ["End turn"],
+		"points": [0, 0]
+	},
+	{
+		"card": "sfd-209-221",
+		"name": "{sfd-209-221}: a conquer",
+		"me": {"battlefield": "sfd-209-221", "base": ["ogn-219-298"]},
+		"steps": ["Move units → BF1"],
+		"log": ["You take BF1"],
+		"points": [0, 0]
+	},
+	{
+		"card": "sfd-209-221",
+		"name": "{sfd-209-221}: the third turn",
+		"me": {"battlefield": "sfd-209-221", "at_first": ["ogn-219-298"]},
+		"held": ["me", null],
+		"steps": ["End turn", "End turn"],
+		"log": ["Turn 5", "holding"],
+		"points": [1, 0]
+	},
+	{
+		"card": "unl-212-219",
+		"me": {"battlefield": "unl-212-219", "at_first": ["ogn-219-298", "ogn-139-298"], "base": ["ogn-171-298"]},
+		"held": ["me", null],
+		"steps": ["End turn"],
+		"log": ["{ogn-219-298} [yours] takes 1 damage", "{ogn-139-298} [yours] dies", "for holding", "Turn 2", "{ogn-219-298} [yours] takes 1 damage", "Turn 3", "{ogn-219-298} [yours] takes 1 damage"],
+		"points": [2, 0]
+	},
+	{
+		"card": "unl-212-219",
+		"name": "{unl-212-219}: before scoring",
+		"me": {"battlefield": "unl-212-219", "at_first": ["ogn-139-298"]},
+		"held": ["me", null],
+		"steps": ["look"],
+		"log": ["{ogn-139-298} [yours] dies"],
+		"points": [0, 0]
+	},
+	{
+		"card": "unl-213-219",
+		"me": {"battlefield": "unl-213-219", "at_first": ["ogn-219-298"], "base": ["ogn-049-298"]},
+		"held": ["me", null],
+		"steps": ["menu: {ogn-219-298}", "Use {ogn-219-298}"],
+		"log": ["XP"],
+		"never": ["Use {ogn-049-298}"]
+	},
+	{
+		"card": "ogn-280-298",
+		"me": {"battlefield": "ogn-280-298", "at_first": ["ogn-219-298"], "deck": ["rad-041-167", "ogn-088-298"]},
+		"held": ["me", null],
+		"steps": ["look"],
+		"log": ["for holding", "You draw {rad-041-167}", "You draw {ogn-088-298}"],
+		"points": [1, 0]
+	},
+	{
+		"card": "ogn-280-298",
+		"name": "{ogn-280-298}: a conquer",
+		"me": {"battlefield": "ogn-280-298", "base": ["ogn-219-298"], "hand": [], "deck": ["rad-041-167", "sfd-009-221"]},
+		"steps": ["Move units → BF1"],
+		"log": ["You draw {rad-041-167}", "for conquering"],
+		"never": ["Dirk"]
+	},
+	{
+		"card": "ogn-281-298",
+		"me": {"battlefield": "ogn-281-298", "legend": "ogn-269-298", "champion": "ogn-232-298", "at_first": ["ogn-219-298"], "hand": ["ogn-229-298"], "runes": 12},
+		"held": ["me", null],
+		"steps": ["{ogn-232-298}", "{ogn-229-298}", "End turn", "Use it", "{ogn-232-298}"],
+		"log": ["{ogn-232-298} & dies", "{ogn-232-298} & Champion Zone", "play {ogn-232-298}"]
+	},
+	{
+		"card": "ogn-281-298",
+		"name": "{ogn-281-298}: the zone is not empty",
+		"me": {"battlefield": "ogn-281-298", "legend": "ogn-269-298", "champion": "ogn-232-298", "at_first": ["ogn-219-298"], "trash": ["ogn-232-298"]},
+		"held": ["me", null],
+		"steps": ["Use it"],
+		"log": ["{ogn-281-298} has no effect"],
+		"asks": ["to your Champion Zone, if it is empty"]
+	},
+	{
+		"card": "ven-158-166",
+		"me": {"battlefield": "ven-158-166", "legend": "ogn-249-298", "hand": ["ogs-003-024"]},
+		"them": {"at_first": ["unl-041-219"]},
+		"held": ["them", null],
+		"steps": ["{ogs-003-024}"],
+		"log": ["{unl-041-219} & 2 damage"],
+		"never": ["Recycle"]
+	},
+	{
+		"card": "ven-158-166",
+		"name": "{ven-158-166}: a unit elsewhere",
+		"me": {"battlefield": "ven-158-166", "legend": "ogn-249-298", "hand": ["ogs-003-024"]},
+		"them": {"at_second": ["unl-041-219"]},
+		"held": [null, "them"],
+		"steps": ["{ogs-003-024}"],
+		"log": ["recycle", "{unl-041-219} & 2 damage"],
+		"asks": ["1 Power"]
+	},
+	{
+		"card": "rad-163-167",
+		"me": {"battlefield": "rad-163-167", "at_first": ["ogn-049-298"], "hand": ["ogn-219-298"], "runes": 1},
+		"held": ["me", null],
+		"steps": ["{ogn-219-298}"],
+		"log": ["{ogn-219-298} & {rad-163-167}"]
+	},
+	{
+		"card": "rad-163-167",
+		"name": "{rad-163-167}: their second unit",
+		"me": {"battlefield": "rad-163-167"},
+		"them": {"at_first": ["ogn-049-298"], "legend": "ogs-023-024", "hand": ["ogn-219-298", "ogn-175-298"], "runes": 6},
+		"held": ["them", null],
+		"they_start": true,
+		"steps": ["them: {ogn-219-298}", "them: {rad-163-167}", "them: {ogn-175-298}", "them: {rad-163-167}"]
+	},
+	{
+		"card": "ven-159-166",
+		"me": {"battlefield": "ven-159-166", "legend": "ogn-261-298", "at_first": ["unl-036-219", "ogn-219-298"], "base": ["sfd-033-221", "ogn-054-298"]},
+		"held": ["me", null],
+		"steps": ["menu: {unl-036-219}", "Use {sfd-033-221} & {ogn-219-298}"],
+		"might": {"unl-036-219": 2, "ogn-219-298": 6, "ogn-054-298": 3}
+	},
+	{
+		"card": "sfd-211-221",
+		"me": {"battlefield": "sfd-211-221", "legend": "ogs-021-024", "at_first": ["ogn-219-298"], "hand": ["unl-061-219"], "runes": 1, "deck": ["rad-041-167", "ogn-175-298", "ogn-088-298"]},
+		"held": ["me", null],
+		"steps": ["Cast {unl-061-219}", "Repeat"],
+		"log": ["You cast {unl-061-219}", "You draw {ogn-175-298}", "You draw {ogn-088-298}"],
+		"asks": ["Repeat it (1 Energy)"]
+	},
+	{
+		"card": "sfd-211-221",
+		"name": "{sfd-211-221}: not controlled",
+		"me": {"battlefield": "sfd-211-221", "legend": "ogs-021-024", "hand": ["unl-061-219"], "runes": 1, "deck": ["rad-041-167", "ogn-175-298", "ogn-088-298"]},
+		"steps": ["Cast {unl-061-219}"],
+		"log": ["You cast {unl-061-219}", "You draw {ogn-175-298}"],
+		"never": ["epeat"]
+	},
+	{
+		"card": "sfd-212-221",
+		"me": {"battlefield": "sfd-212-221", "base": ["ogn-219-298"], "deck": ["rad-041-167", "ogn-088-298", "ogn-049-298", "ogn-175-298"]},
+		"steps": ["Move units → BF1"],
+		"log": ["conquer", "{ogn-088-298}", "{ogn-049-298}"]
+	},
+	{
+		"card": "ogn-282-298",
+		"me": {"battlefield": "ogn-282-298", "legend": "ogs-023-024", "base": ["ogn-219-298"], "hand": ["ogn-136-298"], "deck": ["rad-041-167", "ogn-088-298"]},
+		"steps": ["{ogn-136-298}", "Move units → BF1", "pend"],
+		"log": ["buffed", "conquer", "draw {ogn-088-298}"],
+		"might": {"ogn-219-298": 4}
+	},
+	{
+		"card": "ogn-282-298",
+		"name": "{ogn-282-298}: no buff",
+		"me": {"battlefield": "ogn-282-298", "legend": "ogs-023-024", "base": ["ogn-219-298"], "deck": ["rad-041-167", "ogn-088-298"]},
+		"steps": ["Move units → BF1"],
+		"never": ["pend", "Use it"]
+	},
+	{
+		"card": "ogn-282-298",
+		"name": "{ogn-282-298}: the buff is a cost",
+		"me": {"battlefield": "ogn-282-298", "legend": "ogs-023-024", "base": ["ogn-219-298"], "hand": ["ogn-136-298"], "deck": ["rad-041-167", "ogn-088-298"]},
+		"steps": ["{ogn-136-298}", "Move units → BF1", "Spend a buff"],
+		"log": ["buff is spent", "{ogn-282-298} & triggers", "draw {ogn-088-298}"]
+	},
+	{
+		"card": "ven-160-166",
+		"me": {"legend": "ogn-263-298", "battlefield": "ven-160-166", "hand": ["ogn-083-298"], "base": ["ogn-175-298"]},
+		"them": {"at_first": ["ogn-171-298"]},
+		"held": ["them", null],
+		"steps": ["Move units → BF1", "Cast {ogn-083-298}"],
+		"log": ["You recycle", "You cast {ogn-083-298}", "You draw"],
+		"asks": ["Pay 4 Energy and 1 Power"]
+	},
+	{
+		"card": "ven-160-166",
+		"name": "{ven-160-166}: a hidden card",
+		"me": {"legend": "ogn-263-298", "battlefield": "ven-160-166", "hand": ["ogn-083-298"], "at_first": ["ogn-175-298"]},
+		"them": {"base": ["ogn-171-298"]},
+		"held": ["me", null],
+		"steps": ["Hide {ogn-083-298}", "them: Move units → BF1", "Cast {ogn-083-298}"],
+		"log": ["You recycle", "You cast {ogn-083-298}", "You draw"],
+		"asks": ["Pay 1 Power"]
+	},
+	{
+		"card": "ven-160-166",
+		"name": "{ven-160-166}: an Action costs the same",
+		"me": {"legend": "ogn-263-298", "battlefield": "ven-160-166", "hand": ["ogn-094-298"], "base": ["ogn-175-298"]},
+		"them": {"at_first": ["ogn-171-298"]},
+		"held": ["them", null],
+		"steps": ["Move units → BF1", "Cast {ogn-094-298}"],
+		"log": ["You cast {ogn-094-298}"],
+		"never": ["Recycle"]
+	},
+	{
+		"card": "ven-160-166",
+		"name": "{ven-160-166}: outside a showdown",
+		"me": {"legend": "ogn-263-298", "battlefield": "ven-160-166", "hand": ["ogn-083-298"], "at_first": ["ogn-175-298"]},
+		"held": ["me", null],
+		"steps": ["Cast {ogn-083-298}"],
+		"log": ["You cast {ogn-083-298}"],
+		"never": ["Recycle"]
+	},
+	{
+		"card": "ogn-283-298",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-283-298", "at_first": ["ogn-175-298", "ogn-171-298"], "base": ["ogn-096-298"]},
+		"held": ["me", null],
+		"steps": ["{ogn-175-298}"],
+		"log": ["holding", "buffed"],
+		"never": ["{ogn-096-298}"],
+		"might": {"ogn-175-298": 4, "ogn-171-298": 2},
+		"points": [1, 0]
+	},
+	{
+		"card": "ogn-284-298",
+		"me": {"battlefield": "ogn-284-298", "runes": 0},
+		"them": {"runes": 0},
+		"steps": ["look", "End turn"],
+		"log": ["Turn 1", "{ogn-284-298}", "Turn 2", "{ogn-284-298}"]
+	},
+	{
+		"card": "sfd-213-221",
+		"me": {"battlefield": "sfd-213-221", "legend": "ogn-253-298", "base": [], "at_first": ["ogn-219-298"], "hand": ["sfd-095-221", "sfd-161-221"], "runes": 3},
+		"held": ["me", null],
+		"steps": ["Play {sfd-095-221}", "look", "Play {sfd-161-221}"],
+		"log": ["You play {sfd-095-221}", "You play {sfd-161-221}"],
+		"asks": ["Pay 4 Energy"]
+	},
+	{
+		"card": "sfd-213-221",
+		"name": "{sfd-213-221}: not controlled",
+		"me": {"battlefield": "sfd-213-221", "legend": "ogs-023-024", "hand": ["sfd-095-221", "sfd-161-221"], "runes": 1},
+		"steps": ["Play {sfd-095-221}"],
+		"log": ["You play {sfd-095-221}"],
+		"never": ["Play {sfd-161-221}"]
+	},
+	{
+		"card": "rad-164-167",
+		"me": {"battlefield": "rad-164-167", "at_first": ["unl-176-219", "ogn-219-298"], "base": ["ogs-007-024"]},
+		"held": ["me", null],
+		"steps": ["menu: {unl-176-219}"],
+		"might": {"unl-176-219": 6, "ogn-219-298": 4, "ogs-007-024": 5}
+	},
+	{
+		"card": "ven-161-166",
+		"me": {"battlefield": "ven-161-166", "at_first": ["ogn-219-298", "ogn-049-298", "ogn-175-298", "ogn-088-298"], "base": ["ogn-184-298", "ogn-184-298", "ogn-184-298"], "runes": 0},
+		"held": ["me", null],
+		"steps": ["menu: {ogn-184-298}", "Use {ogn-184-298} & {ogn-219-298}", "menu: {ogn-184-298}", "Use {ogn-184-298} & {ogn-049-298}", "Use {ogn-184-298} & {ogn-175-298}", "look"],
+		"log": ["You use {ogn-184-298}", "You use {ogn-184-298}", "You use {ogn-184-298}"]
+	},
+	{
+		"card": "ven-161-166",
+		"name": "{ven-161-166}: no rune left",
+		"me": {"battlefield": "ven-161-166", "at_first": ["ogn-219-298"], "hand": ["ogn-184-298"], "runes": 0},
+		"held": ["me", null],
+		"steps": ["Play {ogn-184-298}", "Use {ogn-184-298}"],
+		"log": ["You play {ogn-184-298}", "You use {ogn-184-298}", "You move {ogn-219-298} → your base"],
+		"points": [1, 0]
+	},
+	{
+		"card": "ven-161-166",
+		"name": "{ven-161-166}: not controlled",
+		"me": {"battlefield": "ven-161-166", "at_second": ["ogn-219-298"], "hand": ["ogn-184-298"], "runes": 0},
+		"held": [null, "me"],
+		"steps": ["Play {ogn-184-298}", "menu: {ogn-184-298}", "look"],
+		"log": ["You play {ogn-184-298}"],
+		"never": ["Use {ogn-184-298}"]
+	},
+	{
+		"card": "sfd-214-221",
+		"me": {"legend": "ogn-263-298", "battlefield": "sfd-214-221", "at_first": ["ogn-175-298"]},
+		"held": ["me", null],
+		"steps": ["Pay 4 Power"],
+		"log": ["for holding → 1", "recycle", "recycle", "recycle", "recycle", "for an effect → 2"],
+		"points": [2, 0]
+	},
+	{
+		"card": "sfd-214-221",
+		"name": "{sfd-214-221}: not paid",
+		"me": {"legend": "ogn-263-298", "battlefield": "sfd-214-221", "at_first": ["ogn-175-298"]},
+		"held": ["me", null],
+		"steps": ["Don't use it"],
+		"points": [1, 0]
+	},
+	{
+		"card": "ven-162-166",
+		"me": {"battlefield": "ven-162-166", "base": ["ogn-219-298"], "runes": 2, "deck": ["rad-041-167", "ogn-088-298"]},
+		"steps": ["Move units → BF1", "Pay 1"],
+		"log": ["for conquering", "You draw {ogn-088-298}"]
+	},
+	{
+		"card": "ven-162-166",
+		"name": "{ven-162-166}: five runes",
+		"me": {"battlefield": "ven-162-166", "base": ["ogn-219-298"], "runes": 3, "deck": ["rad-041-167", "ogn-088-298"]},
+		"steps": ["Move units → BF1"],
+		"log": ["for conquering"],
+		"never": ["Pay 1"]
+	},
+	{
+		"card": "rad-165-167",
+		"me": {"legend": "ven-149-166", "battlefield": "rad-165-167", "at_first": ["ogn-175-298"], "hand": ["sfd-111-221", "sfd-111-221", "ogn-096-298", "sfd-069-221"], "deck": ["ogn-058-298", "ogn-044-298"]},
+		"held": ["me", null],
+		"steps": ["Cast {sfd-111-221}", "{ogn-096-298}", "Recycle it", "Cast {sfd-111-221}", "{sfd-069-221}"],
+		"log": ["{rad-165-167}'s ability triggers", "You look at the top card", "You recycle {ogn-044-298}", "BF1 {rad-165-167}"],
+		"asks": ["{ogn-044-298}"]
+	},
+	{
+		"card": "rad-165-167",
+		"name": "{rad-165-167}: a gear",
+		"me": {"legend": "ogn-263-298", "battlefield": "rad-165-167", "at_first": ["ogn-175-298"], "hand": ["rad-108-167"]},
+		"held": ["me", null],
+		"steps": ["Play {rad-108-167}", "Recycle it"],
+		"log": ["{rad-165-167}'s ability triggers"]
+	},
+	{
+		"card": "rad-165-167",
+		"name": "{rad-165-167}: the other player's unit",
+		"me": {"legend": "ogn-263-298", "battlefield": "rad-165-167"},
+		"them": {"legend": "ogn-257-298", "at_first": ["ogn-175-298"], "hand": ["ogn-096-298"]},
+		"held": ["them", null],
+		"steps": ["End turn", "them: {ogn-096-298}", "them: BF1", "them: ecycle"],
+		"log": ["{rad-165-167}'s ability triggers", "Opponent looks at the top card of their Main Deck", "Opponent recycles a card"]
+	},
+	{
+		"card": "sfd-215-221",
+		"me": {"battlefield": "sfd-215-221", "at_first": ["ogn-219-298"], "deck": ["ogn-088-298", "rad-041-167"]},
+		"them": {"base": ["ogn-171-298"]},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1", "look"],
+		"log": ["reveal & {ogn-088-298}", "recycle & {ogn-088-298}", "You draw {rad-041-167}"]
+	},
+	{
+		"card": "sfd-215-221",
+		"name": "{sfd-215-221}: a spell",
+		"me": {"battlefield": "sfd-215-221", "at_first": ["ogn-219-298"], "deck": ["rad-041-167", "ogn-088-298"]},
+		"them": {"base": ["ogn-171-298"]},
+		"held": ["me", null],
+		"they_start": true,
+		"steps": ["them: Move units → BF1", "look"],
+		"log": ["reveal & {rad-041-167}", "You draw {rad-041-167}", "You draw {ogn-088-298}"]
+	},
+	{
+		"card": "ogn-286-298",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-286-298", "at_first": ["sfd-069-221", "ogn-171-298"], "at_second": ["sfd-069-221"]},
+		"held": ["me", "me"],
+		"steps": ["look"],
+		"log": ["holding", "{ogn-286-298}'s ability", "{sfd-069-221}'s ability", "Gold"],
+		"points": [2, 0]
+	},
+	{
+		"card": "unl-214-219",
+		"me": {"battlefield": "unl-214-219", "legend": "rad-149-167", "at_first": ["ogn-175-298"], "hand": ["ogn-169-298"], "runes": 4},
+		"held": ["me", null],
+		"steps": ["Cast {ogn-169-298}", "{ogn-175-298}", "Pay 1"],
+		"log": ["{ogn-175-298} & returns", "hannel"]
+	},
+	{
+		"card": "unl-214-219",
+		"name": "{unl-214-219}: their unit",
+		"me": {"battlefield": "unl-214-219", "legend": "rad-149-167", "hand": ["ogn-169-298"], "runes": 4},
+		"them": {"at_first": ["ogn-175-298"]},
+		"held": ["them", null],
+		"steps": ["Cast {ogn-169-298}", "{ogn-175-298}", "them: Pay 1"],
+		"log": ["{ogn-175-298} & returns", "Opponent channels"],
+		"never": ["Pay 1"]
+	},
+	{
+		"card": "ven-163-166",
+		"name": "{ven-163-166}: the Power taken off",
+		"me": {"legend": "ogn-253-298", "battlefield": "ven-163-166", "at_first": ["ven-014-166"]},
+		"held": ["me", null],
+		"steps": ["Use {ven-014-166}", "Pay 2 Energy"],
+		"log": ["{ven-014-166}"],
+		"asks": ["Pay 2 Energy"]
+	},
+	{
+		"card": "sfd-216-221",
+		"me": {"battlefield": "sfd-216-221", "at_first": ["ogn-219-298"], "hand": ["ogn-175-298"]},
+		"held": ["me", null],
+		"steps": ["look", "Play {ogn-175-298}", "End turn"],
+		"log": ["You play {ogn-175-298} → your base"],
+		"never": ["Play {ogn-175-298} → BF1"]
+	},
+	{
+		"card": "ven-164-166",
+		"me": {"legend": "ogn-257-298", "battlefield": "ven-164-166", "at_first": ["ogn-175-298"], "hand": ["sfd-194-221"]},
+		"held": ["me", null],
+		"steps": ["Cast {sfd-194-221}"],
+		"log": ["{sfd-194-221} on {ogn-175-298}", "You draw"],
+		"never": ["Recycle"]
+	},
+	{
+		"card": "ven-164-166",
+		"name": "{ven-164-166}: a unit elsewhere",
+		"me": {"legend": "ogn-257-298", "battlefield": "ven-164-166", "base": ["ogn-175-298"], "hand": ["sfd-194-221"]},
+		"steps": ["Cast {sfd-194-221}"],
+		"asks": ["Pay 2 Energy and 1 Power"]
+	},
+	{
+		"card": "ven-164-166",
+		"name": "{ven-164-166}: an enemy unit there",
+		"me": {"legend": "ogn-257-298", "battlefield": "ven-164-166", "hand": ["sfd-194-221"]},
+		"them": {"at_first": ["ogn-175-298"]},
+		"held": ["them", null],
+		"steps": ["Cast {sfd-194-221}"],
+		"asks": ["Pay 2 Energy and 1 Power"]
+	},
+	{
+		"card": "sfd-217-221",
+		"me": {"battlefield": "sfd-217-221", "base": ["ogn-219-298"], "at_second": ["ogn-049-298"], "deck": ["rad-041-167", "ogn-088-298", "ogn-171-298"], "hand": []},
+		"held": [null, "me"],
+		"steps": ["Move units → BF1"],
+		"log": ["You draw {rad-041-167}", "{sfd-217-221}", "You draw {ogn-088-298}"]
+	},
+	{
+		"card": "sfd-217-221",
+		"name": "{sfd-217-221}: no other battlefield",
+		"me": {"battlefield": "sfd-217-221", "base": ["ogn-219-298"], "deck": ["rad-041-167", "sfd-009-221"], "hand": []},
+		"steps": ["Move units → BF1"],
+		"log": ["You take BF1"],
+		"never": ["Dirk"]
+	},
+	{
+		"card": "ven-165-166",
+		"me": {"battlefield": "ven-165-166", "at_first": ["ogn-219-298"], "deck": ["rad-041-167", "ogn-175-298", "ogn-088-298", "ogn-049-298"]},
+		"held": ["me", null],
+		"steps": ["look"],
+		"log": ["for holding", "{ven-165-166}", "You draw {ogn-049-298}"]
+	},
+	{
+		"card": "unl-215-219",
+		"me": {"legend": "ven-149-166", "battlefield": "unl-215-219", "at_first": ["ogn-175-298"], "hand": ["sfd-111-221", "sfd-111-221", "ogn-096-298", "sfd-069-221"]},
+		"held": ["me", null],
+		"steps": ["Cast {sfd-111-221}", "{ogn-096-298}", "{ogn-175-298}", "Cast {sfd-111-221}", "{sfd-069-221}"],
+		"log": ["{unl-215-219}'s ability triggers", "move {ogn-175-298} → your base", "BF1 {unl-215-219}"],
+		"never": ["Target → {ogn-096-298} [yours] at BF1"]
+	},
+	{
+		"card": "unl-215-219",
+		"name": "{unl-215-219}: a unit played to base",
+		"me": {"legend": "ven-149-166", "battlefield": "unl-215-219", "at_first": ["ogn-175-298"], "hand": ["ogn-096-298"]},
+		"held": ["me", null],
+		"steps": ["Play {ogn-096-298}"],
+		"never": ["Use it"]
+	},
+	{
+		"card": "ogn-288-298",
+		"me": {"battlefield": "ogn-288-298", "at_first": ["ogn-219-298"], "runes": 4},
+		"held": ["me", null],
+		"steps": ["Use it"],
+		"log": ["for holding", "{ogn-288-298}"]
+	},
+	{
+		"card": "ogn-288-298",
+		"name": "{ogn-288-298}: not used",
+		"me": {"battlefield": "ogn-288-298", "at_first": ["ogn-219-298"], "runes": 4},
+		"held": ["me", null],
+		"steps": ["Don't"],
+		"log": ["for holding"]
+	},
+	{
+		"card": "sfd-218-221",
+		"me": {"legend": "ogn-263-298", "battlefield": "sfd-218-221", "base": ["ogn-125-298"]},
+		"steps": ["Move units → BF1", "Pay 1 Energy"],
+		"log": ["onquer", "You draw"],
+		"points": [1, 0]
+	},
+	{
+		"card": "sfd-218-221",
+		"name": "{sfd-218-221}: a unit that is not Mighty",
+		"me": {"legend": "ogn-263-298", "battlefield": "sfd-218-221", "base": ["ogn-175-298"]},
+		"steps": ["Move units → BF1"],
+		"never": ["Pay"],
+		"points": [1, 0]
+	},
+	{
+		"card": "unl-216-219",
+		"me": {"battlefield": "unl-216-219", "legend": "ogn-253-298", "at_first": ["ogn-219-298"], "hand": ["ogs-003-024", "ogn-005-298"], "runes": 12},
+		"them": {"at_second": ["ogn-049-298", "ogn-088-298"]},
+		"held": ["me", "them"],
+		"steps": ["Cast {ogs-003-024} @ {ogn-088-298}", "Repeat it", "Repeat → {ogn-049-298}", "Cast {ogn-005-298} @ {ogn-049-298}"],
+		"log": ["{ogn-088-298} & takes 2 damage", "{ogn-049-298} & takes 2 damage", "You cast {ogn-005-298}"],
+		"shows": ["Next spell: Repeat"]
+	},
+	{
+		"card": "unl-216-219",
+		"name": "{unl-216-219}: the next turn",
+		"me": {"battlefield": "unl-216-219", "legend": "ogn-261-298", "at_first": ["ogn-219-298"], "hand": ["ogn-058-298"], "runes": 12},
+		"held": ["me", null],
+		"steps": ["End turn", "Cast {ogn-058-298}", "{ogn-219-298}"],
+		"log": ["Turn 2", "You cast {ogn-058-298}"],
+		"never": ["epeat"]
+	},
+	{
+		"card": "ogn-290-298",
+		"me": {"battlefield": "ogn-290-298"},
+		"steps": ["look", "End turn", "look"],
+		"log": ["Turn 1", "You +1", "Turn 2", "Opponent +1", "Turn 3"],
+		"points": [1, 1]
+	},
+	{
+		"card": "ogn-291-298",
+		"me": {"battlefield": "ogn-291-298", "base": ["ogn-219-298"], "hand": [], "deck": ["rad-041-167", "ogn-088-298", "ogn-171-298", "ogn-175-298"]},
+		"steps": ["Move units → BF1", "Recycle it", "Keep it on top", "End turn"],
+		"log": ["You draw {rad-041-167}", "look at the top 2 cards", "You draw {ogn-171-298}"]
+	},
+	{
+		"card": "ogn-292-298",
+		"me": {"legend": "ogn-257-298", "battlefield": "ogn-292-298", "at_first": ["ogn-175-298"], "hand": ["ogn-058-298", "ogn-058-298"]},
+		"held": ["me", null],
+		"steps": ["Cast {ogn-058-298}", "{ogn-175-298}", "Cast {ogn-058-298}", "{ogn-175-298}"],
+		"log": ["You cast {ogn-058-298}", "{ogn-292-298}'s ability triggers", "You draw", "You draw", "You draw"],
+		"might": {"ogn-175-298": 7}
+	},
+	{
+		"card": "ogn-292-298",
+		"name": "{ogn-292-298}: an enemy unit there",
+		"me": {"legend": "ogn-257-298", "battlefield": "ogn-292-298", "hand": ["ogn-058-298"]},
+		"them": {"at_first": ["ogn-175-298"]},
+		"held": ["them", null],
+		"steps": ["Cast {ogn-058-298}"],
+		"might": {"ogn-175-298": 5}
+	},
+	{
+		"card": "ogn-293-298",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-293-298", "at_first": ["ogn-175-298", "ogn-175-298", "ogn-175-298", "ogn-171-298", "ogn-171-298", "ogn-171-298", "ogn-096-298"]},
+		"held": ["me", null],
+		"steps": [],
+		"log": ["You win the game"],
+		"points": [1, 0]
+	},
+	{
+		"card": "ogn-293-298",
+		"name": "{ogn-293-298}: 6 units there",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-293-298", "at_first": ["ogn-175-298", "ogn-175-298", "ogn-175-298", "ogn-171-298", "ogn-171-298", "ogn-171-298"], "base": ["ogn-096-298"]},
+		"held": ["me", null],
+		"steps": ["look"],
+		"log": ["holding", "You draw"],
+		"points": [1, 0]
+	},
+	{
+		"card": "sfd-219-221",
+		"me": {"legend": "ogn-263-298", "battlefield": "sfd-219-221", "at_first": ["ogn-175-298"]},
+		"held": ["me", null],
+		"steps": ["look"],
+		"log": ["{sfd-219-221}'s ability", "You channel", "Opponent channels", "{sfd-219-221} resolves"],
+		"points": [1, 0]
+	},
+	{
+		"card": "ven-166-166",
+		"me": {"battlefield": "ven-166-166", "legend": "ogn-253-298", "base": ["ogn-219-298"], "hand": ["ogs-003-024", "ogn-004-298"], "runes": 0},
+		"them": {"legend": "ogn-261-298", "at_first": ["ogn-049-298"], "hand": ["ogn-046-298"], "runes": 0},
+		"held": ["them", null],
+		"steps": ["Cast {ogs-003-024}", "Move units → BF1", "Cast {ogn-004-298}", "them: {ogn-046-298}", "look"],
+		"log": ["You add 1 Energy", "Opponent adds 1 Energy", "You cast {ogn-004-298}", "Opponent casts {ogn-046-298}"]
+	},
+	{
+		"card": "unl-217-219",
+		"me": {"battlefield": "unl-217-219", "base": ["ogn-088-298"]},
+		"them": {"at_first": ["ogn-171-298"]},
+		"held": ["them", null],
+		"steps": ["Move units → BF1", "Play it → BF1"],
+		"log": ["{ogn-171-298} [theirs] dies", "You play a {unl-t02}"],
+		"might": {"unl-t02": 1}
+	},
+	{
+		"card": "unl-217-219",
+		"name": "{unl-217-219}: 2 excess damage",
+		"me": {"battlefield": "unl-217-219", "base": ["ogn-219-298"]},
+		"them": {"at_first": ["ogn-171-298"]},
+		"held": ["them", null],
+		"steps": ["Move units → BF1"],
+		"log": ["You take BF1"],
+		"never": ["Bird"]
+	},
+	{
+		"card": "unl-218-219",
+		"me": {"legend": "ven-149-166", "battlefield": "unl-218-219", "at_first": ["ogn-175-298"], "hand": ["sfd-111-221", "ogn-096-298"]},
+		"held": ["me", null],
+		"steps": ["Cast {sfd-111-221}", "{ogn-096-298}", "Pay 1 Energy"],
+		"log": ["BF1 {unl-218-219}", "{ogn-096-298} & buffed"],
+		"might": {"ogn-096-298": 2, "ogn-175-298": 3}
+	},
+	{
+		"card": "unl-218-219",
+		"name": "{unl-218-219}: played to base",
+		"me": {"legend": "ven-149-166", "battlefield": "unl-218-219", "at_first": ["ogn-175-298"], "hand": ["ogn-096-298"]},
+		"held": ["me", null],
+		"steps": ["Play {ogn-096-298}"],
+		"never": ["Pay"],
+		"might": {"ogn-096-298": 1}
+	},
+	{
+		"card": "unl-219-219",
+		"me": {"legend": "ogn-263-298", "battlefield": "unl-219-219", "at_first": ["ogn-175-298"], "hand": ["ogn-175-298"], "runes": 2},
+		"held": ["me", null],
+		"steps": ["Play {ogn-175-298}"],
+		"log": ["Your non-token units cost 1 Energy more to play this turn"]
+	},
+	{
+		"card": "unl-219-219",
+		"name": "{unl-219-219}: a spell",
+		"me": {"legend": "ogn-263-298", "battlefield": "unl-219-219", "at_first": ["ogn-175-298"], "hand": ["ogn-094-298"], "runes": 1},
+		"held": ["me", null],
+		"steps": ["Cast {ogn-094-298}"]
+	},
+	{
+		"card": "unl-219-219",
+		"name": "{unl-219-219}: one Energy short",
+		"me": {"legend": "ogn-263-298", "battlefield": "unl-219-219", "at_first": ["ogn-175-298"], "hand": ["ogn-175-298"], "runes": 1},
+		"held": ["me", null],
+		"steps": ["End turn"],
+		"log": ["Your non-token units cost 1 Energy more to play this turn"],
+		"never": ["Play {ogn-175-298}"]
+	},
+	{
+		"card": "sfd-221-221",
+		"me": {"battlefield": "sfd-221-221", "legend": "ogs-017-024", "base": ["ogn-219-298", "sfd-009-221"]},
+		"steps": ["Use {sfd-009-221}", "Move units → BF1", "Use it", "Target → {sfd-009-221}", "Target → {sfd-009-221}"],
+		"log": ["conquer"],
+		"might": {"ogn-219-298": 4}
+	},
+	{
+		"card": "sfd-221-221",
+		"name": "{sfd-221-221}: a gear that is no Equipment",
+		"me": {"battlefield": "sfd-221-221", "legend": "ogs-017-024", "base": ["ogn-219-298", "ogn-032-298"]},
+		"steps": ["Use {ogn-032-298}", "Move units → BF1", "Use it", "{ogn-032-298}", "look", "Use {ogn-032-298}"],
+		"log": ["conquer", "You use {ogn-032-298}"],
+		"never": ["etach"]
+	},
+	{
+		"card": "ogn-295-298",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-295-298", "at_first": ["ogn-175-298"], "at_second": ["ogn-171-298"], "hand": ["ogs-011-024"]},
+		"held": ["me", "me"],
+		"steps": ["Move units → your base", "menu: {ogn-175-298}"],
+		"log": ["move {ogn-171-298} → your base"]
+	},
+	{
+		"card": "ogn-295-298",
+		"name": "{ogn-295-298}: a spell",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-295-298", "at_first": ["ogn-175-298"], "hand": ["ogs-011-024"]},
+		"held": ["me", null],
+		"steps": ["Cast {ogs-011-024}"],
+		"might": {"ogn-175-298": 3}
+	},
+	{
+		"card": "ogn-295-298",
+		"name": "{ogn-295-298}: alone",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-295-298", "at_first": ["ogn-175-298"]},
+		"held": ["me", null],
+		"steps": ["menu: {ogn-175-298}", "End turn"],
+		"never": ["Move units → your base"]
+	},
+	{
+		"card": "ogn-296-298",
+		"me": {"legend": "ogn-257-298", "battlefield": "ogn-296-298", "hand": ["ogn-133-298"]},
+		"them": {"at_first": ["ogn-171-298", "ogn-175-298"], "at_second": ["ogn-171-298"]},
+		"held": ["them", "them"],
+		"steps": ["Cast {ogn-133-298}"],
+		"log": ["{ogn-171-298} & 2 damage", "{ogn-175-298} & 2 damage", "{ogn-171-298} & 1 damage", "{ogn-171-298} & dies"]
+	},
+	{
+		"card": "ogn-296-298",
+		"name": "{ogn-296-298}: an ability",
+		"me": {"legend": "ogn-257-298", "battlefield": "ogn-296-298", "base": ["ogn-130-298"]},
+		"them": {"at_first": ["ogn-125-298"]},
+		"held": ["them", null],
+		"steps": ["Move units → BF1"],
+		"log": ["{ogn-130-298}'s ability", "{ogn-125-298} & takes 2 damage"]
+	},
+	{
+		"card": "ogn-297-298",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-297-298", "at_first": ["ogn-175-298"]},
+		"them": {"at_second": ["ogn-171-298"]},
+		"held": ["me", "them"],
+		"steps": ["menu: {ogn-175-298}", "Move units → BF2"],
+		"log": ["move {ogn-175-298} → BF2", "takes 3 damage"],
+		"points": [2, 0]
+	},
+	{
+		"card": "ogn-297-298",
+		"name": "{ogn-297-298}: from the other battlefield",
+		"me": {"legend": "ogn-263-298", "battlefield": "ogn-297-298", "at_second": ["ogn-175-298"]},
+		"held": [null, "me"],
+		"steps": ["End turn"],
+		"never": ["Move units → BF1"]
+	},
+	{
+		"card": "ogn-298-298",
+		"me": {"battlefield": "ogn-298-298", "base": ["ogn-219-298"], "hand": ["ogn-088-298"], "deck": ["rad-041-167", "ogn-171-298"]},
+		"steps": ["Move units → BF1", "Discard {ogn-088-298}"],
+		"log": ["You draw {rad-041-167}", "You discard {ogn-088-298}", "You draw {ogn-171-298}"]
+	}
+]

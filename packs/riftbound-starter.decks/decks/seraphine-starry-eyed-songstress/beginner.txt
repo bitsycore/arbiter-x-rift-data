@@ -1,0 +1,47 @@
+# source: https://riftwatch.gg/sets/starter-decks/seraphine-showdown-deck/
+# event or product: Radiance Showdown Decks: Seraphine vs. Evelynn, Seraphine deck (official Riot preconstructed deck)
+# date: 2026-10-23 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# note: The Empyrean is listed under Units by riftwatch and under Main Deck by Riot; it is also a battlefield name in other lists
+# cross-checked against https://github.com/joeyshi12/rift-showdown/tree/main/data/precons (the-radiance-overview.txt)
+
+Legend
+1 Seraphine, Starry-Eyed Songstress
+
+Champion
+1 Seraphine, Not Alone
+
+Main Deck
+2 Meticulous Restorationist
+3 Strigian Oracle
+2 Faithful Manufactor
+2 Hunting Dog
+2 Industrious Mechsmith
+2 Piltovan Guidebot
+2 Seraphine, Inspiring
+2 Steadfast Outrider
+1 Herald of the Emperor
+1 Heimerdinger, Academy Instructor
+1 Dune Devourer
+1 The Empyrean
+1 Party Crasher
+1 Burn Away
+1 Encore
+2 Fanfare
+1 For Demacia!
+2 High Note
+2 Rousing Display
+1 Moonlight Affliction
+2 Raucous Anthem
+2 Supernova
+3 Concert Poster
+
+Battlefields
+1 Black Rose Sanctum
+1 Ruined Monastery
+1 Valley of Idols
+
+Rune Pool
+6 Mind Rune
+6 Order Rune

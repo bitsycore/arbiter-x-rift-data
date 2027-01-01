@@ -1,0 +1,121 @@
+legend: Evelynn, Agony's Embrace
+decks: 4
+cards:
+- card: Evelynn, Entrancing
+  share: 100
+  copies: 1.3
+- card: Gutter Guardian
+  share: 100
+  copies: 2.8
+- card: Hold 'Em
+  share: 100
+  copies: 2.8
+- card: K'Sante, Courageous
+  share: 100
+  copies: 2.0
+- card: The Good Stuff
+  share: 100
+  copies: 1.5
+- card: Bedeviling Stranger
+  share: 75
+  copies: 2.3
+- card: Boots of Swiftness
+  share: 75
+  copies: 2.3
+- card: Edge of Night
+  share: 75
+  copies: 2.3
+- card: Ember Monk
+  share: 75
+  copies: 2.7
+- card: Gust
+  share: 75
+  copies: 2.0
+- card: Punch First
+  share: 75
+  copies: 2.0
+- card: Pyke, Returned
+  share: 75
+  copies: 3.0
+- card: Rampage
+  share: 75
+  copies: 2.0
+- card: Rengar, Trophy Hunter
+  share: 75
+  copies: 2.7
+- card: Switcheroo
+  share: 75
+  copies: 1.3
+- card: Vex, Apathetic
+  share: 75
+  copies: 2.7
+- card: Ezreal, Prodigy
+  share: 50
+  copies: 1.0
+- card: Momentary Companion
+  share: 50
+  copies: 1.5
+- card: Reckless Innovator
+  share: 50
+  copies: 2.5
+- card: Star-Crossed
+  share: 50
+  copies: 1.5
+- card: Black Market Broker
+  share: 25
+  copies: 2.0
+- card: Bushwhack Trap
+  share: 25
+  copies: 1.0
+- card: Demon Shade
+  share: 25
+  copies: 1.0
+- card: Elnuk Herd
+  share: 25
+  copies: 2.0
+- card: Evelynn, Consuming
+  share: 25
+  copies: 1.0
+- card: Evelynn, In Control
+  share: 25
+  copies: 1.0
+- card: Kinkou Initiate
+  share: 25
+  copies: 2.0
+- card: Last Caress
+  share: 25
+  copies: 1.0
+- card: Pakaa Cub
+  share: 25
+  copies: 2.0
+- card: Pitiless Stalker
+  share: 25
+  copies: 1.0
+- card: Siren of the Shallows
+  share: 25
+  copies: 3.0
+- card: Siren's Song
+  share: 25
+  copies: 2.0
+- card: Sneaky Zeebles
+  share: 25
+  copies: 3.0
+- card: Suave Negotiator
+  share: 25
+  copies: 2.0
+- card: The Waters' Wage
+  share: 25
+  copies: 2.0
+- card: Wind and Ghosts
+  share: 25
+  copies: 2.0
+- card: Wrath of the Freljord
+  share: 25
+  copies: 2.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 5.5
+- card: Chaos Rune
+  share: 100
+  copies: 6.5

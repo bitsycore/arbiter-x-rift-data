@@ -1,0 +1,85 @@
+legend: Diana, Scorn of the Moon
+decks: 3
+cards:
+- card: An Offer You Can't Refuse
+  share: 100
+  copies: 1.0
+- card: Diana, Lunari
+  share: 100
+  copies: 1.0
+- card: Eclipse
+  share: 100
+  copies: 2.0
+- card: Fizz, Trickster
+  share: 100
+  copies: 1.0
+- card: Gust
+  share: 100
+  copies: 2.3
+- card: Hard Bargain
+  share: 100
+  copies: 1.3
+- card: Hwei, Brooding Painter
+  share: 100
+  copies: 3.0
+- card: Moonfall
+  share: 100
+  copies: 3.0
+- card: Ravenbloom Student
+  share: 100
+  copies: 3.0
+- card: Ride the Wind
+  share: 100
+  copies: 2.7
+- card: Sprite Fountain
+  share: 100
+  copies: 2.3
+- card: Star-Crossed
+  share: 100
+  copies: 1.7
+- card: Stupefy
+  share: 100
+  copies: 3.0
+- card: Tideturner
+  share: 100
+  copies: 3.0
+- card: Vex, Apathetic
+  share: 100
+  copies: 2.7
+- card: Abandon
+  share: 67
+  copies: 1.0
+- card: Flash
+  share: 67
+  copies: 1.0
+- card: Rebuke
+  share: 67
+  copies: 1.0
+- card: Smoke Screen
+  share: 67
+  copies: 1.0
+- card: Traveling Merchant
+  share: 67
+  copies: 2.0
+- card: Bedeviling Stranger
+  share: 33
+  copies: 2.0
+- card: Reckless Innovator
+  share: 33
+  copies: 3.0
+- card: Singularity
+  share: 33
+  copies: 1.0
+- card: Switcheroo
+  share: 33
+  copies: 1.0
+- card: The Empyrean
+  share: 33
+  copies: 2.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 6.0
+- card: Mind Rune
+  share: 100
+  copies: 6.0

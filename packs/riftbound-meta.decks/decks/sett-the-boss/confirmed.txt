@@ -1,0 +1,49 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 3
+# placement: Top 32
+# note: post-2026-11-23 ban list, re-checked: no banned card
+
+Legend
+1 Sett, The Boss (OGN-269/298)
+
+Champion
+1 Sett, Kingpin (OGN-240/298)
+
+Main Deck
+1 Elnuk Herd (RAD-081/167)
+3 Fiora, Victorious (OGN-232/298)
+3 First Mate (OGN-132/298)
+3 Irresistible Faefolk (UNL-112/219)
+1 Kennen, Keeper of Balance (VEN-135/246)
+3 Kinkou Initiate (UNL-097/219)
+3 Pit Rookie (OGN-136/298)
+3 Trifarian Captain (RAD-129/167)
+3 Vi, Peacekeeper (UNL-176/219)
+3 Call to Glory (OGN-207/298)
+1 Hidden Blade (OGN-213/298)
+3 Punch First (SFD-097/221)
+2 Rampage (VEN-83/246)
+3 Showstopper (OGN-270/298)
+3 Pillaged Armory (RAD-073/167)
+1 Portable Portal (RAD-087/167)
+
+Battlefields
+1 Monastery of Hirana (OGN-282/298)
+1 Sunken Temple (SFD-218/221)
+1 Valley of Idols (UNL-218/219)
+
+Rune Pool
+7 Body Rune (OGN-126/298)
+5 Order Rune (OGN-214/298)
+
+Sideboard
+1 Graves, Blasting Through (RAD-085/167)
+1 Rampage (VEN-83/246)
+2 Repulse (UNL-106/219)
+2 Ruin Runner (SFD-105/221)
+1 Sabotage (OGN-156/298)
+1 Salvage (OGN-224/298)
+2 Stalwart Goatherd (RAD-083/167)

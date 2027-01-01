@@ -1,0 +1,9 @@
+format: 3
+kind: decks
+id: riftbound-meta
+name: Riftbound meta decks
+version: 1.0.0
+ruleset: riftbound
+uses:
+- riftbound
+notes: One deck list per file, a folder per legend; its first lines say where it comes from. Tournament data courtesy of TopDeck.gg, through riftwatch.gg and riftbound.zone. Card names are (c) Riot Games.

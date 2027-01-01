@@ -1,0 +1,48 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 4
+# placement: Top 8
+# note: re-checked against the 2026-11-23 ban list
+
+Legend
+1 Nasus, Curator of the Sands (VEN-145/246)
+
+Champion
+1 Nasus, Ascended (VEN-46/246)
+
+Main Deck
+3 Lonely Poro (SFD-036/221)
+3 Scuttle Crab (UNL-053/219)
+3 Steel Paws (VEN-43/246)
+3 The Empyrean (RAD-060/167)
+3 Thousand-Tailed Watcher (OGN-116/298)
+1 Back Off (UNL-042/219)
+3 Bellows Breath (SFD-080/221)
+1 Charm (OGN-043/298)
+3 Defy (OGN-045/298)
+3 Discipline (OGN-058/298)
+3 Find Your Center (OGN-047/298)
+3 Life from Stone (RAD-029/167)
+3 Retreat (OGN-104/298)
+3 Temporal Breach (VEN-66/246)
+1 Time Warp (OGN-122/298)
+
+Battlefields
+1 Forgotten Monument (SFD-209/221)
+1 Rockfall Path (SFD-216/221)
+1 Sigil of the Storm (OGN-287/298)
+
+Rune Pool
+4 Calm Rune (OGN-042/298)
+8 Mind Rune (OGN-089/298)
+
+Sideboard
+2 Decree of Insight (VEN-61/246)
+1 Hush (RAD-041/167)
+2 Not So Fast (SFD-045/221)
+2 Tomb-Raider Barbara (VEN-37/246)
+1 Twilight Shroud (VEN-31/246)
+1 Unchecked Power (OGN-123/298)
+1 Vilemaw (UNL-060/219)

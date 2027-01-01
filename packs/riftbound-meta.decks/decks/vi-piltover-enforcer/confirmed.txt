@@ -1,0 +1,51 @@
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-53/
+# event or product: Manila Showdown 2026 (513 players; placement data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 3
+# placement: 53rd (Top 64 of 513; no legal Top 32 Vi list since the ban)
+# note: legal under the 2026-11-23 Standard ban list (checked)
+
+Legend
+1 Vi, Piltover Enforcer
+
+Champion
+1 Vi, Peacekeeper
+
+Main Deck
+2 Gem Jammer
+3 Honest Broker
+3 Trifarian Captain
+1 Bilgewater Tracker
+2 Kennen, Keeper of Balance
+2 Pyke, Dockside Butcher
+1 Rengar, Pouncing
+1 Shen, Kinkou
+2 Jhin, Murderous Artist
+2 Kai'Sa, Survivor
+2 Noxus Hopeful
+2 Rengar, Unseen
+2 Cleave
+1 Deathgrip
+2 Falling Star
+2 Hidden Blade
+1 Ki Barrier
+1 Lost to the Sands
+2 Seal of Rage
+2 Long Sword
+3 Hextech Gauntlets
+
+Battlefields
+1 Forge of the Fluft
+1 Seat of Power
+1 Vilemaw's Lair
+
+Rune Pool
+7 Fury Rune
+5 Order Rune
+
+Sideboard
+2 Decree of Unity
+2 Salvage
+2 Bilgewater Tracker
+2 Imperial Decree
+2 Ferrous Forerunner

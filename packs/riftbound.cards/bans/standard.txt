@@ -1,0 +1,44 @@
+# Ban list (Standard Constructed)
+
+Kept by hand: one `- name` line per card. The deck lists of levels 2 to 4 follow it (`ax.py rift
+decks check`, `pack check`).
+
+> source: https://playriftbound.com/en-us/news/announcements/radiance-ban-list-updates-effective-november-23-2026/
+> date: 2026-11-13 (announced; effective 2026-11-23)
+> full list (Standard Constructed, 22 entries) compiled from https://riftwatch.gg/rules/ban-list/ ; earlier waves 2026-03-31, 2026-07-24, 2026-09-18; none lifted
+> 2v2 only (not Standard): Master Yi, Wuju Bladesman (legend, 2026-07-24)
+> not in force in Korea or the Traditional Chinese regions until Radiance releases there
+
+## Banned 2026-03-31
+
+- Called Shot
+- Draven, Vanquisher
+- Fight or Flight
+- Scrapheap
+- The Dreaming Tree
+- Obelisk of Power
+- Reaver's Row
+
+## Banned 2026-07-24
+
+- Stealthy Pursuer
+- Aspirant's Climb
+- The Arena's Greatest
+
+## Banned 2026-09-18
+
+- Ekko, Recurrent
+- Stacked Deck
+
+## Banned 2026-11-23
+
+- Riven, Broken Blade
+- Zhonya's Hourglass
+- Stellacorn Herder
+- Nocturne, Horrifying
+- Rhasa the Sunderer
+- Brynhir Thundersong
+- Dazzling Aurora
+- Baited Hook
+- Emperor's Dais
+- Star Spring

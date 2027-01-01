@@ -1,0 +1,76 @@
+legend: Kai'Sa, Daughter of the Void
+decks: 3
+cards:
+- card: Bellows Breath
+  share: 100
+  copies: 2.0
+- card: Bilgewater Tracker
+  share: 100
+  copies: 2.3
+- card: Falling Star
+  share: 100
+  copies: 3.0
+- card: Hextech Ray
+  share: 100
+  copies: 3.0
+- card: Kai'Sa, Survivor
+  share: 100
+  copies: 1.0
+- card: Lecturing Yordle
+  share: 100
+  copies: 2.3
+- card: Noxus Hopeful
+  share: 100
+  copies: 3.0
+- card: Plundering Poro
+  share: 100
+  copies: 3.0
+- card: Singularity
+  share: 100
+  copies: 1.0
+- card: Sky Splitter
+  share: 100
+  copies: 2.3
+- card: Smoke Screen
+  share: 100
+  copies: 2.0
+- card: Stupefy
+  share: 100
+  copies: 3.0
+- card: Temporal Breach
+  share: 100
+  copies: 1.3
+- card: The Empyrean
+  share: 100
+  copies: 2.7
+- card: Thousand-Tailed Watcher
+  share: 100
+  copies: 3.0
+- card: Time Warp
+  share: 100
+  copies: 2.0
+- card: Ferrous Forerunner
+  share: 67
+  copies: 1.5
+- card: Brittle Steel
+  share: 33
+  copies: 1.0
+- card: Get Excited!
+  share: 33
+  copies: 1.0
+- card: Lost to the Sands
+  share: 33
+  copies: 1.0
+- card: Piltovan Guidebot
+  share: 33
+  copies: 2.0
+- card: Void Seeker
+  share: 33
+  copies: 1.0
+runes:
+- card: Fury Rune
+  share: 100
+  copies: 6.7
+- card: Mind Rune
+  share: 100
+  copies: 5.3

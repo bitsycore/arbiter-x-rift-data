@@ -1,0 +1,46 @@
+# source: https://riftwatch.gg/decks/bristol-2/
+# event or product: Bristol Showdown 2026 (503 players; via riftwatch.gg)
+# date: 2026-09-26/27
+# level: 4
+# placement: 2nd
+# note: legal under the 2026-11-23 ban list
+
+Legend
+1 Azir, Emperor of the Sands
+
+Champion
+1 Azir, Sovereign
+
+Main Deck
+1 Vi, Peacekeeper
+1 Charm
+3 Defy
+1 En Garde
+2 Deathgrip
+3 Discipline
+3 Hidden Blade
+3 Back Off
+3 Guards!
+3 Arise!
+3 Doran's Shield
+3 Eye of the Herald
+3 Soul Sword
+3 Brutalizer
+1 Hand Hammer
+3 B.F. Sword
+
+Battlefields
+1 Hall of Legends
+1 Ornn's Forge
+1 Trifarian War Camp
+
+Rune Pool
+6 Calm Rune
+6 Order Rune
+
+Sideboard
+1 Charm
+2 Decree of Focus
+2 Decree of Unity
+3 Salvage
+2 Ashe, Focused

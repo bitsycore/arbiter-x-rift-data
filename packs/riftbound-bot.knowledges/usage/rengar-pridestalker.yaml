@@ -1,0 +1,67 @@
+legend: Rengar, Pridestalker
+decks: 2
+cards:
+- card: Elnuk Herd
+  share: 100
+  copies: 3.0
+- card: Ferrous Forerunner
+  share: 100
+  copies: 1.0
+- card: First Mate
+  share: 100
+  copies: 2.5
+- card: Gem Jammer
+  share: 100
+  copies: 1.0
+- card: Grim Apothecary
+  share: 100
+  copies: 3.0
+- card: Inferna
+  share: 100
+  copies: 2.0
+- card: Irresistible Faefolk
+  share: 100
+  copies: 3.0
+- card: Kai'Sa, Survivor
+  share: 100
+  copies: 3.0
+- card: Kinkou Initiate
+  share: 100
+  copies: 3.0
+- card: Nidalee, Cat Form
+  share: 100
+  copies: 1.5
+- card: Noxus Hopeful
+  share: 100
+  copies: 3.0
+- card: Pit Rookie
+  share: 100
+  copies: 3.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Rampage
+  share: 100
+  copies: 2.0
+- card: Rengar, Trophy Hunter
+  share: 100
+  copies: 1.0
+- card: Sabotage
+  share: 100
+  copies: 1.5
+- card: Thrill of the Hunt
+  share: 100
+  copies: 2.5
+- card: Darius, Trifarian
+  share: 50
+  copies: 1.0
+- card: Stalwart Goatherd
+  share: 50
+  copies: 1.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 8.0
+- card: Fury Rune
+  share: 100
+  copies: 4.0

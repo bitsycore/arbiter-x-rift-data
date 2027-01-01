@@ -1,0 +1,127 @@
+legend: Akali, Rogue Assassin
+decks: 3
+cards:
+- card: Lonely Poro
+  share: 100
+  copies: 2.7
+- card: Akali, Deadly Weapon
+  share: 67
+  copies: 1.0
+- card: Back Off
+  share: 67
+  copies: 1.5
+- card: Blitzcrank, Impassive
+  share: 67
+  copies: 2.0
+- card: Blood Rush
+  share: 67
+  copies: 1.5
+- card: Defy
+  share: 67
+  copies: 3.0
+- card: Discipline
+  share: 67
+  copies: 3.0
+- card: En Garde
+  share: 67
+  copies: 1.0
+- card: Falling Star
+  share: 67
+  copies: 2.5
+- card: Ferrous Forerunner
+  share: 67
+  copies: 2.0
+- card: Guardian Angel
+  share: 67
+  copies: 2.0
+- card: Kai'Sa, Survivor
+  share: 67
+  copies: 3.0
+- card: Long Sword
+  share: 67
+  copies: 3.0
+- card: Scuttle Crab
+  share: 67
+  copies: 3.0
+- card: Shuriken Flip
+  share: 67
+  copies: 3.0
+- card: Twilight Shroud
+  share: 67
+  copies: 1.0
+- card: Akali, Silent
+  share: 33
+  copies: 1.0
+- card: Arena Kingpin
+  share: 33
+  copies: 2.0
+- card: Baccai Reaper
+  share: 33
+  copies: 2.0
+- card: Charm
+  share: 33
+  copies: 2.0
+- card: Chemtech Enforcer
+  share: 33
+  copies: 2.0
+- card: Cleave
+  share: 33
+  copies: 3.0
+- card: Clockwork Keeper
+  share: 33
+  copies: 2.0
+- card: Darius, Trifarian
+  share: 33
+  copies: 1.0
+- card: Eager Drakehound
+  share: 33
+  copies: 3.0
+- card: Feral Strength
+  share: 33
+  copies: 1.0
+- card: Hextech Ray
+  share: 33
+  copies: 3.0
+- card: Hunker Down
+  share: 33
+  copies: 1.0
+- card: Irelia, Fervent
+  share: 33
+  copies: 3.0
+- card: Jhin, Murderous Artist
+  share: 33
+  copies: 3.0
+- card: Legion Rearguard
+  share: 33
+  copies: 2.0
+- card: Mournful Witness
+  share: 33
+  copies: 3.0
+- card: Not So Fast
+  share: 33
+  copies: 1.0
+- card: Noxus Hopeful
+  share: 33
+  copies: 2.0
+- card: Sharkling
+  share: 33
+  copies: 3.0
+- card: Smite
+  share: 33
+  copies: 2.0
+- card: Sterak's Gage
+  share: 33
+  copies: 1.0
+- card: Vilemaw
+  share: 33
+  copies: 2.0
+- card: Wielder of Water
+  share: 33
+  copies: 2.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 5.0
+- card: Fury Rune
+  share: 100
+  copies: 7.0

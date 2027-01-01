@@ -1,0 +1,46 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/?mazzi=tutti#mazzo-e2c61536
+# event or product: Budapest Showdown 2026 - Main event (545 players, TopDeck.gg; tournament data courtesy of TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 176th
+# note: lower-placing pick at an event (best K'Sante at a post-ban Showdown); legal under the 2026-11-23 Standard ban list
+
+Legend
+1 K'Sante, Pride of Nazumah
+
+Champion
+1 K'Sante, Dauntless
+
+Main Deck
+3 Akali, Silent
+2 First Mate
+2 Mutated Mouser
+3 Pit Rookie
+3 Rengar, Trophy Hunter
+2 Ruin Runner
+3 Scuttle Crab
+2 Back Off
+2 Block
+2 Charm
+3 Defy
+3 Discipline
+3 Ntofo Strikes
+3 Punch First
+3 Nazuman Ntofo
+
+Battlefields
+1 Amateur Recital
+1 Grove of the God-Willow
+1 Seat of Power
+
+Rune Pool
+6 Body Rune
+6 Calm Rune
+
+Sideboard
+2 Decree of Focus
+2 Decree of Strength
+2 Graves, Blasting Through
+1 Hush
+1 Not So Fast
+2 Stalwart Goatherd

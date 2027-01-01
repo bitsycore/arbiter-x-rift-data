@@ -1,0 +1,109 @@
+legend: Fiora, Grand Duelist
+decks: 2
+cards:
+- card: Pit Rookie
+  share: 100
+  copies: 2.5
+- card: Punch First
+  share: 100
+  copies: 2.5
+- card: Riposte
+  share: 100
+  copies: 2.0
+- card: B.F. Sword
+  share: 50
+  copies: 3.0
+- card: Dauntless Vanguard
+  share: 50
+  copies: 2.0
+- card: Divining Shells
+  share: 50
+  copies: 2.0
+- card: Doran's Blade
+  share: 50
+  copies: 3.0
+- card: Elder Dragon
+  share: 50
+  copies: 2.0
+- card: Fiora, Peerless
+  share: 50
+  copies: 2.0
+- card: Fiora, Victorious
+  share: 50
+  copies: 1.0
+- card: Fiora, Worthy
+  share: 50
+  copies: 1.0
+- card: Jaull-Fish
+  share: 50
+  copies: 2.0
+- card: Kayle, Justified
+  share: 50
+  copies: 3.0
+- card: Kinkou Initiate
+  share: 50
+  copies: 2.0
+- card: Laurent Duelist
+  share: 50
+  copies: 2.0
+- card: Lucian, Merciless
+  share: 50
+  copies: 2.0
+- card: Mordekaiser, Dominating
+  share: 50
+  copies: 3.0
+- card: Poppy, Paragon
+  share: 50
+  copies: 2.0
+- card: Portable Portal
+  share: 50
+  copies: 2.0
+- card: Rampage
+  share: 50
+  copies: 2.0
+- card: Rengar, Trophy Hunter
+  share: 50
+  copies: 3.0
+- card: Rift Herald
+  share: 50
+  copies: 3.0
+- card: Royal Guard
+  share: 50
+  copies: 2.0
+- card: Sacred Shears
+  share: 50
+  copies: 1.0
+- card: Sacrifice
+  share: 50
+  copies: 3.0
+- card: Shepherd's Heirloom
+  share: 50
+  copies: 3.0
+- card: Show of Strength
+  share: 50
+  copies: 2.0
+- card: Strike Down
+  share: 50
+  copies: 3.0
+- card: Unsung Hero
+  share: 50
+  copies: 2.0
+- card: Vengeance
+  share: 50
+  copies: 2.0
+- card: Veteran Poro
+  share: 50
+  copies: 2.0
+- card: Warmog's Armor
+  share: 50
+  copies: 3.0
+- card: Yone, Blademaster
+  share: 50
+  copies: 1.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.5
+- card: Order Rune
+  share: 100
+  copies: 5.5

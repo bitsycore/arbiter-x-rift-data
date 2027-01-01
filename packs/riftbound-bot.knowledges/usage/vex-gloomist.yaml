@@ -1,0 +1,178 @@
+legend: Vex, Gloomist
+decks: 4
+cards:
+- card: Back Off
+  share: 100
+  copies: 2.3
+- card: Vex, Apathetic
+  share: 100
+  copies: 1.5
+- card: Bedeviling Stranger
+  share: 75
+  copies: 3.0
+- card: Boots of Swiftness
+  share: 75
+  copies: 2.0
+- card: Defy
+  share: 75
+  copies: 3.0
+- card: Discipline
+  share: 75
+  copies: 2.3
+- card: Evelynn, Entrancing
+  share: 75
+  copies: 1.3
+- card: Switcheroo
+  share: 75
+  copies: 1.7
+- card: Abandon
+  share: 50
+  copies: 1.0
+- card: Astral Heron
+  share: 50
+  copies: 3.0
+- card: Charm
+  share: 50
+  copies: 1.5
+- card: Existential Dread
+  share: 50
+  copies: 1.5
+- card: Gust
+  share: 50
+  copies: 1.5
+- card: Mutated Mouser
+  share: 50
+  copies: 2.5
+- card: Pyke, Returned
+  share: 50
+  copies: 1.0
+- card: Rebuke
+  share: 50
+  copies: 1.0
+- card: Ride the Wind
+  share: 50
+  copies: 1.0
+- card: Shadow
+  share: 50
+  copies: 2.0
+- card: Sneaky Deckhand
+  share: 50
+  copies: 3.0
+- card: Star-Crossed
+  share: 50
+  copies: 1.5
+- card: Tideturner
+  share: 50
+  copies: 1.5
+- card: Allay, Eager Admirer
+  share: 25
+  copies: 2.0
+- card: Baron Nashor
+  share: 25
+  copies: 1.0
+- card: Blast Cone
+  share: 25
+  copies: 2.0
+- card: Combat Experience
+  share: 25
+  copies: 2.0
+- card: Edge of Night
+  share: 25
+  copies: 1.0
+- card: Ember Monk
+  share: 25
+  copies: 2.0
+- card: Enthusiastic Promoter
+  share: 25
+  copies: 1.0
+- card: Fizz, Trickster
+  share: 25
+  copies: 1.0
+- card: Guardian Angel
+  share: 25
+  copies: 2.0
+- card: Herald of Spring
+  share: 25
+  copies: 2.0
+- card: Iascylla
+  share: 25
+  copies: 1.0
+- card: Irelia, Fervent
+  share: 25
+  copies: 1.0
+- card: Janna, Savior
+  share: 25
+  copies: 1.0
+- card: K'Sante, Dauntless
+  share: 25
+  copies: 2.0
+- card: Kha'Zix, Mutating Horror
+  share: 25
+  copies: 2.0
+- card: Megatusk
+  share: 25
+  copies: 1.0
+- card: Mister Root
+  share: 25
+  copies: 2.0
+- card: Monch
+  share: 25
+  copies: 1.0
+- card: Mosstomper
+  share: 25
+  copies: 2.0
+- card: Nami, Headstrong
+  share: 25
+  copies: 1.0
+- card: Not So Fast
+  share: 25
+  copies: 1.0
+- card: Overzealous Fan
+  share: 25
+  copies: 3.0
+- card: Scryer's Bloom
+  share: 25
+  copies: 1.0
+- card: Siren's Song
+  share: 25
+  copies: 1.0
+- card: Skyward Strike
+  share: 25
+  copies: 2.0
+- card: Sona, Harmonious
+  share: 25
+  copies: 3.0
+- card: Soul Sword
+  share: 25
+  copies: 2.0
+- card: Steel Paws
+  share: 25
+  copies: 3.0
+- card: The Good Stuff
+  share: 25
+  copies: 2.0
+- card: Tornado Warrior
+  share: 25
+  copies: 3.0
+- card: Trevor Snoozebottom
+  share: 25
+  copies: 2.0
+- card: Vex, Cheerless
+  share: 25
+  copies: 1.0
+- card: Vex, Mocking
+  share: 25
+  copies: 2.0
+- card: Vilemaw
+  share: 25
+  copies: 2.0
+- card: Wuju Apprentice
+  share: 25
+  copies: 3.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 5.8
+- card: Chaos Rune
+  share: 100
+  copies: 6.3

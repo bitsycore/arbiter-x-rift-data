@@ -1,0 +1,48 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/convergence-4/#mazzo-fa6910f2
+# event or product: Convergence IV, online (272 registered, 227 played per riftbound.org; TopDeck.gg; tournament data courtesy of TopDeck.gg)
+# date: 2026-10-31
+# level: 3
+# placement: 31st (Top 32)
+# note: played before the 2026-11-23 bans but contains no banned card (champion is the special printing "Seraphine, Not Alone (SP)", written by its card name); no Seraphine list reached Top 64 at a large post-ban event; legal under the 2026-11-23 Standard ban list
+
+Legend
+1 Seraphine, Starry-Eyed Songstress
+
+Champion
+1 Seraphine, Not Alone
+
+Main Deck
+3 Carrion Dredger
+3 Ravenbloom Student
+2 Soraka, Wanderer
+3 Strigian Oracle
+3 Watchful Sentry
+3 Bellows Breath
+2 Dredge Up
+3 Eclipse
+3 Encore
+1 Hidden Blade
+3 Imperial Decree
+1 Ki Barrier
+2 Raucous Anthem
+1 Salvage
+2 Sprite Burst
+3 Stupefy
+1 Time Warp
+
+Battlefields
+1 Black Rose Sanctum
+1 Seat of Power
+1 Targon's Peak
+
+Rune Pool
+6 Mind Rune
+6 Order Rune
+
+Sideboard
+1 Convergent Mutation
+2 Decree of Insight
+2 Decree of Unity
+1 Ki Barrier
+2 Mel, Newly Awakened
+2 Salvage

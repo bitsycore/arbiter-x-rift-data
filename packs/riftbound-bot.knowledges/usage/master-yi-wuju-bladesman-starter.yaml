@@ -1,0 +1,121 @@
+legend: Master Yi, Wuju Bladesman (Starter)
+decks: 4
+cards:
+- card: En Garde
+  share: 100
+  copies: 2.3
+- card: Alpha Strike
+  share: 75
+  copies: 1.0
+- card: Charm
+  share: 75
+  copies: 3.0
+- card: Defy
+  share: 75
+  copies: 3.0
+- card: Discipline
+  share: 75
+  copies: 3.0
+- card: First Mate
+  share: 75
+  copies: 2.7
+- card: Lonely Poro
+  share: 75
+  copies: 3.0
+- card: Master Yi, Tempered
+  share: 75
+  copies: 1.0
+- card: Pit Rookie
+  share: 75
+  copies: 2.7
+- card: Punch First
+  share: 75
+  copies: 3.0
+- card: Rampage
+  share: 75
+  copies: 1.3
+- card: Rengar, Trophy Hunter
+  share: 75
+  copies: 3.0
+- card: Ruin Runner
+  share: 75
+  copies: 2.0
+- card: Scuttle Crab
+  share: 75
+  copies: 3.0
+- card: Irelia, Fervent
+  share: 50
+  copies: 1.5
+- card: Not So Fast
+  share: 50
+  copies: 1.0
+- card: Onslaught
+  share: 50
+  copies: 1.0
+- card: Sabotage
+  share: 50
+  copies: 1.5
+- card: Tomb-Raider Barbara
+  share: 50
+  copies: 1.0
+- card: Cannon Barrage
+  share: 25
+  copies: 3.0
+- card: Confront
+  share: 25
+  copies: 2.0
+- card: Elnuk Herd
+  share: 25
+  copies: 3.0
+- card: Gentlemen's Duel
+  share: 25
+  copies: 3.0
+- card: Guardian Angel
+  share: 25
+  copies: 2.0
+- card: Highlander
+  share: 25
+  copies: 2.0
+- card: Master Yi, Honed
+  share: 25
+  copies: 2.0
+- card: Master Yi, Meditative
+  share: 25
+  copies: 2.0
+- card: Meditation
+  share: 25
+  copies: 3.0
+- card: Mobilize
+  share: 25
+  copies: 3.0
+- card: Mountain Drake
+  share: 25
+  copies: 2.0
+- card: Playful Phantom
+  share: 25
+  copies: 3.0
+- card: Stalwart Poro
+  share: 25
+  copies: 3.0
+- card: Sterak's Gage
+  share: 25
+  copies: 1.0
+- card: Stormclaw Ursine
+  share: 25
+  copies: 3.0
+- card: Twilight Shroud
+  share: 25
+  copies: 1.0
+- card: Wielder of Water
+  share: 25
+  copies: 3.0
+- card: Zephyr Sage
+  share: 25
+  copies: 3.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.8
+- card: Calm Rune
+  share: 100
+  copies: 5.3

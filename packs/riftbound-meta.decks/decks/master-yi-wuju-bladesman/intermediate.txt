@@ -1,0 +1,50 @@
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-36/ (list as saved from https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/)
+# event or product: Budapest Showdown 2026 - Main event (545 players; data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 36th (Top 64)
+# note: lower-placing pick from a major event (level 2); post-2026-11-23 ban list, no banned card
+
+Legend
+1 Master Yi, Wuju Bladesman (Starter)
+
+Champion
+1 Master Yi, Tempered
+
+Main Deck
+2 First Mate
+1 Irelia, Fervent
+3 Lonely Poro
+3 Pit Rookie
+3 Rengar, Trophy Hunter
+2 Ruin Runner
+3 Scuttle Crab
+1 Tomb-Raider Barbara
+1 Alpha Strike
+3 Charm
+3 Defy
+3 Discipline
+2 En Garde
+1 Onslaught
+3 Punch First
+2 Rampage
+2 Sabotage
+1 Twilight Shroud
+
+Battlefields
+1 Grove of the God-Willow
+1 Seat of Power
+1 Vilemaw's Lair
+
+Rune Pool
+7 Body Rune
+5 Calm Rune
+
+Sideboard
+1 Back Off
+2 Decree of Focus
+2 Decree of Strength
+1 Fiora, Peerless
+1 Not So Fast
+1 Ruin Runner
+2 Stalwart Goatherd

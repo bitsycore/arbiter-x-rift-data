@@ -1,0 +1,55 @@
+legend: Annie, Dark Child (Starter)
+decks: 1
+cards:
+- card: Annie, Fiery
+  share: 100
+  copies: 2.0
+- card: Annie, Stubborn
+  share: 100
+  copies: 2.0
+- card: Disintegrate
+  share: 100
+  copies: 3.0
+- card: Firestorm
+  share: 100
+  copies: 3.0
+- card: Flash
+  share: 100
+  copies: 2.0
+- card: Gust
+  share: 100
+  copies: 3.0
+- card: Incinerate
+  share: 100
+  copies: 3.0
+- card: Maddened Marauder
+  share: 100
+  copies: 3.0
+- card: Morbid Return
+  share: 100
+  copies: 3.0
+- card: Mystic Poro
+  share: 100
+  copies: 3.0
+- card: Pouty Poro
+  share: 100
+  copies: 2.0
+- card: Sai Scout
+  share: 100
+  copies: 3.0
+- card: Sneaky Deckhand
+  share: 100
+  copies: 3.0
+- card: Tibbers
+  share: 100
+  copies: 2.0
+- card: Traveling Merchant
+  share: 100
+  copies: 3.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 6.0
+- card: Fury Rune
+  share: 100
+  copies: 6.0

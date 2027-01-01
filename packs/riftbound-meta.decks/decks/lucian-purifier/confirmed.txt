@@ -1,0 +1,46 @@
+# source: https://riftwatch.gg/decks/los-angeles-best-25/
+# event or product: Los Angeles Regional Qualifier 2026 (2,165 players; Best-Of Lucian, via riftwatch.gg)
+# date: 2026-09-25/27
+# level: 3
+# placement: 25th
+# note: legal under the 2026-11-23 ban list. The same player's Stuttgart RC list (153rd, 2026-11-06) carries a banned card
+
+Legend
+1 Lucian, Purifier
+
+Champion
+1 Lucian, Merciless
+
+Main Deck
+3 Irresistible Faefolk
+3 Legion Rearguard
+3 Kai'Sa, Survivor
+2 First Mate
+2 Kinkou Initiate
+2 Noxus Hopeful
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+3 Punch First
+3 Relentless Pursuit
+2 Falling Star
+2 Sabotage
+3 Doran's Blade
+3 Trinity Force
+2 Long Sword
+2 Skyfall of Areion
+
+Battlefields
+1 Forge of the Fluft
+1 Sunken Temple
+1 The Candlelit Sanctum
+
+Rune Pool
+7 Body Rune
+5 Fury Rune
+
+Sideboard
+2 Unyielding Spirit
+2 Brittle Steel
+2 Noxian Demolitionist
+2 Rampage
+2 Ferrous Forerunner

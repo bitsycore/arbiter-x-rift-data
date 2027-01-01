@@ -1,0 +1,45 @@
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-163/
+# event or product: Budapest Showdown 2026 (545 players; placement data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 163rd (lower-placing budget pick)
+# note: legal under the 2026-11-23 Standard ban list (checked)
+
+Legend
+1 Vi, Piltover Enforcer
+
+Champion
+1 Vi, Peacekeeper
+
+Main Deck
+3 Carrion Dredger
+2 Honest Broker
+3 Inferna
+3 Trifarian Captain
+3 Bilgewater Tracker
+3 Faithful Manufactor
+3 Hunting Dog
+3 Rengar, Pouncing
+3 Noxus Hopeful
+3 Cull the Weak
+3 Falling Star
+2 Imperial Decree
+2 Long Sword
+3 Hextech Gauntlets
+
+Battlefields
+1 Black Market
+1 Seat of Power
+1 Zaun Warrens
+
+Rune Pool
+6 Fury Rune
+6 Order Rune
+
+Sideboard
+1 Against the Odds
+2 Decree of Unity
+2 Salvage
+1 Imperial Decree
+1 Vi, Peacekeeper
+3 Ferrous Forerunner

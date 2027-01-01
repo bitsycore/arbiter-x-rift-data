@@ -1,0 +1,16 @@
+[package]
+name = "arbiter-x-kernel-rift-printings"
+description = "Reads the Riftbound card list (one YAML file per main set): ids, names, stats and printed text. No rules."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+arbiter-x-kernel.workspace = true
+serde.workspace = true
+serde_norway.workspace = true
+
+[lints]
+workspace = true

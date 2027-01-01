@@ -1,0 +1,39 @@
+# source: https://riftwatch.gg/sets/starter-decks/master-yi-proving-grounds-deck/
+# event or product: Origins: Proving Grounds (boxed starter), Master Yi deck (official Riot preconstructed deck)
+# date: 2025-10-31 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# note: Proving Grounds decks ship with a single battlefield; the next two are from the other decks of the box (added here so the deck is legal)
+# cross-checked 2026-12-13 against https://riftstorm.gg/blog/riftbound-trial-deck-list-guide and https://riftbound.gg/decks/master-yi-proving-grounds-deck-6ukyu/
+
+Legend
+1 Master Yi, Wuju Bladesman (Starter)
+
+Champion
+1 Master Yi, Meditative
+
+Main Deck
+3 Stalwart Poro
+3 Wielder of Water
+1 Master Yi, Meditative
+3 Playful Phantom
+3 Zephyr Sage
+2 Master Yi, Honed
+3 Stormclaw Ursine
+2 Mountain Drake
+3 En Garde
+3 Cannon Barrage
+2 Confront
+3 Meditation
+3 Mobilize
+2 Highlander
+3 Gentlemen's Duel
+
+Battlefields
+1 Fortified Position
+1 Startipped Peak
+1 Trifarian War Camp
+
+Rune Pool
+6 Body Rune
+6 Calm Rune

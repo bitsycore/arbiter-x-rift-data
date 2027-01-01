@@ -1,0 +1,49 @@
+# source: https://riftwatch.gg/decks/qingdao-regional-open-2026-12-05-1/
+# event or product: Qingdao Regional Open 2026 (1,240 players; decklist published by Riftbound's official account in China, via riftwatch.gg)
+# date: 2026-12-05/06
+# level: 4
+# placement: 1st
+# note: legal under the 2026-11-23 ban list
+
+Legend
+1 Kennen, Heart of the Tempest
+
+Champion
+1 Kennen, Storm of Shuriken
+
+Main Deck
+3 Bedeviling Stranger
+3 Traveling Merchant
+3 Trifarian Captain
+1 Cemetery Attendant
+2 Fizz, Trickster
+3 Tornado Warrior
+3 Tail-Cloaked Matriarch
+2 Vex, Apathetic
+2 Gust
+3 Lightning Rush
+1 An Offer You Can't Refuse
+2 Ride the Wind
+2 Switcheroo
+2 Star-Crossed
+3 Seal of Discord
+2 Boots of Swiftness
+2 Edge of Night
+
+Battlefields
+1 Minefield
+1 Trifarian War Camp
+1 Zaun Warrens
+
+Rune Pool
+9 Chaos Rune
+3 Order Rune
+
+Sideboard
+1 Gust
+2 An Offer You Can't Refuse
+2 Decree of Unity
+1 Rebuke
+1 Switcheroo
+2 Hunting Dog
+1 Vex, Apathetic

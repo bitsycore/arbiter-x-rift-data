@@ -1,0 +1,224 @@
+- id: ogs-001-024
+  name: "Annie, Fiery"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 5
+  power: 1
+  might: 4
+  tags: [Annie, Noxus]
+  rarity: Epic
+  text: "Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)"
+- id: ogs-002-024
+  name: Firestorm
+  type: Spell
+  domains: [Fury]
+  energy: 6
+  power: 1
+  rarity: Uncommon
+  text: Deal 3 to all enemy units at a battlefield.
+- id: ogs-003-024
+  name: Incinerate
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield."
+- id: ogs-004-024
+  name: "Master Yi, Meditative"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 5
+  power: 1
+  might: 4
+  tags: [Master Yi, Ionia]
+  rarity: Rare
+  text: "While you have 8+ runes, I have +4 :rb_might:."
+- id: ogs-005-024
+  name: Zephyr Sage
+  type: Unit
+  domains: [Calm]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Ionia, Bird]
+  rarity: Uncommon
+  text: "[Shield] (+1 :rb_might: while I'm a defender.)"
+- id: ogs-006-024
+  name: "Lux, Illuminated"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [Lux, Demacia]
+  rarity: Rare
+  text: "When you play a spell that costs :rb_energy_5: or more, give me +3 :rb_might: this turn."
+- id: ogs-007-024
+  name: "Garen, Rugged"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [Elite, Garen, Demacia]
+  rarity: Rare
+  text: "[Assault 2], [Shield 2] (+2 :rb_might: while I'm an attacker or defender.)"
+- id: ogs-008-024
+  name: Gentlemen's Duel
+  type: Spell
+  domains: [Body]
+  energy: 6
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nGive a friendly unit +3 :rb_might: this turn. Then choose an enemy unit. They deal damage equal to their Mights to each other."
+- id: ogs-009-024
+  name: "Master Yi, Honed"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 7
+  power: 1
+  might: 6
+  tags: [Master Yi, Ionia]
+  rarity: Epic
+  text: "[Ganking] (I can move from battlefield to battlefield.)\nI enter ready."
+- id: ogs-010-024
+  name: "Annie, Stubborn"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Annie, Noxus]
+  rarity: Rare
+  text: "When you play me, return a spell from your trash to your hand."
+- id: ogs-011-024
+  name: Flash
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nMove up to 2 friendly units to base."
+- id: ogs-012-024
+  name: Blast of Power
+  type: Spell
+  domains: [Order]
+  energy: 6
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield."
+- id: ogs-013-024
+  name: "Garen, Commander"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [Elite, Garen, Demacia]
+  rarity: Epic
+  text: "Other friendly units have +1 :rb_might: here."
+- id: ogs-014-024
+  name: "Lux, Crownguard"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 4
+  might: 2
+  tags: [Lux, Demacia]
+  rarity: Epic
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_energy_2:. Use only to play spells. (Abilities that add resources can't be reacted to.)"
+  reprints: [ven-sp6-006]
+- id: ogs-015-024
+  name: Recruit the Vanguard
+  type: Spell
+  domains: [Order]
+  energy: 6
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nPlay four 1 :rb_might: Recruit unit tokens. (They can be played to your base or to battlefields you control.)"
+- id: ogs-016-024
+  name: Vanguard Attendant
+  type: Unit
+  domains: [Order]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [Elite, Demacia]
+  rarity: Common
+  text: I enter ready.
+- id: ogs-017-024
+  name: "Annie, Dark Child (Starter)"
+  type: Legend
+  supertype: Champion
+  domains: [Fury, Chaos]
+  tags: [Annie]
+  rarity: Rare
+  text: "At the end of your turn, ready 2 runes."
+- id: ogs-018-024
+  name: Tibbers
+  type: Unit
+  supertype: Signature
+  domains: [Fury, Chaos]
+  energy: 8
+  power: 2
+  might: 7
+  tags: [Annie]
+  rarity: Epic
+  text: "When you play me, deal 3 to all units at battlefields."
+- id: ogs-019-024
+  name: "Master Yi, Wuju Bladesman (Starter)"
+  type: Legend
+  supertype: Champion
+  domains: [Calm, Body]
+  tags: [Master Yi]
+  rarity: Rare
+  text: "While a friendly unit defends alone, it gets +2 :rb_might:."
+- id: ogs-020-024
+  name: Highlander
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Body]
+  energy: 4
+  tags: [Master Yi]
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. The next time it dies this turn, recall it exhausted instead. (Send it to base. This isn't a move.)"
+- id: ogs-021-024
+  name: "Lux, Lady of Luminosity (Starter)"
+  type: Legend
+  supertype: Champion
+  domains: [Mind, Order]
+  tags: [Lux]
+  rarity: Rare
+  text: "When you play a spell that costs :rb_energy_5: or more, draw 1."
+- id: ogs-022-024
+  name: Final Spark
+  type: Spell
+  supertype: Signature
+  domains: [Mind, Order]
+  energy: 8
+  tags: [Lux]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nDeal 8 to a unit."
+- id: ogs-023-024
+  name: "Garen, Might of Demacia (Starter)"
+  type: Legend
+  supertype: Champion
+  domains: [Body, Order]
+  tags: [Garen]
+  rarity: Rare
+  text: "When you conquer, if you have 4+ units at that battlefield, draw 2."
+- id: ogs-024-024
+  name: Decisive Strike
+  type: Spell
+  supertype: Signature
+  domains: [Body, Order]
+  energy: 5
+  power: 1
+  tags: [Garen]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nGive friendly units +2 :rb_might: this turn."

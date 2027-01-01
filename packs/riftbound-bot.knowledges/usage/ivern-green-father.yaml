@@ -1,0 +1,70 @@
+legend: Ivern, Green Father
+decks: 1
+cards:
+- card: Affectionate Poro
+  share: 100
+  copies: 1.0
+- card: Astral Heron
+  share: 100
+  copies: 3.0
+- card: Back Off
+  share: 100
+  copies: 2.0
+- card: Blitzcrank, Impassive
+  share: 100
+  copies: 2.0
+- card: Daisy!
+  share: 100
+  copies: 1.0
+- card: Defy
+  share: 100
+  copies: 3.0
+- card: Discipline
+  share: 100
+  copies: 2.0
+- card: Emperor's Divide
+  share: 100
+  copies: 2.0
+- card: Fallen Feline
+  share: 100
+  copies: 1.0
+- card: Flurry of Feathers
+  share: 100
+  copies: 1.0
+- card: Friendship
+  share: 100
+  copies: 2.0
+- card: Frisky Hunter
+  share: 100
+  copies: 3.0
+- card: Hidden Blade
+  share: 100
+  copies: 2.0
+- card: Ivern, Nurturer
+  share: 100
+  copies: 2.0
+- card: Mutated Mouser
+  share: 100
+  copies: 3.0
+- card: Not So Fast
+  share: 100
+  copies: 1.0
+- card: Raucous Anthem
+  share: 100
+  copies: 2.0
+- card: Stalwart Poro
+  share: 100
+  copies: 3.0
+- card: Trusty Ramhound
+  share: 100
+  copies: 3.0
+- card: Vilemaw
+  share: 100
+  copies: 1.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 7.0
+- card: Order Rune
+  share: 100
+  copies: 5.0

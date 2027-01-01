@@ -1,0 +1,51 @@
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-46/
+# selected via: https://www.vrsus.io/the-best-budget-riftbound-decks-at-showdown-manila/ (VRSUS budget picks, 2026-12-01)
+# event or product: Manila Showdown 2026 (513 players; data by TopDeck.gg, credit TopDeck.gg), budget list (picked by VRSUS)
+# date: 2026-11-28/29
+# level: 2
+# placement: 46th
+# note: VRSUS links its pick on riftdecks.com (HTTP 403); this is the best-placed Manila Irelia and runs every card the article names (Irelia, Fervent, Defiant Dance, Scuttle Crab, Switcheroo, Guardian Angel)
+
+Legend
+1 Irelia, Blade Dancer
+
+Champion
+1 Irelia, Fervent
+
+Main Deck
+1 Lonely Poro
+3 Scuttle Crab
+2 Tideturner
+2 Akali, Silent
+2 Charm
+3 Defiant Dance
+3 Defy
+1 En Garde
+1 Hush
+1 Twilight Shroud
+2 Battle Preparations
+3 Discipline
+2 Ride the Wind
+1 Switcheroo
+3 Find Your Center
+3 Guardian Angel
+3 Boots of Swiftness
+3 The Good Stuff
+
+Battlefields
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+1 Rockfall Path
+
+Rune Pool
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard
+1 Decree of Focus
+2 Twilight Shroud
+1 Lonely Poro
+1 Rebuke
+1 Star-Crossed
+3 Adaptatron
+1 Akali, Silent

@@ -1,0 +1,47 @@
+# source: https://riftwatch.gg/sets/starter-decks/vi-champion-deck/
+# event or product: Unleashed Champion Deck: Vi (official Riot preconstructed deck)
+# date: 2026-05-08 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# legality: riftwatch marks Star Spring as banned in Standard Constructed (2026-11-23)
+# cross-checked against https://github.com/joeyshi12/rift-showdown/tree/main/data/precons (vi--vex-champion-decks.txt)
+
+Legend
+1 Vi, Piltover Enforcer
+
+Champion
+1 Vi, Destructive
+
+Main Deck
+2 Carrion Dredger
+3 Inferna
+2 Crimson Pigeons
+2 Loyal Poro
+2 Sharkling
+2 Mageseeker Investigator
+1 Rengar, Unseen
+1 Vi, Hotheaded
+1 Arena Kingpin
+2 Lord Broadmane
+2 Vi, Peacekeeper
+1 Xerath, Freed
+2 Towering Pairofant
+2 Yeti Brawler
+2 Vault Breaker
+1 Soul Harvest
+1 Tactical Retreat
+1 Upstage Comedy
+2 Right of Conquest
+2 Square Up
+2 Serrated Dirk
+2 Divining Shells
+1 Hextech Gauntlets
+
+Battlefields
+1 Star Spring
+1 Trapping Grounds
+1 Valley of Idols
+
+Rune Pool
+6 Fury Rune
+6 Order Rune

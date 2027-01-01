@@ -1,0 +1,50 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 4
+# placement: 3rd
+# note: post-2026-11-23 ban list, re-checked: no banned card
+
+Legend
+1 Master Yi, Wuju Bladesman (Starter) (OGS-019/024)
+
+Champion
+1 Master Yi, Tempered (UNL-113/219)
+
+Main Deck
+3 Elnuk Herd (RAD-081/167)
+3 First Mate (OGN-132/298)
+3 Lonely Poro (SFD-036/221)
+3 Pit Rookie (OGN-136/298)
+3 Rengar, Trophy Hunter (UNL-120/219)
+2 Ruin Runner (SFD-105/221)
+3 Scuttle Crab (UNL-053/219)
+1 Alpha Strike (UNL-192/219)
+3 Charm (OGN-043/298)
+3 Defy (OGN-045/298)
+3 Discipline (OGN-058/298)
+2 En Garde (OGN-046/298)
+1 Not So Fast (SFD-045/221)
+1 Onslaught (VEN-81/246)
+3 Punch First (SFD-097/221)
+1 Rampage (VEN-83/246)
+1 Sterak's Gage (SFD-056/221)
+
+Battlefields
+1 Grove of the God-Willow (OGN-280/298)
+1 Power Nexus (SFD-214/221)
+1 Seat of Power (SFD-217/221)
+
+Rune Pool
+7 Body Rune (OGN-126/298)
+5 Calm Rune (OGN-042/298)
+
+Sideboard
+2 Alpha Strike (UNL-192/219)
+1 Decree of Focus (VEN-40/246)
+1 Hush (RAD-041/167)
+3 Nami, Headstrong (UNL-052/219)
+1 Not So Fast (SFD-045/221)
+1 Ruin Runner (SFD-105/221)
+1 Twilight Shroud (VEN-31/246)

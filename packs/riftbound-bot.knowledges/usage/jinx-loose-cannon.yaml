@@ -1,0 +1,64 @@
+legend: Jinx, Loose Cannon
+decks: 1
+cards:
+- card: Blazing Scorcher
+  share: 100
+  copies: 2.0
+- card: Brazen Buccaneer
+  share: 100
+  copies: 3.0
+- card: Cemetery Attendant
+  share: 100
+  copies: 2.0
+- card: Chemtech Enforcer
+  share: 100
+  copies: 3.0
+- card: Fading Memories
+  share: 100
+  copies: 2.0
+- card: Fight or Flight
+  share: 100
+  copies: 3.0
+- card: Flame Chompers
+  share: 100
+  copies: 3.0
+- card: Get Excited!
+  share: 100
+  copies: 2.0
+- card: Gust
+  share: 100
+  copies: 3.0
+- card: Jinx, Demolitionist
+  share: 100
+  copies: 1.0
+- card: Magma Wurm
+  share: 100
+  copies: 1.0
+- card: Raging Soul
+  share: 100
+  copies: 3.0
+- card: Rhasa the Sunderer
+  share: 100
+  copies: 1.0
+- card: Scrapheap
+  share: 100
+  copies: 3.0
+- card: Traveling Merchant
+  share: 100
+  copies: 3.0
+- card: Undercover Agent
+  share: 100
+  copies: 2.0
+- card: Vi, Destructive
+  share: 100
+  copies: 1.0
+- card: Void Seeker
+  share: 100
+  copies: 2.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 6.0
+- card: Fury Rune
+  share: 100
+  copies: 6.0

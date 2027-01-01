@@ -1,0 +1,160 @@
+legend: Vi, Piltover Enforcer
+decks: 4
+cards:
+- card: Hextech Gauntlets
+  share: 100
+  copies: 2.5
+- card: Vi, Peacekeeper
+  share: 100
+  copies: 1.3
+- card: Bilgewater Tracker
+  share: 75
+  copies: 1.7
+- card: Falling Star
+  share: 75
+  copies: 2.3
+- card: Honest Broker
+  share: 75
+  copies: 2.7
+- card: Long Sword
+  share: 75
+  copies: 2.0
+- card: Rengar, Pouncing
+  share: 75
+  copies: 1.7
+- card: Rengar, Unseen
+  share: 75
+  copies: 1.3
+- card: Trifarian Captain
+  share: 75
+  copies: 3.0
+- card: Carrion Dredger
+  share: 50
+  copies: 2.5
+- card: Cleave
+  share: 50
+  copies: 2.0
+- card: Deathgrip
+  share: 50
+  copies: 1.0
+- card: Gem Jammer
+  share: 50
+  copies: 2.5
+- card: Hidden Blade
+  share: 50
+  copies: 2.0
+- card: Inferna
+  share: 50
+  copies: 3.0
+- card: Jhin, Murderous Artist
+  share: 50
+  copies: 2.5
+- card: Kai'Sa, Survivor
+  share: 50
+  copies: 2.5
+- card: Kennen, Keeper of Balance
+  share: 50
+  copies: 2.0
+- card: Noxus Hopeful
+  share: 50
+  copies: 2.5
+- card: Pyke, Dockside Butcher
+  share: 50
+  copies: 2.0
+- card: Shen, Kinkou
+  share: 50
+  copies: 1.0
+- card: Arena Kingpin
+  share: 25
+  copies: 1.0
+- card: Crimson Pigeons
+  share: 25
+  copies: 2.0
+- card: Cull the Weak
+  share: 25
+  copies: 3.0
+- card: Divining Shells
+  share: 25
+  copies: 2.0
+- card: Faithful Manufactor
+  share: 25
+  copies: 3.0
+- card: Grim Apothecary
+  share: 25
+  copies: 1.0
+- card: Hunting Dog
+  share: 25
+  copies: 3.0
+- card: Imperial Decree
+  share: 25
+  copies: 2.0
+- card: Ki Barrier
+  share: 25
+  copies: 1.0
+- card: Lord Broadmane
+  share: 25
+  copies: 2.0
+- card: Lost to the Sands
+  share: 25
+  copies: 1.0
+- card: Loyal Poro
+  share: 25
+  copies: 2.0
+- card: Mageseeker Investigator
+  share: 25
+  copies: 2.0
+- card: Rek'Sai, Breacher
+  share: 25
+  copies: 2.0
+- card: Right of Conquest
+  share: 25
+  copies: 2.0
+- card: Salvage
+  share: 25
+  copies: 1.0
+- card: Seal of Rage
+  share: 25
+  copies: 2.0
+- card: Serrated Dirk
+  share: 25
+  copies: 2.0
+- card: Sharkling
+  share: 25
+  copies: 2.0
+- card: Soul Harvest
+  share: 25
+  copies: 1.0
+- card: Square Up
+  share: 25
+  copies: 2.0
+- card: Tactical Retreat
+  share: 25
+  copies: 1.0
+- card: Towering Pairofant
+  share: 25
+  copies: 2.0
+- card: Upstage Comedy
+  share: 25
+  copies: 1.0
+- card: Vault Breaker
+  share: 25
+  copies: 2.0
+- card: Vi, Destructive
+  share: 25
+  copies: 1.0
+- card: Vi, Hotheaded
+  share: 25
+  copies: 1.0
+- card: Xerath, Freed
+  share: 25
+  copies: 1.0
+- card: Yeti Brawler
+  share: 25
+  copies: 2.0
+runes:
+- card: Fury Rune
+  share: 100
+  copies: 6.5
+- card: Order Rune
+  share: 100
+  copies: 5.5

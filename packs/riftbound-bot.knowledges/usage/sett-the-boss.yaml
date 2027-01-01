@@ -1,0 +1,91 @@
+legend: Sett, The Boss
+decks: 3
+cards:
+- card: Call to Glory
+  share: 100
+  copies: 2.7
+- card: First Mate
+  share: 100
+  copies: 3.0
+- card: Irresistible Faefolk
+  share: 100
+  copies: 3.0
+- card: Pit Rookie
+  share: 100
+  copies: 3.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Sett, Kingpin
+  share: 100
+  copies: 1.0
+- card: Showstopper
+  share: 100
+  copies: 3.0
+- card: Vi, Peacekeeper
+  share: 100
+  copies: 2.0
+- card: Fiora, Victorious
+  share: 67
+  copies: 3.0
+- card: Hidden Blade
+  share: 67
+  copies: 1.0
+- card: Kinkou Initiate
+  share: 67
+  copies: 2.0
+- card: Pillaged Armory
+  share: 67
+  copies: 3.0
+- card: Portable Portal
+  share: 67
+  copies: 1.0
+- card: Rampage
+  share: 67
+  copies: 2.5
+- card: Rengar, Trophy Hunter
+  share: 67
+  copies: 2.5
+- card: Trifarian Captain
+  share: 67
+  copies: 3.0
+- card: Arena Bar
+  share: 33
+  copies: 3.0
+- card: Challenge
+  share: 33
+  copies: 2.0
+- card: Cithria of Cloudfield
+  share: 33
+  copies: 2.0
+- card: Elnuk Herd
+  share: 33
+  copies: 1.0
+- card: Kayle, Justified
+  share: 33
+  copies: 2.0
+- card: Kennen, Keeper of Balance
+  share: 33
+  copies: 1.0
+- card: Kinkou Monk
+  share: 33
+  copies: 2.0
+- card: Lucian, Merciless
+  share: 33
+  copies: 2.0
+- card: Nidalee, Cat Form
+  share: 33
+  copies: 3.0
+- card: Repulse
+  share: 33
+  copies: 1.0
+- card: Sabotage
+  share: 33
+  copies: 3.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 7.0
+- card: Order Rune
+  share: 100
+  copies: 5.0

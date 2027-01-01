@@ -1,0 +1,1446 @@
+- id: ven-001-166
+  name: Baccai Sandspinner
+  type: Unit
+  domains: [Fury]
+  energy: 6
+  might: 6
+  tags: [Shurima]
+  rarity: Common
+  text: "[Empower] :rb_energy_5:. This ability costs :rb_energy_3: less if you control 4 or fewer runes. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Deflect] and [Assault 2]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability. +2 :rb_might: while I'm an attacker.)"
+- id: ven-002-166
+  name: Blade Twirler
+  type: Unit
+  domains: [Fury]
+  energy: 4
+  might: 4
+  tags: [Yordle, Ionia]
+  rarity: Common
+  text: "The first time I move each turn, choose a player. They [Burn 1]. (They put the top card of their Main Deck into their trash.)"
+- id: ven-003-166
+  name: Brittle Steel
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "Kill a gear.\n[Flow] :rb_energy_4::rb_rune_fury: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-004-166
+  name: Dune Surfer
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [Shurima]
+  rarity: Common
+  text: "You ignore [Tank] while assigning combat damage here."
+- id: ven-005-166
+  name: Forsaken Baccai
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [Shurima]
+  rarity: Common
+  text: "If you control fewer runes than an opponent at the start of your Beginning Phase, give me +1 :rb_might: this turn."
+- id: ven-006-166
+  name: Oasis Raider
+  type: Unit
+  domains: [Fury]
+  energy: 4
+  might: 4
+  tags: [Shurima]
+  rarity: Common
+  text: "If you control fewer runes than an opponent at the start of your Beginning Phase, give me +2 :rb_might: and [Ganking] this turn. (I can move from battlefield to battlefield.)"
+- id: ven-007-166
+  name: Punching Poro
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [Poro, Ionia]
+  rarity: Common
+  text: "[Empower] — Discard 1 (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 :rb_might:."
+- id: ven-008-166
+  name: Ruthless Strike
+  type: Spell
+  domains: [Fury]
+  energy: 3
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nAs an additional cost to play this, you may discard 1.\nDeal 3 to a unit at a battlefield. If you paid the additional cost, deal 5 to it instead."
+- id: ven-009-166
+  name: Baccai Reaper
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  power: 1
+  might: 4
+  tags: [Shurima]
+  rarity: Uncommon
+  text: "When I attack, you may pay :rb_rune_fury: to give me [Assault 2] this turn. (+2 :rb_might: while I'm an attacker.)"
+- id: ven-010-166
+  name: Consuming Curse
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield. This deals 1 Bonus Damage for each card with this name in your trash."
+- id: ven-011-166
+  name: Pendulum Blade
+  type: Gear
+  domains: [Fury]
+  energy: 3
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "When I move to a battlefield, give me +2 :rb_might: this turn."
+- id: ven-012-166
+  name: Perfect Execution
+  type: Spell
+  domains: [Fury]
+  energy: 3
+  power: 1
+  rarity: Uncommon
+  text: "Ready a unit and give it [Assault 3] this turn. (+3 :rb_might: while it's an attacker.)\n[Flow] :rb_energy_3::rb_rune_fury: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-013-166
+  name: Shadow Assassin
+  type: Unit
+  domains: [Fury]
+  energy: 5
+  might: 5
+  tags: [Ionia]
+  rarity: Uncommon
+  text: I enter ready if you have a card with my name in your trash.
+- id: ven-014-166
+  name: Shadow Fiend
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [Ionia]
+  rarity: Uncommon
+  text: "[Empower] :rb_energy_2::rb_rune_fury: (:rb_energy_2::rb_rune_fury:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Assault 3]. (+3 :rb_might: while I'm an attacker.)"
+- id: ven-015-166
+  name: Decree of Rage
+  type: Spell
+  domains: [Fury]
+  energy: 1
+  power: 1
+  rarity: Rare
+  text: "[Action] (Play on your turn or in showdowns.)\nThis can't be countered.\nDeal 4 to an enemy Calm (:rb_rune_calm:) unit."
+- id: ven-016-166
+  name: Eclipse Dragon
+  type: Unit
+  domains: [Fury]
+  energy: 8
+  might: 8
+  tags: [Dragon, Mount Targon]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen I move, if you control 4 or fewer runes, draw 1."
+- id: ven-017-166
+  name: "Morgana, Vindictive"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Demacia, Morgana]
+  rarity: Rare
+  text: "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)\nWhen you play me, deal damage to a unit equal to the damage marked on it."
+- id: ven-018-166
+  name: Rage Amplifier
+  type: Gear
+  domains: [Fury]
+  energy: 4
+  power: 1
+  rarity: Rare
+  text: "[Empower] :rb_energy_6::rb_rune_fury: (:rb_energy_6::rb_rune_fury:: Empower this. Use only if not Empowered.)\nYour units have +1 :rb_might:. If I'm [Empowered], they have +2 :rb_might: instead."
+- id: ven-019-166
+  name: "Renekton, Rage Fueled"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 6
+  might: 6
+  tags: [Shurima, Renekton]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen I attack, if you control 4 or fewer runes, deal 2 to all enemy units here."
+- id: ven-020-166
+  name: Twilight Reveler
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [Ionia]
+  rarity: Rare
+  text: "When I attack, ready another friendly unit."
+- id: ven-021-166
+  name: "Akali, Deadly Weapon"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [Ionia, Akali]
+  rarity: Epic
+  text: "[Empower] :rb_energy_2::rb_rune_fury: (:rb_energy_2::rb_rune_fury:: Empower me. Use only if not Empowered.)\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 :rb_might:."
+- id: ven-022-166
+  name: Endless Riches
+  type: Gear
+  domains: [Fury]
+  energy: 5
+  power: 1
+  rarity: Epic
+  text: "When you play this, banish your hand and trash, then [Burn 7].\nSkip your Draw Phase.\nYou may play cards from your trash.\nIf a card would go to your trash from anywhere other than your Main Deck, banish it instead."
+- id: ven-023-166
+  name: "Zed, From the Shadows"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Ionia, Zed]
+  rarity: Epic
+  text: "You may discard 1 as an additional cost to play me.\nWhen you play me, if you paid the additional cost, play a 0 :rb_might: Shadow Clone unit token. (It has \"When I attack, you may banish a unit from your trash. If you do, give me [Assault 4] this turn.\")"
+- id: ven-024-166
+  name: Affectionate Poro
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  might: 3
+  tags: [Poro, Noxus]
+  rarity: Common
+  text: "When a combat that I was in ends, if I haven't been dealt damage this turn, draw 1."
+- id: ven-025-166
+  name: Esteemed Hierophant
+  type: Unit
+  domains: [Calm]
+  energy: 5
+  might: 5
+  tags: [Shurima]
+  rarity: Common
+  text: "While you control 7 or more runes, prevent all damage that enemy spells and abilities would deal to me."
+- id: ven-026-166
+  name: Field Musicians
+  type: Unit
+  domains: [Calm]
+  energy: 4
+  might: 3
+  tags: [Ionia]
+  rarity: Common
+  text: "When you play me, give a unit +3 :rb_might: this turn."
+- id: ven-027-166
+  name: Hand Hammer
+  type: Gear
+  domains: [Calm]
+  energy: 2
+  tags: [Equipment]
+  rarity: Common
+  text: "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "I have +2 :rb_might: while I'm at a battlefield with exactly one other unit you control."
+- id: ven-028-166
+  name: Mournful Witness
+  type: Unit
+  domains: [Calm]
+  energy: 2
+  might: 2
+  tags: [Fae, Ionia]
+  rarity: Common
+  text: "When a combat that I was in ends, empower me. (I become Empowered if I'm not already.)\n[Empowered][>] I have +2 :rb_might:."
+- id: ven-029-166
+  name: Ol' Poro
+  type: Unit
+  domains: [Calm]
+  energy: 2
+  might: 4
+  tags: [Poro, Bandle City]
+  rarity: Common
+  text: "I can't be played on your first, second, or third turns."
+- id: ven-030-166
+  name: Serene Ascetic
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  might: 3
+  tags: [Ionia]
+  rarity: Common
+  text: "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Deflect] and [Shield 3]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.+3 :rb_might: while I'm a defender.)"
+- id: ven-031-166
+  name: Twilight Shroud
+  type: Spell
+  domains: [Calm]
+  energy: 1
+  rarity: Common
+  text: "Give a friendly unit +1 :rb_might: this turn. It can't be chosen by enemy spells and abilities this turn.\n[Flow] :rb_energy_2: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-032-166
+  name: Frostcoat Mother
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  might: 3
+  tags: [Dog, Freljord]
+  rarity: Uncommon
+  text: "[Empower] :rb_energy_12:. This ability costs :rb_energy_1: less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +3 :rb_might:."
+- id: ven-033-166
+  name: Pakaa Protector
+  type: Unit
+  domains: [Calm]
+  energy: 5
+  might: 4
+  tags: [Cat, Shurima]
+  rarity: Uncommon
+  text: "When I move, reveal the top card of your Main Deck. If it's a unit, draw it. Otherwise, put it in your trash and give me +2 :rb_might: this turn."
+- id: ven-034-166
+  name: Resonating Strike
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  power: 1
+  rarity: Uncommon
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Reaction] (Play on your turn or in showdowns.)\nChoose a battlefield you control and a unit you control at a different location. Move that unit to that battlefield and give it +2 :rb_might: this turn."
+- id: ven-035-166
+  name: Sanction
+  type: Spell
+  domains: [Calm]
+  energy: 3
+  power: 1
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose one —\n• Empower a unit. Disempower it at end of turn.\n• Disempower a unit that's [Empowered]. Empower it at end of turn."
+- id: ven-036-166
+  name: Sandstone Chimera
+  type: Unit
+  domains: [Calm]
+  energy: 7
+  power: 2
+  might: 8
+  tags: [Shurima]
+  rarity: Uncommon
+  text: "While I'm at a battlefield, players only channel 1 rune at the start of their Channel Phase."
+- id: ven-037-166
+  name: Tomb-Raider Barbara
+  type: Unit
+  domains: [Calm]
+  energy: 4
+  might: 4
+  tags: [Shurima]
+  rarity: Uncommon
+  text: "When you play me, if you control 7 or more runes, choose an enemy gear. If it's [Empowered], disempower it. Otherwise, kill it."
+- id: ven-038-166
+  name: "Akali, Silent"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Ionia, Akali]
+  rarity: Rare
+  text: "I can't be chosen by enemy spells and abilities unless I'm in combat.\nWhen I move to a battlefield, give me +2 :rb_might: this turn."
+- id: ven-039-166
+  name: Crumbling Sands
+  type: Spell
+  domains: [Calm]
+  energy: 1
+  power: 1
+  rarity: Rare
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell if an opponent has played another spell this turn."
+- id: ven-040-166
+  name: Decree of Focus
+  type: Spell
+  domains: [Calm]
+  energy: 1
+  rarity: Rare
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit that's in combat with an enemy Fury (:rb_rune_fury:) unit or that's being chosen by an enemy Fury spell. Give it +4 :rb_might: this turn."
+- id: ven-041-166
+  name: "Riven, Shattered"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Noxus, Riven]
+  rarity: Rare
+  text: "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen I attack, choose an enemy unit here. Deal 2 to it for each Equipment attached to me."
+- id: ven-042-166
+  name: "Shen, Scourge of Shadows"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 5
+  power: 1
+  might: 6
+  tags: [Shen, Ionia]
+  rarity: Rare
+  text: "When I hold, if there is exactly one other unit you control here, draw 1."
+- id: ven-043-166
+  name: Steel Paws
+  type: Unit
+  domains: [Calm]
+  energy: 1
+  might: 0
+  tags: [Cat, Piltover]
+  rarity: Rare
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Empower] :rb_energy_7: (:rb_energy_7:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +7 :rb_might:."
+- id: ven-044-166
+  name: Astral Heron
+  type: Unit
+  domains: [Calm]
+  energy: 7
+  might: 7
+  tags: [Bird, Mount Targon]
+  rarity: Epic
+  text: "When you play your first card each turn, if I'm at a battlefield, your next card costs :rb_energy_2::rb_rune_rainbow::rb_rune_rainbow: less."
+- id: ven-045-166
+  name: Helm of Suppression
+  type: Gear
+  domains: [Calm]
+  energy: 4
+  power: 1
+  rarity: Epic
+  text: "[Empower] :rb_energy_4::rb_rune_calm: (:rb_energy_4::rb_rune_calm:: Empower this. Use only if not Empowered.)\nOpponents' spells cost :rb_energy_1: more. If this is [Empowered], they cost :rb_energy_1::rb_rune_rainbow: more instead."
+- id: ven-046-166
+  name: "Nasus, Ascended"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 8
+  power: 1
+  might: 8
+  tags: [Dog, Shurima, Nasus]
+  rarity: Epic
+  text: "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\n[Empower] :rb_energy_8: (:rb_energy_8:: Empower me. Use only if not Empowered.)\n[Empowered][>] When I conquer, you score 1 point."
+- id: ven-047-166
+  name: Apprentice Mage
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  might: 3
+  tags: [Bilgewater]
+  rarity: Common
+  text: "[Empower] :rb_energy_2: (:rb_energy_2:: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], [Predict 2]. (Look at the top 2 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\n[Empowered][>] I have +1 :rb_might:."
+- id: ven-048-166
+  name: Cloud Drake
+  type: Unit
+  domains: [Mind]
+  energy: 6
+  might: 5
+  tags: [Dragon, Demacia]
+  rarity: Common
+  text: "When you play me, draw 1."
+- id: ven-049-166
+  name: Dredge Up
+  type: Spell
+  domains: [Mind]
+  energy: 2
+  rarity: Common
+  text: "Draw 1.\n[Flow] :rb_energy_2: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-050-166
+  name: Grumpy Rockbear
+  type: Unit
+  domains: [Mind]
+  energy: 4
+  might: 4
+  tags: [Shurima]
+  rarity: Common
+  text: "[Empower] :rb_energy_12:. This ability costs :rb_energy_1: less for each rune you control. (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Deflect] and [Shield 3]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.+3 :rb_might: while I'm a defender.)"
+- id: ven-051-166
+  name: Iterative Design
+  type: Spell
+  domains: [Mind]
+  energy: 4
+  rarity: Common
+  text: "Play a 3 :rb_might: Mech unit token.\n[Flow] :rb_energy_2::rb_rune_mind: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-052-166
+  name: Mesmerize
+  type: Spell
+  domains: [Mind]
+  energy: 1
+  power: 1
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose one —\n• Return a friendly unit to its owner's hand.\n• Give an enemy unit -2 :rb_might: this turn."
+- id: ven-053-166
+  name: Otterpus
+  type: Unit
+  domains: [Mind]
+  energy: 2
+  might: 2
+  tags: [Bandle City]
+  rarity: Common
+  text: "If a player would score 1 point from conquering or holding during their first or second turn, they draw 1 instead."
+- id: ven-054-166
+  name: Questionable Tome
+  type: Gear
+  domains: [Mind]
+  energy: 3
+  rarity: Common
+  text: "[Empower] —  :rb_exhaust: (Pay the cost: Empower me. Use only if not Empowered.)\nDisempower this, :rb_energy_1:, :rb_exhaust:: Draw 1."
+- id: ven-055-166
+  name: Applied Researchers
+  type: Unit
+  domains: [Mind]
+  energy: 4
+  might: 4
+  tags: [Shurima]
+  rarity: Uncommon
+  text: "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] Your spells cost :rb_energy_1::rb_rune_rainbow: less, to a minimum of :rb_energy_1:."
+- id: ven-056-166
+  name: Clairvoyance
+  type: Spell
+  domains: [Mind]
+  energy: 7
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Predict 5]. (Look at the top 5 cards of your Main Deck. Recycle any of them and put the rest back in any order.)\nDraw 2."
+- id: ven-057-166
+  name: Covert Informant
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  power: 1
+  might: 4
+  tags: [Noxus]
+  rarity: Uncommon
+  text: "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] When I move, draw 1."
+- id: ven-058-166
+  name: Patched Porobot
+  type: Unit
+  also: [Gear]
+  domains: [Mind]
+  energy: 2
+  might: 2
+  tags: [Mech, Poro, Piltover]
+  rarity: Common
+  text: "(I enter exhausted.)\nWhen you play me, if you control 3 or more other gear, draw 1."
+- id: ven-059-166
+  name: Shock Blast
+  type: Spell
+  domains: [Mind]
+  energy: 3
+  power: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nThis costs :rb_energy_2: less if you control something that's [Empowered].\nDeal 4 to a unit at a battlefield."
+- id: ven-060-166
+  name: Sky Cruiser
+  type: Unit
+  domains: [Mind]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Piltover]
+  rarity: Uncommon
+  text: "Discard a gear, :rb_energy_1:, :rb_exhaust:: Deal 4 to a unit at a battlefield."
+- id: ven-061-166
+  name: Decree of Insight
+  type: Spell
+  domains: [Mind]
+  energy: 1
+  rarity: Rare
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nIgnore [Deflect] while paying this spell's cost.\nGive an enemy Body (:rb_rune_body:) unit -5 :rb_might: this turn."
+- id: ven-062-166
+  name: Hextech Formula
+  type: Gear
+  domains: [Mind]
+  energy: 2
+  rarity: Rare
+  text: "This enters exhausted.\n:rb_exhaust:: Empower another gear. (It becomes Empowered if it's not already.)"
+- id: ven-063-166
+  name: "Nasus, Guardian of Knowledge"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 5
+  power: 1
+  might: 6
+  tags: [Dog, Shurima, Nasus]
+  rarity: Rare
+  text: "Once each turn, when an enemy unit here dies, channel 1 rune exhausted."
+- id: ven-064-166
+  name: Plaza Guardian
+  type: Unit
+  domains: [Mind]
+  energy: 10
+  might: 8
+  tags: [Mech, Piltover]
+  rarity: Rare
+  text: "I cost :rb_energy_1: less for each gear you control.\n[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)"
+- id: ven-065-166
+  name: "Swain, Visionary"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Noxus, Swain, Demon]
+  rarity: Rare
+  text: "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nWhen I conquer, if you've played a non-token unit, a non-token gear, and a spell this turn, you score 1 point."
+- id: ven-066-166
+  name: Temporal Breach
+  type: Spell
+  domains: [Mind]
+  energy: 2
+  power: 1
+  rarity: Rare
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nBanish a unit, then its owner plays it to the same location, ignoring its cost."
+- id: ven-067-166
+  name: Bottled Constellation
+  type: Gear
+  domains: [Mind]
+  energy: 10
+  power: 2
+  rarity: Epic
+  text: "At the start of your Main Phase, you may kill 3 other friendly units and/or gear to score 1 point."
+- id: ven-068-166
+  name: "Jayce, Brilliant Inventor"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Jayce, Piltover]
+  rarity: Epic
+  text: "When you play me or the first time you play a non-token gear each turn, you may ready something besides me that's exhausted."
+- id: ven-069-166
+  name: "Mel, Newly Awakened"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Noxus, Mel]
+  rarity: Epic
+  text: "When you play me, draw 1.\n[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] Your spells and abilities can't be countered. If a spell or ability you control would give -:rb_might: to a unit it chooses, it gives an additional -1 :rb_might:."
+- id: ven-070-166
+  name: Brutal Hunter
+  type: Unit
+  domains: [Body]
+  energy: 3
+  power: 1
+  might: 4
+  tags: [Noxus]
+  rarity: Common
+  text: "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 :rb_might: and [Ganking]. (I can move from battlefield to battlefield.)"
+- id: ven-071-166
+  name: Fretful Feline
+  type: Unit
+  domains: [Body]
+  energy: 6
+  might: 5
+  tags: [Cat, Piltover]
+  rarity: Common
+  text: "When I become ready, give me +2 :rb_might: this turn."
+- id: ven-072-166
+  name: Guttural Roar
+  type: Spell
+  domains: [Body]
+  energy: 2
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nGive a unit +2 :rb_might: this turn. If it's [Empowered], give it +4 :rb_might: this turn instead."
+- id: ven-073-166
+  name: Jagged Cutlass
+  type: Gear
+  domains: [Body]
+  energy: 3
+  tags: [Equipment]
+  rarity: Common
+  text: "Equip :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+    text: I can't be moved by enemy spells and abilities.
+- id: ven-074-166
+  name: Legion Marauder
+  type: Unit
+  domains: [Body]
+  energy: 2
+  might: 2
+  tags: [Trifarian, Noxus]
+  rarity: Common
+  text: "[Empower] — :rb_energy_1: or :rb_rune_body: (Pay either cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 :rb_might:."
+- id: ven-075-166
+  name: Platewyrm Egg
+  type: Gear
+  domains: [Body]
+  energy: 3
+  rarity: Common
+  text: "This enters exhausted.\n[Empower] — :rb_energy_1:, :rb_exhaust: (Pay the cost: Empower this. Use only if not Empowered.)\n[Reaction][>] :rb_exhaust:: [Add] :rb_energy_1:. If this is [Empowered], [Add] :rb_energy_2: instead."
+- id: ven-076-166
+  name: Repair Specialist
+  type: Unit
+  domains: [Body]
+  energy: 3
+  might: 3
+  tags: [Zaun]
+  rarity: Common
+  text: "I have [Assault] equal to the number of gear you control. (+1 :rb_might: while I'm an attacker for each instance of Assault.)"
+- id: ven-077-166
+  name: Tools of Empire
+  type: Gear
+  domains: [Body]
+  energy: 4
+  rarity: Common
+  text: "[Empower] :rb_energy_2: (:rb_energy_2:: Empower this. Use only if not Empowered.)\n:rb_exhaust:: Give a unit +2 :rb_might: this turn. If this is [Empowered], give that unit +4 :rb_might: this turn instead."
+- id: ven-078-166
+  name: Baccai Witherclaw
+  type: Unit
+  domains: [Body]
+  energy: 4
+  might: 4
+  tags: [Shurima]
+  rarity: Uncommon
+  text: "[Empower] :rb_energy_1::rb_rune_rainbow::rb_rune_rainbow: (:rb_energy_1::rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 :rb_might:.\n[Empowered][>][>>][Deathknell][>] Channel 2 runes exhausted. (When I die while Empowered, get the effect.)"
+- id: ven-079-166
+  name: Dame the Despoiler
+  type: Unit
+  domains: [Body]
+  energy: 5
+  might: 5
+  tags: [Noxus]
+  rarity: Uncommon
+  text: "[Empower] :rb_energy_5::rb_rune_body: (:rb_energy_5::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] When I attack or defend, choose a unit here. Increase my Might to its Might this turn, then give me +1 :rb_might: this turn."
+- id: ven-080-166
+  name: Noxian Demolitionist
+  type: Unit
+  domains: [Body]
+  energy: 2
+  might: 1
+  tags: [Noxus]
+  rarity: Uncommon
+  text: "When I conquer, you may kill a gear with Energy cost no more than my Might."
+- id: ven-081-166
+  name: Onslaught
+  type: Spell
+  domains: [Body]
+  energy: 4
+  rarity: Uncommon
+  text: "Give a unit +6 :rb_might: this turn.\n[Flow] :rb_energy_4: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-082-166
+  name: Profiteer
+  type: Unit
+  domains: [Body]
+  energy: 4
+  might: 4
+  tags: [Shurima]
+  rarity: Uncommon
+  text: "When you play me, you may disempower something you control to empower a legend, unit, or gear."
+- id: ven-083-166
+  name: Rampage
+  type: Spell
+  domains: [Body]
+  energy: 3
+  rarity: Uncommon
+  text: "As you play this, you may pay :rb_rune_body: as an additional cost.\nChoose a friendly unit and an enemy unit. If you paid the additional cost, give the friendly unit +2 :rb_might: this turn. They deal damage equal to their Mights to each other."
+- id: ven-084-166
+  name: "Ambessa, The Wolf"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 4
+  might: 4
+  tags: [Noxus, Ambessa]
+  rarity: Rare
+  text: "[Empower] :rb_energy_3::rb_rune_body: (:rb_energy_3::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +3 :rb_might: and can't be dealt damage unless I'm in combat."
+- id: ven-085-166
+  name: Decree of Strength
+  type: Spell
+  domains: [Body]
+  energy: 1
+  rarity: Rare
+  text: "Choose an opponent. They reveal their hand and you choose a Mind (:rb_rune_mind:) card from it. They recycle that card."
+- id: ven-086-166
+  name: "Gangplank, Naval"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 6
+  might: 6
+  tags: [Gangplank, Bilgewater, Pirate]
+  rarity: Rare
+  text: "[Empower] :rb_rune_body::rb_rune_body: (:rb_rune_body::rb_rune_body:: Empower me. Use only if not Empowered.)\n[Empowered][>] If a spell or ability that chooses me would stun me, give me -:rb_might:, or return me to hand, give me +3 :rb_might: instead."
+- id: ven-087-166
+  name: Hextech Disc
+  type: Gear
+  domains: [Body]
+  energy: 4
+  power: 1
+  rarity: Rare
+  text: "[Empower] — :rb_exhaust: (Pay the cost: Empower this. Use only if not Empowered.)\nDisempower this, :rb_energy_1:, :rb_exhaust:: Play a 3 :rb_might: Mech unit token to your base."
+- id: ven-088-166
+  name: "Jayce, Hammer in Hand"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 4
+  power: 1
+  might: 5
+  tags: [Jayce, Piltover]
+  rarity: Rare
+  text: "When I become ready, choose one to give me this turn —\n• [Assault 2] (+2 :rb_might: while I'm an attacker.)\n• [Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\n• [Ganking] (I can move from battlefield to battlefield.)"
+- id: ven-089-166
+  name: Wild Claw
+  type: Spell
+  domains: [Body]
+  energy: 7
+  power: 1
+  rarity: Rare
+  text: "Look at the top 5 cards of your Main Deck. You may banish a unit or gear from among them and play it, reducing its Energy cost by :rb_energy_5:. Recycle the rest. Then you may do this: Empower it. (It becomes Empowered if it's not already.)"
+- id: ven-090-166
+  name: Cataclysmic Duel
+  type: Spell
+  domains: [Body]
+  energy: 8
+  power: 3
+  rarity: Epic
+  text: Each player chooses a unit they control. Kill the rest.
+- id: ven-091-166
+  name: Corrupted Dragon
+  type: Unit
+  domains: [Body]
+  energy: 10
+  power: 2
+  might: 10
+  tags: [Dragon, Shadow Isles]
+  rarity: Epic
+  text: "If your score is not within 3 points of the Victory Score, I enter ready.\nWhen I attack, you may move any number of enemy units here each with 5 :rb_might: or less to their base."
+- id: ven-092-166
+  name: "Renekton, Brute"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 5
+  might: 4
+  tags: [Shurima, Renekton]
+  rarity: Epic
+  text: ":rb_energy_1:: Give me +1 :rb_might: this turn.\nWhen my Might becomes 10 or more, empower me. (I become Empowered if I'm not already.)\n[Empowered][>] I have [Deflect] and [Ganking]. (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability. I can move from battlefield to battlefield.)"
+- id: ven-093-166
+  name: Kinkou Lifeblade
+  type: Unit
+  domains: [Chaos]
+  energy: 4
+  might: 4
+  tags: [Ionia]
+  rarity: Common
+  text: "[Empower] :rb_energy_2: (:rb_energy_2:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 :rb_might: and [Ganking]. (I can move from battlefield to battlefield.)"
+- id: ven-094-166
+  name: Mask Mother
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  might: 3
+  tags: [Spirit, Shadow Isles]
+  rarity: Common
+  text: "When you discard me, you may pay :rb_energy_1: to give a friendly unit +2 :rb_might: this turn."
+- id: ven-095-166
+  name: Shadow Order Disciple
+  type: Unit
+  domains: [Chaos]
+  energy: 2
+  might: 2
+  tags: [Ionia]
+  rarity: Common
+  text: "When I move, you may [Burn 1] to give me +1 :rb_might: this turn. (To Burn 1, put the top card of your Main Deck into your trash.)"
+- id: ven-096-166
+  name: Shadowblade Lurker
+  type: Unit
+  domains: [Chaos]
+  energy: 5
+  might: 5
+  tags: [Ionia]
+  rarity: Common
+  text: "I cost :rb_energy_2: less for each card with my name in your trash."
+- id: ven-097-166
+  name: Spiderling
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  might: 1
+  tags: [Shadow Isles, Spider]
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nI have +1 :rb_might: for each other unit you control here with my name.\nYour deck can have any number of cards named Spiderling."
+- id: ven-098-166
+  name: Stargazer
+  type: Unit
+  domains: [Chaos]
+  energy: 5
+  might: 4
+  tags: [Mount Targon]
+  rarity: Common
+  text: "Spells with [Flow] you play from your trash cost :rb_energy_2: less, to a minimum of :rb_energy_1:."
+- id: ven-099-166
+  name: Tornado Warrior
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  might: 3
+  tags: [Yordle, Bandle City]
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me from face down, you may empower something here. Disempower it at end of turn."
+- id: ven-100-166
+  name: Up from the Deep
+  type: Spell
+  domains: [Chaos]
+  energy: 3
+  rarity: Common
+  text: "Play two 1 :rb_might: Tentacle unit tokens from Bilgewater.\n[Flow] :rb_energy_3: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-101-166
+  name: Gust Monk
+  type: Unit
+  domains: [Chaos]
+  energy: 2
+  might: 2
+  tags: [Yordle, Bandle City]
+  rarity: Uncommon
+  text: "You may pay :rb_energy_1: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, banish a card from any trash to give a unit [Assault 2] this turn. (+2 :rb_might: while it's an attacker.)"
+- id: ven-102-166
+  name: Ravenbloom Prefect
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  might: 3
+  tags: [Noxus]
+  rarity: Uncommon
+  text: "When an opponent plays a gear, you may banish me to banish it."
+- id: ven-103-166
+  name: Shadows of the Past
+  type: Spell
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  rarity: Uncommon
+  text: Return up to 2 units from trashes to their owners' hands.
+- id: ven-104-166
+  name: Tail-Cloaked Matriarch
+  type: Unit
+  domains: [Chaos]
+  energy: 4
+  might: 4
+  tags: [Ionia]
+  rarity: Uncommon
+  text: "[Empower] :rb_energy_2::rb_rune_chaos: (:rb_energy_2::rb_rune_chaos:: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], you may choose a unit in your trash with Energy cost no more than :rb_energy_3: and Power cost no more than :rb_rune_rainbow:. Play it to your base, ignoring its cost."
+- id: ven-105-166
+  name: Twilight Step
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  power: 1
+  rarity: Uncommon
+  text: "Move a unit with 3 :rb_might: or less.\n[Flow] :rb_energy_4::rb_rune_chaos: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-106-166
+  name: Wind and Ghosts
+  type: Spell
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nChoose a unit at a battlefield. If it has 3 :rb_might: or less, banish it. Otherwise, return it to its owner's hand."
+- id: ven-107-166
+  name: Decree of Discord
+  type: Spell
+  domains: [Chaos]
+  energy: 1
+  power: 1
+  rarity: Rare
+  text: "Return any number of enemy Order (:rb_rune_order:) units with total Might 5 or less to their owners' hands."
+- id: ven-108-166
+  name: Forgotten Relic
+  type: Gear
+  domains: [Chaos]
+  energy: 5
+  rarity: Rare
+  text: "When you play this or at the start of your Beginning Phase, [Burn 1]. When you burn a unit this way, do this: Give a friendly unit +:rb_might: equal to the burned card's Might this turn. (To Burn 1, put the top card of your Main Deck into your trash.)"
+- id: ven-109-166
+  name: "Illaoi, Prophet of the Great Kraken"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 6
+  might: 4
+  tags: [Bilgewater, Illaoi]
+  rarity: Rare
+  text: "When you play me or when I score, play a :rb_energy_1: :rb_might: Tentacle unit token from Bilgewater.\nI have +1 :rb_might: for each token unit you control."
+- id: ven-110-166
+  name: "Mel, Defiant Soul"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 5
+  might: 4
+  tags: [Noxus, Mel]
+  rarity: Rare
+  text: "[Empower] — Discard a spell (Pay the cost: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], banish an enemy unit at a battlefield with 3 :rb_might: or less."
+- id: ven-111-166
+  name: Minah Swiftfoot
+  type: Unit
+  domains: [Chaos]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Ionia]
+  rarity: Rare
+  text: "When I move to a battlefield, choose one —\n• Each player discards 1.\n• Each player draws 1."
+- id: ven-112-166
+  name: "Zed, Without a Sound"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 5
+  might: 5
+  tags: [Ionia, Zed]
+  rarity: Rare
+  text: "When I conquer, play a 0 :rb_might: Shadow Clone unit token to your base. (It has \"When I attack, you may banish a unit from your trash. If you do, give me [Assault 4] this turn.\")\n[Action][>] :rb_energy_1::rb_rune_chaos:: Move me and a Shadow Clone you control to each other's locations."
+- id: ven-113-166
+  name: "Kennen, Storm of Shuriken"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  might: 4
+  tags: [Kennen, Ionia, Yordle]
+  rarity: Epic
+  text: "When you play me, [Burn 2]. (Put the top 2 cards of your Main Deck into your trash.)\nWhen I conquer, give a spell in your trash [Flow] equal to its cost this turn. (You may play it from your trash for its Flow cost. Then banish it.)"
+- id: ven-114-166
+  name: Kharox
+  type: Unit
+  domains: [Chaos]
+  energy: 6
+  might: 5
+  tags: [Spirit, Shadow Isles]
+  rarity: Epic
+  text: "[Empower] :rb_energy_6::rb_rune_chaos::rb_rune_chaos: (:rb_energy_6::rb_rune_chaos::rb_rune_chaos:: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], choose an opponent. They [Burn 3]. Then you may do this: Choose a unit in their trash and play it, ignoring its cost. (To Burn 3, they put the top 3 cards of their Main Deck into their trash.)"
+- id: ven-115-166
+  name: Ocean Drake
+  type: Unit
+  domains: [Chaos]
+  energy: 8
+  power: 2
+  might: 7
+  tags: [Dragon, Ionia]
+  rarity: Epic
+  text: "You may play me to an open battlefield.\nWhen you play me, you may return a non-Dragon unit to its owner's hand."
+- id: ven-116-166
+  name: Dragon Form
+  type: Spell
+  domains: [Order]
+  energy: 3
+  rarity: Uncommon
+  text: "Choose a unit. Its base Might becomes 5 this turn.\n[Flow] :rb_energy_3: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-117-166
+  name: Disciple of Shen
+  type: Unit
+  domains: [Order]
+  energy: 2
+  might: 1
+  tags: [Ionia]
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nI have [Shield 3] while I'm at a battlefield with exactly one other unit you control. (+3 :rb_might: while I'm a defender.)"
+- id: ven-118-166
+  name: Horns of the Dragon
+  type: Unit
+  domains: [Order]
+  energy: 6
+  might: 6
+  tags: [Ionia]
+  rarity: Common
+  text: "[Tank] (I must be assigned combat damage first.)"
+- id: ven-119-166
+  name: Keeper of Law
+  type: Unit
+  domains: [Order]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Shurima]
+  rarity: Common
+  text: "I cost :rb_energy_2::rb_rune_order: less if you control a battlefield with exactly two units there."
+- id: ven-120-166
+  name: "Masa, Crashing Thunder"
+  type: Unit
+  domains: [Order]
+  energy: 4
+  might: 4
+  tags: [Yordle, Bandle City]
+  rarity: Common
+  text: "You may pay :rb_rune_order: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, [Stun] an enemy unit at a battlefield. (It doesn't deal combat damage this turn.)"
+- id: ven-121-166
+  name: Reluctant Leader
+  type: Unit
+  domains: [Order]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Ionia]
+  rarity: Common
+  text: "When you play another unit, give me +2 :rb_might: this turn."
+- id: ven-122-166
+  name: Solari Sunhawk
+  type: Unit
+  domains: [Order]
+  energy: 3
+  might: 3
+  tags: [Bird, Mount Targon]
+  rarity: Common
+  text: "[Empower] :rb_energy_2: (:rb_energy_2:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +1 :rb_might: and [Deflect 2]. (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)"
+- id: ven-123-166
+  name: Soulspinner
+  type: Unit
+  domains: [Order]
+  energy: 3
+  might: 3
+  tags: [Shadow Isles, Spider]
+  rarity: Common
+  text: "[Ambush] (You may play me as a [Reaction] to a battlefield where you have units.)"
+- id: ven-124-166
+  name: Escaped Grayback
+  type: Unit
+  domains: [Order]
+  energy: 3
+  might: 3
+  tags: [Noxus]
+  rarity: Uncommon
+  text: "[Empower] — Kill a friendly unit (Pay the cost: Empower me. Use only if not Empowered.)\n[Empowered][>] I have +2 :rb_might:."
+- id: ven-125-166
+  name: Hungry Wolf
+  type: Unit
+  domains: [Order]
+  energy: 4
+  might: 4
+  tags: [Dog, Freljord]
+  rarity: Uncommon
+  text: ":rb_rune_order:: Ready me and give me +1 :rb_might: this turn. Use only if you've chosen an enemy unit this turn and only once each turn."
+- id: ven-126-166
+  name: Ki Barrier
+  type: Spell
+  domains: [Order]
+  energy: 2
+  power: 1
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit. Prevent the next 7 damage that would be dealt to it this turn. (Opponents can assign it extra combat damage to kill it.)"
+- id: ven-127-166
+  name: Lacerate
+  type: Spell
+  domains: [Order]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "Choose a unit. If it's [Empowered], disempower it. Then kill it if it has 3 :rb_might: or less.\n[Flow] :rb_energy_4::rb_rune_order::rb_rune_order: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-128-166
+  name: Noxian Emissary
+  type: Unit
+  domains: [Order]
+  energy: 2
+  might: 2
+  tags: [Noxus]
+  rarity: Uncommon
+  text: "[Empower] :rb_energy_1::rb_rune_order: (:rb_energy_1::rb_rune_order:: Empower me. Use only if not Empowered.)\n[Empowered][>][>>][Deathknell][>] Play two 1 :rb_might: Recruit unit tokens to your base. (When I die while Empowered, get the effect.)"
+- id: ven-129-166
+  name: Sacred Protector
+  type: Unit
+  domains: [Order]
+  energy: 4
+  power: 1
+  might: 6
+  tags: [Fae, Ionia]
+  rarity: Uncommon
+  text: I don't deal combat damage unless I'm at a battlefield with exactly one other unit you control.
+- id: ven-130-166
+  name: Aurok General
+  type: Unit
+  domains: [Order]
+  energy: 5
+  might: 5
+  tags: [Trifarian, Noxus]
+  rarity: Rare
+  text: "[Empower] :rb_energy_3::rb_rune_order: (:rb_energy_3::rb_rune_order:: Empower me. Use only if not Empowered.)\n[Empowered][>] Your units that are [Empowered] have +2 :rb_might: (including me)."
+- id: ven-131-166
+  name: Decree of Unity
+  type: Spell
+  domains: [Order]
+  energy: 2
+  power: 1
+  rarity: Rare
+  text: "Kill an enemy Chaos (:rb_rune_chaos:) unit or gear."
+- id: ven-132-166
+  name: Fallen Feline
+  type: Unit
+  domains: [Order]
+  energy: 2
+  power: 1
+  might: 3
+  tags: [Cat, Piltover]
+  rarity: Rare
+  text: "When you play me, name a spell.\nWhile I'm at a battlefield, opponents can't play spells with that name."
+- id: ven-133-166
+  name: Glowstone
+  type: Gear
+  domains: [Order]
+  energy: 2
+  rarity: Rare
+  text: "[Empower] :rb_rune_rainbow::rb_rune_rainbow: (:rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.)\nDisempower this, :rb_exhaust:: Choose a player. They gain control of this and recall it. (Send it to their base.)\nAt the end of your turn, kill this and deal 5 to all units you control."
+- id: ven-134-166
+  name: "Kayle, Justified"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 3
+  might: 3
+  tags: [Mount Targon, Kayle]
+  rarity: Rare
+  text: "[Empower] :rb_energy_3: (:rb_energy_3:: Empower me.)\nI can be [Empowered] up to three times.\nI have +2 :rb_might: for each time I'm [Empowered].\nWhile I'm [Empowered] three times, I have [Deflect 3] and [Ganking]."
+- id: ven-135-166
+  name: "Kennen, Keeper of Balance"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 3
+  might: 2
+  tags: [Yordle, Ionia, Kennen]
+  rarity: Rare
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me or I attack, you may pay :rb_energy_2: to [Stun] a unit. (It doesn't deal combat damage this turn.)\nWhile there's a stunned enemy unit here, I have +2 :rb_might:."
+- id: ven-136-166
+  name: "Ambessa, Respected and Feared"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 5
+  might: 5
+  tags: [Noxus, Ambessa]
+  rarity: Epic
+  text: "[Empower] :rb_energy_1::rb_rune_order::rb_rune_order: (:rb_energy_1::rb_rune_order::rb_rune_order:: Empower me. Use only if not Empowered.)\n[Empowered][>] I have [Assault 2]. (+2 :rb_might: while I'm an attacker.)\n[Empowered][>] When I attack, kill an enemy unit here with less Might than me."
+- id: ven-137-166
+  name: Shady Spectacles
+  type: Gear
+  domains: [Order]
+  energy: 4
+  tags: [Equipment]
+  rarity: Epic
+  text: "[Equip] :rb_energy_1::rb_rune_order: (:rb_energy_1::rb_rune_order:: Attach this to a unit you control.)\nAs this is attached to a unit, choose another friendly unit. The equipped unit becomes a copy of that unit for as long as this is attached to it."
+  equipment:
+    text: "(I am a copy of the chosen unit.)"
+- id: ven-138-166
+  name: "Shen, Leader of the Kinkou Order"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 6
+  power: 2
+  might: 7
+  tags: [Shen, Ionia]
+  rarity: Epic
+  text: "[Shield] (+1 :rb_might: while I'm a defender.)\nWhen I hold, if there is exactly one other unit you control here, you score 1 point."
+- id: ven-139-166
+  name: "Akali, Rogue Assassin"
+  type: Legend
+  domains: [Fury, Calm]
+  tags: [Akali]
+  rarity: Rare
+  text: "[Empower] :rb_energy_3::rb_rune_rainbow: (:rb_energy_3::rb_rune_rainbow:: Empower this. Use only if not Empowered.)\n[Action][>] :rb_exhaust:: If it's your turn, move a friendly unit in a showdown to base and if I'm [Empowered], ready it."
+- id: ven-140-166
+  name: Shuriken Flip
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Calm]
+  energy: 1
+  power: 1
+  tags: [Akali]
+  rarity: Epic
+  text: "Deal 2 to up to one enemy unit at a battlefield, then move a friendly unit.\n[Flow] :rb_energy_3::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-141-166
+  name: "Renekton, Butcher of the Sands"
+  type: Legend
+  domains: [Fury, Body]
+  tags: [Renekton]
+  rarity: Rare
+  text: "[Reaction][>] :rb_rune_rainbow::rb_rune_rainbow:, :rb_exhaust:: [Add] :rb_energy_2:. Spend this Energy only to play units or activated abilities of units."
+- id: ven-142-166
+  name: Dominus
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Body]
+  energy: 4
+  tags: [Renekton]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nThis turn, double a unit's Might and give it \":rb_rune_rainbow::rb_rune_rainbow:: Ready me.\""
+- id: ven-143-166
+  name: "Zed, Master of Shadows"
+  type: Legend
+  domains: [Fury, Chaos]
+  tags: [Zed]
+  rarity: Rare
+  text: "When you banish a card you own, empower me. (I become Empowered if I'm not already.)\n[Action][>] Disempower me, :rb_exhaust:: Discard 1, then draw 1."
+- id: ven-144-166
+  name: Death Mark
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Chaos]
+  energy: 2
+  power: 1
+  tags: [Zed]
+  rarity: Epic
+  text: "[Burn 3]. (Put the top 3 cards of your Main Deck into your trash.)\nPlay a 0 :rb_might: Shadow Clone unit token. (It has \"When I attack, you may banish a unit from your trash. If you do, give me [Assault 4] this turn.\")\n[Flow] :rb_energy_1::rb_rune_rainbow::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-145-166
+  name: "Nasus, Curator of the Sands"
+  type: Legend
+  domains: [Calm, Mind]
+  tags: [Nasus]
+  rarity: Rare
+  text: "When you play a unit, gear, or activated ability with Energy cost :rb_energy_7: or more, you may exhaust me to ready up to 2 runes."
+- id: ven-146-166
+  name: Siphoning Strike
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Mind]
+  energy: 4
+  tags: [Nasus]
+  rarity: Epic
+  text: "Deal 4 to a unit at a battlefield. If you control 7 or more runes, deal 7 to it instead. When it dies this turn, channel 1 rune exhausted."
+- id: ven-147-166
+  name: "Shen, Eye of Twilight"
+  type: Legend
+  domains: [Calm, Order]
+  tags: [Shen]
+  rarity: Rare
+  text: "[Action][>] :rb_exhaust:: Give a friendly unit [Tank] this turn. (It must be assigned combat damage first.)"
+- id: ven-148-166
+  name: Shadow Dash
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Order]
+  energy: 2
+  power: 1
+  tags: [Shen]
+  rarity: Epic
+  text: "Move an enemy unit to a battlefield where you have units. If you have exactly two units there, they each get +1 :rb_might: this turn.\n[Flow] :rb_energy_5::rb_rune_rainbow::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-149-166
+  name: "Jayce, Defender of Tomorrow"
+  type: Legend
+  domains: [Mind, Body]
+  tags: [Jayce]
+  rarity: Rare
+  text: "[Empower] :rb_energy_2::rb_rune_rainbow::rb_rune_rainbow: (:rb_energy_2::rb_rune_rainbow::rb_rune_rainbow:: Empower me. Use only if not Empowered.)\n:rb_energy_1:, :rb_exhaust:: Ready a gear.\n[Empowered][>] :rb_energy_1:, :rb_exhaust:: Ready 2 gear."
+- id: ven-150-166
+  name: Acceleration Gate
+  type: Spell
+  supertype: Signature
+  domains: [Mind, Body]
+  energy: 3
+  power: 1
+  tags: [Jayce]
+  rarity: Epic
+  text: "Ready up to 4 units, gear, and/or runes."
+- id: ven-151-166
+  name: "Mel, Soul's Reflection"
+  type: Legend
+  domains: [Mind, Chaos]
+  tags: [Mel]
+  rarity: Rare
+  text: "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, :rb_exhaust:: Give a unit at a battlefield -2 :rb_might: this turn."
+- id: ven-152-166
+  name: Rebuttal
+  type: Spell
+  supertype: Signature
+  domains: [Mind, Chaos]
+  energy: 1
+  power: 1
+  tags: [Mel]
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a spell with Energy cost no more than :rb_energy_4:.  You may pay :rb_rune_rainbow:. If you do, gain control of it and you may make new choices for it. Otherwise, counter it."
+- id: ven-153-166
+  name: "Ambessa, Matriarch of War"
+  type: Legend
+  domains: [Body, Order]
+  tags: [Ambessa]
+  rarity: Rare
+  text: "When you empower something else, empower me. (I become Empowered if I'm not already.)\nDisempower me, :rb_rune_rainbow:, :rb_exhaust:: Ready a unit."
+- id: ven-154-166
+  name: Public Execution
+  type: Spell
+  supertype: Signature
+  domains: [Body, Order]
+  energy: 2
+  power: 1
+  tags: [Ambessa]
+  rarity: Epic
+  text: "Choose a friendly unit. Kill an enemy unit with less Might than it.\n[Flow] :rb_energy_5::rb_rune_rainbow::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-155-166
+  name: "Kennen, Heart of the Tempest"
+  type: Legend
+  domains: [Order, Chaos]
+  tags: [Kennen]
+  rarity: Rare
+  text: "When you play a card from anywhere other than your hand, empower me.\n[Action][>] Disempower me, :rb_exhaust:: Give a unit [Assault 2] this turn. (+2 :rb_might: while it's an attacker.)"
+- id: ven-156-166
+  name: Lightning Rush
+  type: Spell
+  supertype: Signature
+  domains: [Order, Chaos]
+  energy: 1
+  tags: [Kennen]
+  rarity: Epic
+  text: "Look at the top 3 cards of your Main Deck. You may choose a card from among them and draw it. Put the rest into your trash.\n[Flow] :rb_energy_2::rb_rune_rainbow: (You may play this from your trash for its Flow cost. Then banish it.)"
+- id: ven-157-166
+  name: Dragon Roost
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "Any player may pay :rb_rune_rainbow::rb_rune_rainbow: as an additional cost to play a Dragon. If they do, they play it to this battlefield."
+- id: ven-158-166
+  name: "Heisho, Shell of the World"
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "Players ignore [Deflect] while paying for spells and abilities choosing something here."
+- id: ven-159-166
+  name: Kinkou Temple
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "Units here with [Tank] have +1 :rb_might:."
+- id: ven-160-166
+  name: Mystic Vortex
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "During showdowns here, cards with [Reaction] cost :rb_rune_rainbow: more to play. (Hidden cards have [Reaction].)"
+- id: ven-161-166
+  name: Piltovan Forge
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "While you control this battlefield, the first friendly gear activated ability played each turn costs :rb_energy_1: less."
+- id: ven-162-166
+  name: Protective Sands
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, if you control 4 or fewer runes, you may pay :rb_energy_1: to draw 1."
+- id: ven-163-166
+  name: Risen Altar
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "[Empower] costs of your units here cost :rb_energy_1: or :rb_rune_rainbow: less."
+- id: ven-164-166
+  name: Sandswept Tomb
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "Each spell that chooses one or more units here that are friendly to it costs :rb_rune_rainbow: less."
+- id: ven-165-166
+  name: Shadow Temple
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, [Burn 3]. (Put the top 3 cards of your Main Deck into your trash.)"
+- id: ven-166-166
+  name: Threshold of the Gray
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When combat starts here, the attacker and defender each [Add] :rb_energy_1:."

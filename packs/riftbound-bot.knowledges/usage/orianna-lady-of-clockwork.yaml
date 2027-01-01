@@ -1,0 +1,82 @@
+legend: Orianna, Lady of Clockwork
+decks: 2
+cards:
+- card: Back Off
+  share: 100
+  copies: 1.5
+- card: Brutalizer
+  share: 100
+  copies: 3.0
+- card: Charm
+  share: 100
+  copies: 2.5
+- card: Cloth Armor
+  share: 100
+  copies: 2.5
+- card: Defy
+  share: 100
+  copies: 3.0
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: Orianna, Exquisite
+  share: 100
+  copies: 2.0
+- card: Battle Preparations
+  share: 50
+  copies: 3.0
+- card: Bellows Breath
+  share: 50
+  copies: 2.0
+- card: Blossoming Dreamroot
+  share: 50
+  copies: 3.0
+- card: Consult the Past
+  share: 50
+  copies: 3.0
+- card: Frigid Jewel
+  share: 50
+  copies: 3.0
+- card: Irelia, Fervent
+  share: 50
+  copies: 2.0
+- card: Mask of Foresight
+  share: 50
+  copies: 3.0
+- card: Not So Fast
+  share: 50
+  copies: 1.0
+- card: Patched Porobot
+  share: 50
+  copies: 3.0
+- card: Pit Crew
+  share: 50
+  copies: 3.0
+- card: Ravenbloom Student
+  share: 50
+  copies: 3.0
+- card: Sprite Burst
+  share: 50
+  copies: 3.0
+- card: Sprite Fountain
+  share: 50
+  copies: 3.0
+- card: Sterak's Gage
+  share: 50
+  copies: 2.0
+- card: Stupefy
+  share: 50
+  copies: 3.0
+- card: The Ball
+  share: 50
+  copies: 3.0
+- card: Thousand-Tailed Watcher
+  share: 50
+  copies: 2.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 7.5
+- card: Mind Rune
+  share: 100
+  copies: 4.5

@@ -1,0 +1,49 @@
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-10/
+# event or product: Manila Showdown 2026 (513 players; placement data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 3
+# placement: 10th (Top 16)
+# note: legal under the 2026-11-23 Standard ban list (checked)
+
+Legend
+1 Rengar, Pridestalker
+
+Champion
+1 Rengar, Trophy Hunter
+
+Main Deck
+1 Gem Jammer
+2 Inferna
+3 Irresistible Faefolk
+3 Pit Rookie
+2 First Mate
+3 Grim Apothecary
+3 Kinkou Initiate
+2 Nidalee, Cat Form
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+1 Darius, Trifarian
+3 Elnuk Herd
+1 Ferrous Forerunner
+3 Punch First
+2 Sabotage
+2 Thrill of the Hunt
+2 Rampage
+
+Battlefields
+1 Sandswept Tomb
+1 Seat of Power
+1 Sunken Temple
+
+Rune Pool
+8 Body Rune
+4 Fury Rune
+
+Sideboard
+1 Decree of Strength
+1 Thrill of the Hunt
+1 Rampage
+1 Onslaught
+2 Stalwart Goatherd
+2 Ferrous Forerunner
+2 Ruin Runner

@@ -1,0 +1,148 @@
+legend: Seraphine, Starry-Eyed Songstress
+decks: 3
+cards:
+- card: Encore
+  share: 100
+  copies: 2.3
+- card: Bellows Breath
+  share: 67
+  copies: 2.5
+- card: Carrion Dredger
+  share: 67
+  copies: 3.0
+- card: Concert Poster
+  share: 67
+  copies: 3.0
+- card: Eclipse
+  share: 67
+  copies: 2.0
+- card: Faithful Manufactor
+  share: 67
+  copies: 2.5
+- card: Hidden Blade
+  share: 67
+  copies: 2.0
+- card: Imperial Decree
+  share: 67
+  copies: 3.0
+- card: Raucous Anthem
+  share: 67
+  copies: 2.0
+- card: Salvage
+  share: 67
+  copies: 1.0
+- card: Seraphine, Inspiring
+  share: 67
+  copies: 1.5
+- card: Seraphine, Not Alone
+  share: 67
+  copies: 1.0
+- card: Sprite Burst
+  share: 67
+  copies: 2.0
+- card: Strigian Oracle
+  share: 67
+  copies: 3.0
+- card: B.F. Sword
+  share: 33
+  copies: 1.0
+- card: Burn Away
+  share: 33
+  copies: 1.0
+- card: Dragon Form
+  share: 33
+  copies: 1.0
+- card: Dredge Up
+  share: 33
+  copies: 2.0
+- card: Dune Devourer
+  share: 33
+  copies: 1.0
+- card: Escaped Grayback
+  share: 33
+  copies: 2.0
+- card: Fanfare
+  share: 33
+  copies: 2.0
+- card: For Demacia!
+  share: 33
+  copies: 1.0
+- card: Heimerdinger, Academy Instructor
+  share: 33
+  copies: 1.0
+- card: Herald of the Emperor
+  share: 33
+  copies: 1.0
+- card: High Note
+  share: 33
+  copies: 2.0
+- card: Hunting Dog
+  share: 33
+  copies: 2.0
+- card: Industrious Mechsmith
+  share: 33
+  copies: 2.0
+- card: Ki Barrier
+  share: 33
+  copies: 1.0
+- card: Meticulous Restorationist
+  share: 33
+  copies: 2.0
+- card: Moonlight Affliction
+  share: 33
+  copies: 1.0
+- card: Party Crasher
+  share: 33
+  copies: 1.0
+- card: Piltovan Guidebot
+  share: 33
+  copies: 2.0
+- card: Plundering Poro
+  share: 33
+  copies: 3.0
+- card: Ravenbloom Student
+  share: 33
+  copies: 3.0
+- card: Rousing Display
+  share: 33
+  copies: 2.0
+- card: Shadow's Call
+  share: 33
+  copies: 2.0
+- card: Singularity
+  share: 33
+  copies: 1.0
+- card: Soraka, Wanderer
+  share: 33
+  copies: 2.0
+- card: Sprite Fountain
+  share: 33
+  copies: 3.0
+- card: Steadfast Outrider
+  share: 33
+  copies: 2.0
+- card: Stupefy
+  share: 33
+  copies: 3.0
+- card: Supernova
+  share: 33
+  copies: 2.0
+- card: The Empyrean
+  share: 33
+  copies: 1.0
+- card: Time Warp
+  share: 33
+  copies: 1.0
+- card: Vanguard Captain
+  share: 33
+  copies: 2.0
+- card: Watchful Sentry
+  share: 33
+  copies: 3.0
+runes:
+- card: Mind Rune
+  share: 100
+  copies: 5.7
+- card: Order Rune
+  share: 100
+  copies: 6.3

@@ -1,0 +1,67 @@
+legend: Rumble, Mechanized Menace
+decks: 1
+cards:
+- card: Assembly Rig
+  share: 100
+  copies: 1.0
+- card: Breakneck Mech
+  share: 100
+  copies: 2.0
+- card: Bubble Bot
+  share: 100
+  copies: 3.0
+- card: Consult the Past
+  share: 100
+  copies: 2.0
+- card: Danger Zone
+  share: 100
+  copies: 1.0
+- card: Dangerous Duo
+  share: 100
+  copies: 3.0
+- card: Ferrous Forerunner
+  share: 100
+  copies: 2.0
+- card: Forecaster
+  share: 100
+  copies: 3.0
+- card: Frigid Touch
+  share: 100
+  copies: 2.0
+- card: Gem Jammer
+  share: 100
+  copies: 3.0
+- card: Long Sword
+  share: 100
+  copies: 1.0
+- card: Plundering Poro
+  share: 100
+  copies: 3.0
+- card: Production Surge
+  share: 100
+  copies: 3.0
+- card: Rumble, Hotheaded
+  share: 100
+  copies: 2.0
+- card: Rumble, Scrapper
+  share: 100
+  copies: 1.0
+- card: Singularity
+  share: 100
+  copies: 1.0
+- card: Stupefy
+  share: 100
+  copies: 2.0
+- card: Void Seeker
+  share: 100
+  copies: 3.0
+- card: Wages of Pain
+  share: 100
+  copies: 2.0
+runes:
+- card: Fury Rune
+  share: 100
+  copies: 6.0
+- card: Mind Rune
+  share: 100
+  copies: 6.0

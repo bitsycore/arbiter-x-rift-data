@@ -1,0 +1,55 @@
+legend: Lux, Lady of Luminosity (Starter)
+decks: 1
+cards:
+- card: Back to Back
+  share: 100
+  copies: 3.0
+- card: Blast of Power
+  share: 100
+  copies: 3.0
+- card: Daring Poro
+  share: 100
+  copies: 3.0
+- card: Eager Apprentice
+  share: 100
+  copies: 2.0
+- card: Falling Comet
+  share: 100
+  copies: 3.0
+- card: Final Spark
+  share: 100
+  copies: 2.0
+- card: Lecturing Yordle
+  share: 100
+  copies: 3.0
+- card: Lux, Crownguard
+  share: 100
+  copies: 2.0
+- card: Lux, Illuminated
+  share: 100
+  copies: 2.0
+- card: Mega-Mech
+  share: 100
+  copies: 2.0
+- card: Ravenbloom Student
+  share: 100
+  copies: 3.0
+- card: Singularity
+  share: 100
+  copies: 3.0
+- card: Stupefy
+  share: 100
+  copies: 3.0
+- card: Vanguard Attendant
+  share: 100
+  copies: 3.0
+- card: Vanguard Sergeant
+  share: 100
+  copies: 3.0
+runes:
+- card: Mind Rune
+  share: 100
+  copies: 6.0
+- card: Order Rune
+  share: 100
+  copies: 6.0

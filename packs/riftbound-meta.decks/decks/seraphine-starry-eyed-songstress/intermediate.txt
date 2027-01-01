@@ -1,0 +1,51 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/riftbound-showdown-manila-2026/?mazzi=tutti#mazzo-4680376e
+# event or product: Riftbound Showdown Manila 2026 (513 players, TopDeck.gg; tournament data courtesy of TopDeck.gg)
+# date: 2026-11-27/29
+# level: 2
+# placement: 196th
+# note: budget pick at an event: the lowest-priced Seraphine list at the post-ban Showdowns; legal under the 2026-11-23 Standard ban list
+
+Legend
+1 Seraphine, Starry-Eyed Songstress
+
+Champion
+1 Seraphine, Inspiring
+
+Main Deck
+3 Carrion Dredger
+2 Escaped Grayback
+3 Faithful Manufactor
+3 Plundering Poro
+2 Vanguard Captain
+2 Bellows Breath
+1 Dragon Form
+1 Eclipse
+3 Encore
+3 Hidden Blade
+3 Imperial Decree
+1 Salvage
+2 Shadow's Call
+1 Singularity
+2 Sprite Burst
+1 B.F. Sword
+3 Concert Poster
+3 Sprite Fountain
+
+Battlefields
+1 Forbidding Waste
+1 Rockfall Path
+1 Trifarian War Camp
+
+Rune Pool
+5 Mind Rune
+7 Order Rune
+
+Sideboard
+1 Bellows Breath
+2 Decree of Insight
+1 Eclipse
+2 Pickpocket
+1 Raucous Anthem
+1 Salvage
+1 Thousand-Tailed Watcher
+1 Vanguard Armory

@@ -1,0 +1,45 @@
+# source: https://riftwatch.gg/sets/starter-decks/evelynn-showdown-deck/
+# event or product: Radiance Showdown Decks: Seraphine vs. Evelynn, Evelynn deck (official Riot preconstructed deck)
+# date: 2026-10-23 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# cross-checked against https://github.com/joeyshi12/rift-showdown/tree/main/data/precons (the-radiance-overview.txt)
+
+Legend
+1 Evelynn, Agony's Embrace
+
+Champion
+1 Evelynn, Consuming
+
+Main Deck
+2 Evelynn, Entrancing
+3 Siren of the Shallows
+3 Sneaky Zeebles
+2 Black Market Broker
+2 Gutter Guardian
+2 Pakaa Cub
+2 Reckless Innovator
+2 Suave Negotiator
+1 Evelynn, In Control
+2 Momentary Companion
+1 K'Sante, Courageous
+1 Pitiless Stalker
+2 Elnuk Herd
+2 Wrath of the Freljord
+2 The Waters' Wage
+1 Last Caress
+2 Siren's Song
+1 Demon Shade
+2 Hold 'Em
+2 Wind and Ghosts
+1 Bushwhack Trap
+1 The Good Stuff
+
+Battlefields
+1 Bandle Scouts' Academy
+1 Bandle Tree
+1 Rakelstake
+
+Rune Pool
+6 Body Rune
+6 Chaos Rune

@@ -1,0 +1,64 @@
+legend: Lee Sin, Blind Monk
+decks: 1
+cards:
+- card: Bilgewater Bully
+  share: 100
+  copies: 2.0
+- card: Challenge
+  share: 100
+  copies: 3.0
+- card: Charm
+  share: 100
+  copies: 2.0
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: First Mate
+  share: 100
+  copies: 3.0
+- card: Lee Sin, Centered
+  share: 100
+  copies: 1.0
+- card: Mask of Foresight
+  share: 100
+  copies: 1.0
+- card: Mistfall
+  share: 100
+  copies: 1.0
+- card: Mountain Drake
+  share: 100
+  copies: 2.0
+- card: Pakaa Cub
+  share: 100
+  copies: 2.0
+- card: Pit Rookie
+  share: 100
+  copies: 3.0
+- card: Stalwart Poro
+  share: 100
+  copies: 3.0
+- card: Stand United
+  share: 100
+  copies: 2.0
+- card: Stormclaw Ursine
+  share: 100
+  copies: 2.0
+- card: Udyr, Wildman
+  share: 100
+  copies: 1.0
+- card: Wielder of Water
+  share: 100
+  copies: 3.0
+- card: Wildclaw Shaman
+  share: 100
+  copies: 3.0
+- card: Wizened Elder
+  share: 100
+  copies: 3.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.0
+- card: Calm Rune
+  share: 100
+  copies: 6.0

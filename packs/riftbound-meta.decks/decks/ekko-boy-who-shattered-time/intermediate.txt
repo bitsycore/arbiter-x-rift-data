@@ -1,0 +1,50 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/?mazzi=tutti#mazzo-e67e0271
+# event or product: Budapest Showdown 2026 - Main event (545 players, TopDeck.gg; tournament data courtesy of TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 198th
+# note: lower-placing pick at an event; no Ekko list reached Top 64 at a large post-ban event; legal under the 2026-11-23 Standard ban list
+
+Legend
+1 Ekko, Boy Who Shattered Time
+
+Champion
+1 Ekko, Ingenious
+
+Main Deck
+2 Bilgewater Tracker
+2 Blast Corps Cadet
+1 Darius, Trifarian
+1 Ekko, Revolutionary
+3 Inferna
+3 Kai'Sa, Survivor
+2 Lecturing Yordle
+1 Legion Rearguard
+2 Noxus Hopeful
+3 Plundering Poro
+2 Pyke, Dockside Butcher
+3 Thousand-Tailed Watcher
+2 Vayne, Hunter
+1 Bellows Breath
+2 Cleave
+2 Falling Star
+2 Retreat
+2 Shock Blast
+3 Stupefy
+
+Battlefields
+1 Mystic Vortex
+1 Ripper's Bay
+1 Seat of Power
+
+Rune Pool
+7 Fury Rune
+5 Mind Rune
+
+Sideboard
+2 Bellows Breath
+1 Brittle Steel
+2 Decree of Insight
+2 Ferrous Forerunner
+1 Thermo Beam
+2 War Scout

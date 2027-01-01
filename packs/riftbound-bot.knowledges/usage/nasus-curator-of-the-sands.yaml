@@ -1,0 +1,76 @@
+legend: Nasus, Curator of the Sands
+decks: 3
+cards:
+- card: Bellows Breath
+  share: 100
+  copies: 2.7
+- card: Defy
+  share: 100
+  copies: 3.0
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: Find Your Center
+  share: 100
+  copies: 3.0
+- card: Life from Stone
+  share: 100
+  copies: 3.0
+- card: Lonely Poro
+  share: 100
+  copies: 2.3
+- card: Nasus, Ascended
+  share: 100
+  copies: 1.0
+- card: Scuttle Crab
+  share: 100
+  copies: 3.0
+- card: Steel Paws
+  share: 100
+  copies: 3.0
+- card: Temporal Breach
+  share: 100
+  copies: 3.0
+- card: The Empyrean
+  share: 100
+  copies: 3.0
+- card: Thousand-Tailed Watcher
+  share: 100
+  copies: 3.0
+- card: Back Off
+  share: 67
+  copies: 1.0
+- card: Charm
+  share: 67
+  copies: 1.0
+- card: Retreat
+  share: 67
+  copies: 3.0
+- card: Time Warp
+  share: 67
+  copies: 1.0
+- card: Not So Fast
+  share: 33
+  copies: 1.0
+- card: Ravenbloom Student
+  share: 33
+  copies: 3.0
+- card: Stupefy
+  share: 33
+  copies: 2.0
+- card: Tasty Faefolk
+  share: 33
+  copies: 1.0
+- card: Tomb-Raider Barbara
+  share: 33
+  copies: 1.0
+- card: Whiteflame Protector
+  share: 33
+  copies: 1.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 5.0
+- card: Mind Rune
+  share: 100
+  copies: 7.0

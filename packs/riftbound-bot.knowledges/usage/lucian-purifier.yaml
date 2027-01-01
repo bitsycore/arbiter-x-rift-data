@@ -1,0 +1,76 @@
+legend: Lucian, Purifier
+decks: 2
+cards:
+- card: Doran's Blade
+  share: 100
+  copies: 3.0
+- card: Falling Star
+  share: 100
+  copies: 2.5
+- card: First Mate
+  share: 100
+  copies: 2.5
+- card: Irresistible Faefolk
+  share: 100
+  copies: 3.0
+- card: Kai'Sa, Survivor
+  share: 100
+  copies: 3.0
+- card: Kinkou Initiate
+  share: 100
+  copies: 2.5
+- card: Long Sword
+  share: 100
+  copies: 2.5
+- card: Lucian, Merciless
+  share: 100
+  copies: 1.0
+- card: Noxus Hopeful
+  share: 100
+  copies: 2.5
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Sabotage
+  share: 100
+  copies: 2.0
+- card: Blighted Battleaxe
+  share: 50
+  copies: 2.0
+- card: Ferrous Forerunner
+  share: 50
+  copies: 2.0
+- card: Legion Marauder
+  share: 50
+  copies: 1.0
+- card: Legion Rearguard
+  share: 50
+  copies: 3.0
+- card: Pit Rookie
+  share: 50
+  copies: 3.0
+- card: Relentless Pursuit
+  share: 50
+  copies: 3.0
+- card: Rengar, Trophy Hunter
+  share: 50
+  copies: 2.0
+- card: Ruin Runner
+  share: 50
+  copies: 2.0
+- card: Skyfall of Areion
+  share: 50
+  copies: 2.0
+- card: Trinity Force
+  share: 50
+  copies: 3.0
+- card: Undying Legion
+  share: 50
+  copies: 2.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.5
+- card: Fury Rune
+  share: 100
+  copies: 5.5

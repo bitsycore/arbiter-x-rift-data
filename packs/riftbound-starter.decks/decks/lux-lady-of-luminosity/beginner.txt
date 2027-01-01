@@ -1,0 +1,39 @@
+# source: https://riftwatch.gg/sets/starter-decks/lux-proving-grounds-deck/
+# event or product: Origins: Proving Grounds (boxed starter), Lux deck (official Riot preconstructed deck)
+# date: 2025-10-31 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# note: Proving Grounds decks ship with a single battlefield; the next two are from the other decks of the box (added here so the deck is legal)
+# cross-checked 2026-12-13 against https://riftstorm.gg/blog/riftbound-trial-deck-list-guide
+
+Legend
+1 Lux, Lady of Luminosity (Starter)
+
+Champion
+1 Lux, Illuminated
+
+Main Deck
+3 Daring Poro
+3 Ravenbloom Student
+2 Eager Apprentice
+3 Lecturing Yordle
+2 Lux, Crownguard
+3 Vanguard Sergeant
+1 Lux, Illuminated
+3 Vanguard Attendant
+2 Mega-Mech
+3 Stupefy
+3 Back to Back
+3 Falling Comet
+3 Blast of Power
+3 Singularity
+2 Final Spark
+
+Battlefields
+1 Startipped Peak
+1 Trifarian War Camp
+1 Void Gate
+
+Rune Pool
+6 Mind Rune
+6 Order Rune

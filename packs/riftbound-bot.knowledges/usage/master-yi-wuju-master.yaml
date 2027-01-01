@@ -1,0 +1,64 @@
+legend: Master Yi, Wuju Master
+decks: 1
+cards:
+- card: Alpha Strike
+  share: 100
+  copies: 2.0
+- card: Back Off
+  share: 100
+  copies: 1.0
+- card: Concentrate
+  share: 100
+  copies: 2.0
+- card: Defy
+  share: 100
+  copies: 3.0
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: Elnuk Herd
+  share: 100
+  copies: 2.0
+- card: First Mate
+  share: 100
+  copies: 2.0
+- card: Gemhand Hunter
+  share: 100
+  copies: 3.0
+- card: Grim Resolve
+  share: 100
+  copies: 2.0
+- card: Master Yi, Tempered
+  share: 100
+  copies: 2.0
+- card: Master Yi, Unstoppable
+  share: 100
+  copies: 2.0
+- card: Not So Fast
+  share: 100
+  copies: 2.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Rampage
+  share: 100
+  copies: 2.0
+- card: Sabotage
+  share: 100
+  copies: 1.0
+- card: Scuttle Crab
+  share: 100
+  copies: 3.0
+- card: Voracious Gromp
+  share: 100
+  copies: 2.0
+- card: Wuju Apprentice
+  share: 100
+  copies: 3.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.0
+- card: Calm Rune
+  share: 100
+  copies: 6.0

@@ -1,0 +1,50 @@
+# source: https://riftwatch.gg/decks/convergence-v-2026-12-06-129/
+# event or product: Convergence V (online TopDeck.gg event, 269 players; data by TopDeck.gg, credit TopDeck.gg and riftwatch.gg)
+# date: 2026-12-06
+# level: 2
+# placement: 129th
+# note: lower-placing pick from a large online event (level 2); post-2026-11-23 ban list, no banned card. A near-identical list took 211th at Manila Showdown (https://riftwatch.gg/decks/manila-showdown-2026-11-28-211/)
+
+Legend
+1 Volibear, Relentless Storm
+
+Champion
+1 Volibear, Furious
+
+Main Deck
+3 Bilgewater Tracker
+2 Herald of Scales
+3 Blazing Scorcher
+2 Dune Drake
+1 Minotaur Reckoner
+2 Rengar, Trophy Hunter
+1 Ruin Runner
+3 Seraphic Wyvern
+3 Gentle Gemdragon
+3 Kadregrin the Infernal
+3 Elder Dragon
+2 Challenge
+1 Falling Star
+1 Here to Help
+2 Mobilize
+2 Show of Strength
+3 Sky Splitter
+2 Portable Portal
+
+Battlefields
+1 Dragon Roost
+1 Sigil of the Storm
+1 Vilemaw's Lair
+
+Rune Pool
+6 Body Rune
+6 Fury Rune
+
+Sideboard
+1 Decree of Strength
+1 Punch First
+2 Repulse
+2 Unyielding Spirit
+2 Brittle Steel
+1 Avalanche
+1 Thermo Beam

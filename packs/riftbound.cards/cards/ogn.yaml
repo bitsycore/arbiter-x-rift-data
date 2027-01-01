@@ -1,0 +1,6035 @@
+- id: rb:ogn-001-298
+  name: Blazing Scorcher
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 5
+  might: 5
+  keywords:
+  - accelerate
+  text: '[Accelerate] (You may pay {1}[Fury] as an additional cost to have me enter ready.)'
+  tags:
+  - Dragon
+  - Noxus
+  status: implemented
+- id: rb:ogn-002-298
+  name: Brazen Buccaneer
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 6
+  might: 5
+  text: As you play me, you may discard a card as an additional cost. If you do, reduce my cost by {2}.
+  tags:
+  - Pirate
+  - Bilgewater
+  discounts:
+  - energy: 2
+    condition:
+      is: paid_additional
+  cost_action:
+    action:
+      do: discard_card
+      target:
+        what: card
+        whose: friendly
+        at: hand
+    optional: true
+  status: implemented
+- id: rb:ogn-003-298
+  name: Chemtech Enforcer
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 2
+  might: 2
+  keywords:
+  - assault:2
+  triggers:
+  - when: played
+    effect:
+      do: discard
+      count: 1
+  text: |-
+    [Assault 2] (+2 Might while I'm an attacker.)
+    When you play me, discard 1.
+  tags:
+  - Zaun
+  status: implemented
+- id: rb:ogn-004-298
+  name: Cleave
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 1
+  keywords:
+  - action
+  effect:
+    do: give_keywords
+    keywords:
+    - assault:3
+    target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Give a unit [Assault 3] this turn. (+3 Might while it's an attacker.)
+  status: implemented
+- id: rb:ogn-005-298
+  name: Disintegrate
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 4
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: deal
+      amount: 3
+      target: any_unit_at_battlefield
+    - do: if_kills_it
+      effect:
+        do: draw
+        count: 1
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Deal 3 to a unit at a battlefield. If this kills it, draw 1.
+  status: implemented
+- id: rb:ogn-006-298
+  name: Flame Chompers
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 3
+  might: 3
+  triggers:
+  - when: discarded
+    effect:
+      do: pay
+      power:
+      - fury
+      effect:
+        do: play
+        target: me
+        cost: ignore
+    optional: true
+  text: When you discard me, you may pay [Fury] to play me.
+  tags:
+  - Zaun
+  status: implemented
+- id: rb:ogn-007-298
+  name: Fury Rune
+  card_type: rune
+  domains:
+  - fury
+  status: implemented
+- id: rb:ogn-008-298
+  name: Get Excited!
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: discard
+      count: 1
+    - do: deal
+      amount:
+        discarded: energy
+      target: any_unit_at_battlefield
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Discard 1. Deal its Energy cost as damage to a unit at a battlefield. (Ignore its Power cost.)
+  status: implemented
+- id: rb:ogn-009-298
+  name: Hextech Ray
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 1
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: deal
+    amount: 3
+    target: any_unit_at_battlefield
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Deal 3 to a unit at a battlefield.
+  status: implemented
+- id: rb:ogn-010-298
+  name: Legion Rearguard
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 2
+  might: 2
+  keywords:
+  - accelerate
+  text: '[Accelerate] (You may pay {1}[Fury] as an additional cost to have me enter ready.)'
+  tags:
+  - Trifarian
+  - Noxus
+  status: implemented
+- id: rb:ogn-011-298
+  name: Magma Wurm
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 8
+  power_cost: 1
+  might: 8
+  text: Other friendly units enter ready.
+  tags:
+  - Freljord
+  auras:
+  - to: other_friendly_unit
+    grant:
+      keywords:
+      - enters-ready
+  status: implemented
+- id: rb:ogn-012-298
+  name: Noxus Hopeful
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 4
+  might: 4
+  text: '[Legion] — I cost {2} less. (Get the effect if you''ve played another card this turn.)'
+  tags:
+  - Trifarian
+  - Noxus
+  discounts:
+  - energy: 2
+    condition:
+      is: legion
+  status: implemented
+- id: rb:ogn-013-298
+  name: Pouty Poro
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 2
+  might: 2
+  keywords:
+  - deflect
+  text: '[Deflect] (Opponents must pay [Rainbow] to choose me with a spell or ability.)'
+  tags:
+  - Poro
+  status: implemented
+- id: rb:ogn-014-298
+  name: Sky Splitter
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 8
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: deal
+    amount: 5
+    target: any_unit_at_battlefield
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    This spell's Energy cost is reduced by the highest Might among units you control.
+    Deal 5 to a unit at a battlefield.
+  discounts:
+  - energy: 1
+    per: highest_might
+  status: implemented
+- id: rb:ogn-015-298
+  name: Captain Farron
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 4
+  power_cost: 1
+  might: 5
+  text: Other friendly units here have [Assault]. (+1 Might while they're attackers.)
+  tags:
+  - Trifarian
+  - Noxus
+  auras:
+  - to:
+      what: unit
+      whose: friendly
+      at: here
+      other: true
+    grant:
+      keywords:
+      - assault
+  status: implemented
+- id: rb:ogn-016-298
+  name: Dangerous Duo
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 3
+  might: 3
+  triggers:
+  - when: played
+    effect:
+      do: might
+      amount: 2
+      target: any_unit
+    condition:
+      is: legion
+  text: '[Legion] — When you play me, give a unit +2 Might this turn. (Get the effect if you''ve played another card this turn.)'
+  tags:
+  - Mech
+  - Bandle City
+  status: implemented
+- id: rb:ogn-017-298
+  name: Iron Ballista
+  card_type: gear
+  domains:
+  - fury
+  energy_cost: 3
+  keywords:
+  - enters-exhausted
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: deal
+      amount: 2
+      target: any_unit_at_battlefield
+  text: |-
+    This enters exhausted.
+    Exhaust: Deal 2 to a unit at a battlefield.
+  status: implemented
+- id: rb:ogn-018-298
+  name: Noxus Saboteur
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 3
+  might: 3
+  text: Your opponents' [Hidden] cards can't be revealed here.
+  tags:
+  - Trifarian
+  - Noxus
+  prohibitions:
+  - cant: reveal_hidden
+    whose: enemy
+    here: true
+  status: implemented
+- id: rb:ogn-019-298
+  name: Raging Soul
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 4
+  might: 4
+  text: If you've discarded a card this turn, I have [Assault] and [Ganking]. (+1 Might while I'm an attacker. I can move from battlefield to battlefield.)
+  tags:
+  - Spirit
+  - Shadow Isles
+  auras:
+  - to: me
+    grant:
+      keywords:
+      - assault
+      - ganking
+    conditions:
+    - is: discarded
+  status: implemented
+- id: rb:ogn-020-298
+  name: Scrapyard Champion
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 5
+  power_cost: 1
+  might: 5
+  triggers:
+  - when: played
+    effect:
+      do: then
+      steps:
+      - do: discard
+        count: 2
+      - do: draw
+        count: 2
+    condition:
+      is: legion
+  text: '[Legion] — When you play me, discard 2, then draw 2. (Get the effect if you''ve played another card this turn.)'
+  tags:
+  - Mech
+  - Bandle City
+  status: implemented
+- id: rb:ogn-021-298
+  name: Sun Disc
+  card_type: gear
+  domains:
+  - fury
+  energy_cost: 2
+  power_cost: 1
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: if
+      condition:
+        is: legion
+      effect:
+        do: later
+        at: you_play
+        play:
+          card_type: unit
+        effect:
+          do: ready
+          target: it
+  text: 'Exhaust: [Legion] — The next unit you play this turn enters ready. (Get the effect if you''ve played another card this turn.)'
+  status: implemented
+- id: rb:ogn-022-298
+  name: Thermo Beam
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 5
+  power_cost: 2
+  keywords:
+  - action
+  effect:
+    do: each
+    group: any_gear
+    effect:
+      do: kill
+      target: any_gear
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Kill all gear.
+  status: implemented
+- id: rb:ogn-023-298
+  name: Unlicensed Armory
+  card_type: gear
+  domains:
+  - fury
+  energy_cost: 2
+  activated:
+  - energy: 0
+    exhaust: true
+    discard: 1
+    effect:
+      do: instead_of_dying
+      target: friendly_unit
+      effect:
+        do: pay
+        power:
+        - fury
+        effect:
+          do: then
+          steps:
+          - do: heal
+            target: it
+          - do: exhaust
+            target: it
+          - do: put
+            target: it
+            to: base
+  text: 'Discard 1, Exhaust: Choose a friendly unit. The next time it dies this turn, you may pay [Fury] to recall it exhausted instead. (Send it to base. This isn''t a move.)'
+  status: implemented
+- id: rb:ogn-024-298
+  name: Void Seeker
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 3
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: deal
+      amount: 4
+      target: any_unit_at_battlefield
+    - do: draw
+      count: 1
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Deal 4 to a unit at a battlefield. Draw 1.
+  status: implemented
+- id: rb:ogn-025-298
+  name: Blind Fury
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 4
+  power_cost: 2
+  keywords:
+  - action
+  effect:
+    do: dig
+    count: 1
+    take: play_free
+    reveal: true
+    opponent: true
+    they_reveal: true
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Each opponent reveals the top card of their Main Deck. Choose one and banish it, then play it, ignoring its cost. Then recycle the rest.
+  status: implemented
+- id: rb:ogn-026-298
+  name: Brynhir Thundersong
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 6
+  might: 5
+  triggers:
+  - when: played
+    effect:
+      do: cant_play
+      spells: false
+  text: When you play me, opponents can't play cards this turn.
+  tags:
+  - Freljord
+  status: implemented
+- id: rb:ogn-027-298
+  name: Darius, Trifarian
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 5
+  power_cost: 1
+  might: 5
+  champion: true
+  triggers:
+  - when:
+      you_play: {}
+    effect:
+      do: then
+      steps:
+      - do: might
+        amount: 2
+        target: me
+      - do: ready
+        target: me
+    condition:
+      is: count
+      count: cards_played
+      min: 2
+      max: 2
+  text: When you play your second card in a turn, give me +2 Might this turn and ready me.
+  tags:
+  - Trifarian
+  - Darius
+  - Noxus
+  status: implemented
+- id: rb:ogn-028-298
+  name: Draven, Showboat
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 5
+  power_cost: 1
+  might: 3
+  champion: true
+  text: My Might is increased by your points.
+  tags:
+  - Draven
+  - Noxus
+  auras:
+  - to: me
+    grant:
+      might: 1
+    per: points
+  status: implemented
+- id: rb:ogn-029-298
+  name: Falling Star
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 2
+  power_cost: 2
+  effect:
+    do: times
+    count: 2
+    effect:
+      do: deal
+      amount: 3
+      target: any_unit
+  text: 'Do  this 2 times: Deal 3 to a unit. (You can choose different units).'
+  status: implemented
+- id: rb:ogn-030-298
+  name: Jinx, Demolitionist
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 3
+  power_cost: 1
+  might: 4
+  champion: true
+  keywords:
+  - accelerate
+  - assault:2
+  triggers:
+  - when: played
+    effect:
+      do: discard
+      count: 2
+  text: |-
+    [Accelerate] (You may pay {1}[Fury] as an additional cost to have me enter ready.)
+    [Assault 2] (+2 Might while I'm an attacker.)
+    When you play me, discard 2.
+  tags:
+  - Jinx
+  - Zaun
+  status: implemented
+- id: rb:ogn-031-298
+  name: Raging Firebrand
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 6
+  power_cost: 1
+  might: 4
+  triggers:
+  - when: played
+    effect:
+      do: next_costs_less
+      energy: 5
+      play:
+        card_type: spell
+      this_turn: true
+  text: When you play me, the next spell you play this turn costs {5} less.
+  tags:
+  - Dragon
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-032-298
+  name: Ravenborn Tome
+  card_type: gear
+  domains:
+  - fury
+  energy_cost: 3
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: next_costs_less
+      play:
+        card_type: spell
+      this_turn: true
+      keywords:
+      - bonus-damage:1
+  text: 'Exhaust: The next spell you play this turn deals 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)'
+  status: implemented
+- id: rb:ogn-033-298
+  name: Shakedown
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: picks
+    by: enemy
+    one:
+    - do: deal
+      amount: 6
+      target: enemy_unit
+    - do: draw
+      count: 2
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Choose an enemy unit. Deal 6 to it unless its controller has you draw 2.
+  status: implemented
+- id: rb:ogn-034-298
+  name: Tryndamere, Barbarian
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 7
+  power_cost: 2
+  might: 8
+  champion: true
+  triggers:
+  - when: conquer
+    effect:
+      do: score
+      points: 1
+    condition:
+      is: count
+      count: excess_damage
+      min: 5
+  text: When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 point.
+  tags:
+  - Tryndamere
+  - Freljord
+  status: implemented
+- id: rb:ogn-035-298
+  name: Vayne, Hunter
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 4
+  power_cost: 1
+  might: 2
+  champion: true
+  keywords:
+  - assault:3
+  triggers:
+  - when: conquer
+    effect:
+      do: pay
+      energy: 1
+      effect:
+        do: put
+        target: me
+        to: hand
+    optional: true
+  text: |-
+    [Assault 3] (+3 Might while I'm an attacker.)
+    If an opponent controls a battlefield, I enter ready.
+    When I conquer, you may pay {1} to return me to my owner's hand.
+  tags:
+  - Vayne
+  - Demacia
+  auras:
+  - to: me
+    grant:
+      keywords:
+      - enters-ready
+    conditions:
+    - is: opponent_controls_battlefield
+  status: implemented
+- id: rb:ogn-036-298
+  name: Vi, Destructive
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 2
+  power_cost: 1
+  might: 3
+  champion: true
+  keywords:
+  - ganking
+  activated:
+  - energy: 0
+    exhaust: false
+    recycle: 1
+    effect:
+      do: might
+      amount: 1
+      target: me
+  text: |-
+    [Ganking] (I can move from battlefield to battlefield.)
+    Recycle 1 from your trash: Give me +1 Might this turn.
+  tags:
+  - Vi
+  - Piltover
+  status: implemented
+- id: rb:ogn-037-298
+  name: Immortal Phoenix
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  keywords:
+  - assault:2
+  text: |-
+    [Assault 2] (+2 Might while I'm an attacker.)
+    When you kill a unit with a spell, you may pay {1}[Fury] to play me from your trash.
+  tags:
+  - Spirit
+  trash_triggers:
+  - when:
+      on: you_kill_with_spell
+      who: any_unit
+    effect:
+      do: pay
+      energy: 1
+      power:
+      - fury
+      effect:
+        do: play
+        target: me
+        cost: ignore
+    optional: true
+  status: implemented
+- id: rb:ogn-038-298
+  name: Kadregrin the Infernal
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 9
+  power_cost: 2
+  might: 9
+  triggers:
+  - when: played
+    effect:
+      do: times
+      count: mighty_units
+      effect:
+        do: draw
+        count: 1
+  text: When you play me, draw 1 for each of your [Mighty] units. (A unit is Mighty while it has 5+ Might.)
+  tags:
+  - Dragon
+  - Demacia
+  status: implemented
+- id: rb:ogn-039-298
+  name: Kai'Sa, Survivor
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 4
+  might: 4
+  champion: true
+  keywords:
+  - accelerate
+  triggers:
+  - when: conquer
+    effect:
+      do: draw
+      count: 1
+  text: |-
+    [Accelerate] (You may pay {1}[Fury] as an additional cost to have me enter ready.)
+    When I conquer, draw 1.
+  tags:
+  - Kai'Sa
+  - The Void
+  status: implemented
+- id: rb:ogn-040-298
+  name: Seal of Rage
+  card_type: gear
+  domains:
+  - fury
+  power_cost: 1
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 0
+      power:
+      - fury
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] [Fury]. (Abilities that add resources can''t be reacted to.)'
+  status: implemented
+- id: rb:ogn-041-298
+  name: Volibear, Furious
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 10
+  power_cost: 2
+  might: 9
+  champion: true
+  keywords:
+  - deflect:2
+  triggers:
+  - when: attack
+    effect:
+      do: split
+      from: me
+      target: enemy_unit_here
+      amount: 5
+      or_none: true
+  text: |-
+    [Deflect 2] (Opponents must pay [Rainbow][Rainbow] to choose me with a spell or ability.)
+    When I attack, deal 5 damage split among any number of enemy units here.
+  tags:
+  - Volibear
+  - Freljord
+  status: implemented
+- id: rb:ogn-042-298
+  name: Calm Rune
+  card_type: rune
+  domains:
+  - calm
+  status: implemented
+- id: rb:ogn-043-298
+  name: Charm
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 1
+  power_cost: 1
+  effect:
+    do: move
+    target: enemy_unit
+  text: Move an enemy unit.
+  status: implemented
+- id: rb:ogn-044-298
+  name: Clockwork Keeper
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 2
+  might: 2
+  triggers:
+  - when: played
+    effect:
+      do: draw
+      count: 1
+    condition:
+      is: paid_additional
+  text: As you play me, you may pay [Calm] as an additional cost. If you do, draw 1.
+  additional:
+    power:
+    - calm
+  tags:
+  - Shurima
+  status: implemented
+- id: rb:ogn-045-298
+  name: Defy
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 1
+  power_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: where
+    filter:
+      max_energy: 4
+      max_power: 1
+    effect:
+      do: counter
+      target: any_spell
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Counter a spell that costs no more than {4} and no more than [Rainbow].
+  status: implemented
+- id: rb:ogn-046-298
+  name: En Garde
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: then
+    steps:
+    - do: might
+      amount: 1
+      target: friendly_unit
+    - do: if
+      condition:
+        is: alone
+        who: it
+      effect:
+        do: might
+        amount: 1
+        target: it
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Give a friendly unit +1 Might this turn, then an additional +1 Might this turn if it is the only unit you control there.
+  status: implemented
+- id: rb:ogn-047-298
+  name: Find Your Center
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 3
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: draw
+      count: 1
+    - do: channel
+      count: 1
+      exhausted: true
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    If an opponent's score is within 3 points of the Victory Score, this costs {2} less.
+    Draw 1 and channel 1 rune exhausted.
+  discounts:
+  - energy: 2
+    condition:
+      is: opponent_near_victory
+      within: 3
+  status: implemented
+- id: rb:ogn-048-298
+  name: Meditation
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 2
+  keywords:
+  - reaction
+  effect:
+    do: if
+    condition:
+      is: paid_additional
+    effect:
+      do: draw
+      count: 2
+    otherwise:
+      do: draw
+      count: 1
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    As an additional cost to play this, you may exhaust a friendly unit. If you do, draw 2. Otherwise, draw 1.
+  cost_action:
+    action:
+      do: exhaust
+      target: friendly_unit
+    optional: true
+  status: implemented
+- id: rb:ogn-049-298
+  name: Playful Phantom
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 5
+  might: 5
+  tags:
+  - Spirit
+  - Shadow Isles
+  status: implemented
+- id: rb:ogn-050-298
+  name: Rune Prison
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: stun
+    target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Stun a unit. (It doesn't deal combat damage this turn.)
+  status: implemented
+- id: rb:ogn-051-298
+  name: Solari Shieldbearer
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 3
+  might: 2
+  triggers:
+  - when: played
+    effect:
+      do: stun
+      target: any_unit
+  text: When you play me, stun a unit. (It doesn't deal combat damage this turn.)
+  tags:
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-052-298
+  name: Stalwart Poro
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 2
+  might: 2
+  keywords:
+  - shield
+  text: '[Shield] (+1 Might while I''m a defender.)'
+  tags:
+  - Poro
+  status: implemented
+- id: rb:ogn-053-298
+  name: Stand United
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 3
+  keywords:
+  - hidden
+  - action
+  effect:
+    do: then
+    steps:
+    - do: give_buff
+      target: friendly_unit
+    - do: buffs_give_more
+      amount: 1
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    [Action] (Play on your turn or in showdowns.)
+    Buff a friendly unit. Buffs give an additional +1 Might to friendly units this turn. (To buff a unit, give it a +1 Might buff if it doesn't already have one.)
+  status: implemented
+- id: rb:ogn-054-298
+  name: Sunlit Guardian
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 3
+  might: 3
+  keywords:
+  - shield
+  - tank
+  text: |-
+    [Shield] (+1 Might while I'm a defender.)
+    [Tank] (I must be assigned combat damage first.)
+  tags:
+  - Shurima
+  status: implemented
+- id: rb:ogn-055-298
+  name: Wielder of Water
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 3
+  might: 2
+  text: While I'm attacking or defending alone, I have +2 Might.
+  tags:
+  - Ionia
+  auras:
+  - to: me
+    grant:
+      might: 2
+    conditions:
+    - is: in_combat
+      who: me
+    - is: alone
+      who: me
+  status: implemented
+- id: rb:ogn-056-298
+  name: Adaptatron
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 4
+  might: 3
+  triggers:
+  - when: conquer
+    effect:
+      do: if_you_do
+      action:
+        do: kill
+        target: any_gear
+      effect:
+        do: give_buff
+        target: me
+    optional: true
+  text: When I conquer, you may kill a gear. If you do, buff me. (If I don't have a buff, I get a +1 Might buff.)
+  tags:
+  - Mech
+  - Piltover
+  status: implemented
+- id: rb:ogn-057-298
+  name: Block
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 2
+  keywords:
+  - hidden
+  - action
+  effect:
+    do: give_keywords
+    keywords:
+    - shield:3
+    - tank
+    target: any_unit
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    [Action] (Play on your turn or in showdowns.)
+    Give a unit [Shield 3] and [Tank] this turn. (+3 Might while it's a defender. It must be assigned combat damage first.)
+  status: implemented
+- id: rb:ogn-058-298
+  name: Discipline
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 2
+  keywords:
+  - reaction
+  effect:
+    do: then
+    steps:
+    - do: might
+      amount: 2
+      target: any_unit
+    - do: draw
+      count: 1
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Give a unit +2 Might this turn. Draw 1.
+  status: implemented
+- id: rb:ogn-059-298
+  name: Eclipse Herald
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 7
+  power_cost: 1
+  might: 7
+  triggers:
+  - when:
+      on: you_stun
+      who: enemy_unit
+    effect:
+      do: then
+      steps:
+      - do: ready
+        target: me
+      - do: might
+        amount: 1
+        target: me
+  text: When you stun an enemy unit, ready me and give me +1 Might this turn.
+  tags:
+  - Bird
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-060-298
+  name: Mask of Foresight
+  card_type: gear
+  domains:
+  - calm
+  energy_cost: 2
+  triggers:
+  - when:
+      on: attack
+      who: friendly_unit
+    effect:
+      do: might
+      amount: 1
+      target: it
+    condition:
+      is: alone
+      who: it
+  - when:
+      on: defend
+      who: friendly_unit
+    effect:
+      do: might
+      amount: 1
+      target: it
+    condition:
+      is: alone
+      who: it
+  text: When a friendly unit attacks or defends alone, give it +1 Might this turn.
+  status: implemented
+- id: rb:ogn-061-298
+  name: Poro Herder
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  triggers:
+  - when: played
+    effect:
+      do: then
+      steps:
+      - do: give_buff
+        target: me
+      - do: draw
+        count: 1
+    condition:
+      is: tag
+      tag: Poro
+  text: When you play me, if you control a Poro, buff me and draw 1. (If I don't have a buff, I get a +1 Might buff.)
+  tags:
+  - Freljord
+  status: implemented
+- id: rb:ogn-062-298
+  name: Reinforce
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 5
+  effect:
+    do: dig
+    count: 5
+    what: unit
+    may: true
+    take: play
+    reduce: 5
+  text: Look at the top 5 cards of your Main Deck. You may banish a unit from among them, then play it, reducing its cost by {5}. Recycle the remaining cards.
+  status: implemented
+- id: rb:ogn-063-298
+  name: Spirit's Refuge
+  card_type: gear
+  domains:
+  - calm
+  energy_cost: 2
+  power_cost: 1
+  triggers:
+  - when: played
+    effect:
+      do: give_buff
+      target: friendly_unit
+  text: |-
+    When you play this, buff a friendly unit. (If it doesn't have a buff, it gets a +1 Might buff.)
+    Friendly buffed units have [Deflect] if they didn't already. (Opponents must pay [Rainbow] to choose those units with a spell or ability.)
+  auras:
+  - to:
+      what: unit
+      whose: friendly
+      where:
+        buffed: true
+    grant:
+      keywords:
+      - deflect
+  status: implemented
+- id: rb:ogn-064-298
+  name: Wind Wall
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 3
+  power_cost: 2
+  keywords:
+  - reaction
+  effect:
+    do: counter
+    target: any_spell
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Counter a spell.
+  status: implemented
+- id: rb:ogn-065-298
+  name: Wizened Elder
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 4
+  might: 4
+  text: While I'm buffed, I have an additional +1 Might.
+  tags:
+  - Ionia
+  auras:
+  - to: me
+    grant:
+      might: 1
+    conditions:
+    - is: buffed
+      who: me
+  status: implemented
+- id: rb:ogn-066-298
+  name: Ahri, Alluring
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 5
+  power_cost: 1
+  might: 4
+  champion: true
+  triggers:
+  - when: hold
+    effect:
+      do: score
+      points: 1
+  text: When I hold, you score 1 point.
+  tags:
+  - Ahri
+  - Ionia
+  status: implemented
+- id: rb:ogn-067-298
+  name: Blitzcrank, Impassive
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 5
+  power_cost: 1
+  might: 5
+  champion: true
+  keywords:
+  - tank
+  triggers:
+  - when: played
+    effect:
+      do: move
+      target: enemy_unit
+      to: here
+    optional: true
+    condition:
+      is: at_battlefield
+      who: me
+  - when: hold
+    effect:
+      do: put
+      target: me
+      to: hand
+  text: |-
+    [Tank] (I must be assigned combat damage first.)
+    When you play me to a battlefield, you may move an enemy unit to here.
+    When I hold, return me to my owner's hand.
+  tags:
+  - Mech
+  - Blitzcrank
+  - Zaun
+  status: implemented
+- id: rb:ogn-068-298
+  name: Caitlyn, Patrolling
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  champion: true
+  keywords:
+  - backline
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: deal
+      amount:
+        might_of: me
+      target: any_unit_at_battlefield
+    condition:
+      is: at_battlefield
+      who: me
+  text: |-
+    I must be assigned combat damage last.
+    Exhaust: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield.
+  tags:
+  - Caitlyn
+  - Piltover
+  status: implemented
+- id: rb:ogn-069-298
+  name: Last Stand
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 3
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: double_might
+      target: friendly_unit
+    - do: give_keywords
+      keywords:
+      - temporary
+      target: it
+      lasting: true
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Double a friendly unit's Might this turn. Give it [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)
+  status: implemented
+- id: rb:ogn-070-298
+  name: Mageseeker Warden
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 6
+  power_cost: 1
+  might: 5
+  text: |-
+    While I'm at a battlefield, opponents can only play units to their base.
+    While I'm at a battlefield, spells and abilities can't ready enemy units and gear.
+  tags:
+  - Demacia
+  prohibitions:
+  - cant: play_to_battlefield
+    whose: enemy
+    condition:
+      is: at_battlefield
+      who: me
+  - cant: be_readied_by_effect
+    whose: enemy
+    condition:
+      is: at_battlefield
+      who: me
+  status: implemented
+- id: rb:ogn-071-298
+  name: Party Favors
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 3
+  effect:
+    do: picks
+    by: enemy
+    one:
+    - do: each_player
+      effect:
+        do: draw
+        count: 1
+    - do: each_player
+      effect:
+        do: channel
+        count: 1
+        exhausted: true
+  text: Each other player chooses Cards or Runes. For each player that chooses Cards, you and that player each draw 1. For each player that chooses Runes, you and that player each channel 1 rune exhausted.
+  status: implemented
+- id: rb:ogn-072-298
+  name: Solari Shrine
+  card_type: gear
+  domains:
+  - calm
+  energy_cost: 3
+  triggers:
+  - when:
+      on: you_kill
+      who: enemy_unit
+      where:
+        stunned: true
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: draw
+        count: 1
+    optional: true
+  text: When you kill a stunned enemy unit, you may exhaust this to draw 1.
+  status: implemented
+- id: rb:ogn-073-298
+  name: Sona, Harmonious
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  champion: true
+  triggers:
+  - when: end_of_turn
+    effect:
+      do: ready_runes
+      count: 4
+      up_to: true
+    condition:
+      is: at_battlefield
+      who: me
+  text: At the end of your turn, if I'm at a battlefield, ready up to 4 friendly runes.
+  tags:
+  - Sona
+  - Demacia
+  status: implemented
+- id: rb:ogn-074-298
+  name: Taric, Protector
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  champion: true
+  keywords:
+  - shield
+  - tank
+  text: |-
+    [Shield] (+1 Might while I'm a defender.)
+    [Tank] (I must be assigned combat damage first.)
+    Other friendly units here have [Shield].
+  tags:
+  - Taric
+  - Mount Targon
+  auras:
+  - to:
+      what: unit
+      whose: friendly
+      at: here
+      other: true
+    grant:
+      keywords:
+      - shield
+  status: implemented
+- id: rb:ogn-075-298
+  name: Tasty Faefolk
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 7
+  might: 6
+  keywords:
+  - accelerate
+  triggers:
+  - when: dies
+    effect:
+      do: then
+      steps:
+      - do: channel
+        count: 2
+        exhausted: true
+      - do: draw
+        count: 1
+  text: |-
+    [Accelerate] (You may pay {1}[Calm] as an additional cost to have me enter ready.)
+    [Deathknell] — Channel 2 runes exhausted and draw 1. (When I die, get the effect.)
+  tags:
+  - Fae
+  - Bandle City
+  status: implemented
+- id: rb:ogn-076-298
+  name: Yasuo, Remorseful
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 6
+  power_cost: 2
+  might: 6
+  champion: true
+  triggers:
+  - when: attack
+    effect:
+      do: deal
+      amount:
+        might_of: me
+      target: enemy_unit_here
+  text: When I attack, deal damage equal to my Might to an enemy unit here.
+  tags:
+  - Yasuo
+  - Ionia
+  status: implemented
+- id: rb:ogn-077-298
+  name: Zhonya's Hourglass
+  card_type: gear
+  domains:
+  - calm
+  energy_cost: 2
+  keywords:
+  - hidden
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    If a friendly unit would die, kill this instead. Heal that unit, exhaust it, and recall it. (Send it to base. This isn't a move.)
+  replacements:
+  - who: friendly_unit
+    instead:
+      do: then
+      steps:
+      - do: kill
+        target: me
+      - do: heal
+        target: it
+      - do: exhaust
+        target: it
+      - do: put
+        target: it
+        to: base
+  status: implemented
+- id: rb:ogn-078-298
+  name: Lee Sin, Ascetic
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 5
+  power_cost: 1
+  might: 5
+  champion: true
+  keywords:
+  - shield
+  - many-buffs
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: give_buff
+      target: me
+  text: |-
+    [Shield] (+1 Might while I'm a defender.)
+    Exhaust: Buff me. (I get a +1 Might buff.)
+    I can have any number of buffs.
+  tags:
+  - Lee Sin
+  - Ionia
+  status: implemented
+- id: rb:ogn-079-298
+  name: Leona, Zealot
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 6
+  power_cost: 1
+  might: 6
+  champion: true
+  text: |-
+    If an opponent's score is within 3 points of the Victory Score, I enter ready.
+    Stunned enemy units here have -8 Might, to a minimum of 1 Might.
+  tags:
+  - Leona
+  - Mount Targon
+  auras:
+  - to: me
+    grant:
+      keywords:
+      - enters-ready
+    conditions:
+    - is: opponent_near_victory
+      within: 3
+  - to:
+      what: unit
+      whose: enemy
+      at: here
+      where:
+        stunned: true
+    grant:
+      less: 8
+      minimum: 1
+  status: implemented
+- id: rb:ogn-080-298
+  name: Mystic Reversal
+  card_type: spell
+  domains:
+  - calm
+  energy_cost: 4
+  power_cost: 3
+  keywords:
+  - reaction
+  effect:
+    do: take_spell
+    target: any_spell
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Gain control of a spell. You may make new choices for it.
+  status: implemented
+- id: rb:ogn-081-298
+  name: Seal of Focus
+  card_type: gear
+  domains:
+  - calm
+  power_cost: 1
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 0
+      power:
+      - calm
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] [Calm]. (Abilities that add resources can''t be reacted to.)'
+  status: implemented
+- id: rb:ogn-082-298
+  name: Whiteflame Protector
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 8
+  power_cost: 2
+  might: 8
+  triggers:
+  - when: played
+    effect:
+      do: might
+      amount: 8
+      target: any_unit
+  text: When you play me, give a unit +8 Might this turn.
+  tags:
+  - Dragon
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-083-298
+  name: Consult the Past
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 4
+  keywords:
+  - hidden
+  - reaction
+  effect:
+    do: draw
+    count: 2
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Draw 2.
+  status: implemented
+- id: rb:ogn-084-298
+  name: Eager Apprentice
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 3
+  might: 3
+  text: While I'm at a battlefield, the Energy costs for spells you play is reduced by {1}, to a minimum of {1}.
+  tags:
+  - Piltover
+  cost_changes:
+  - what: spell
+    condition:
+      is: at_battlefield
+      who: me
+    energy: -1
+    minimum: 1
+  status: implemented
+- id: rb:ogn-085-298
+  name: Falling Comet
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 5
+  keywords:
+  - action
+  effect:
+    do: deal
+    amount: 6
+    target: any_unit_at_battlefield
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Deal 6 to a unit at a battlefield.
+  status: implemented
+- id: rb:ogn-086-298
+  name: Jeweled Colossus
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 5
+  might: 5
+  keywords:
+  - vision
+  - shield
+  text: |-
+    [Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)
+    [Shield] (+1 Might while I'm a defender.)
+  tags:
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-087-298
+  name: Lecturing Yordle
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 3
+  might: 2
+  keywords:
+  - tank
+  triggers:
+  - when: played
+    effect:
+      do: draw
+      count: 1
+  text: |-
+    [Tank] (I must be assigned combat damage first.)
+    When you play me, draw 1.
+  tags:
+  - Yordle
+  - Bandle City
+  status: implemented
+- id: rb:ogn-088-298
+  name: Mega-Mech
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 7
+  might: 8
+  tags:
+  - Mech
+  - Bandle City
+  status: implemented
+- id: rb:ogn-089-298
+  name: Mind Rune
+  card_type: rune
+  domains:
+  - mind
+  status: implemented
+- id: rb:ogn-090-298
+  name: Orb of Regret
+  card_type: gear
+  domains:
+  - mind
+  energy_cost: 1
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: might
+      amount: -1
+      target: any_unit
+      minimum: 1
+  text: 'Exhaust: Give a unit -1 Might this turn, to a minimum of 1 Might.'
+  status: implemented
+- id: rb:ogn-091-298
+  name: Pit Crew
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 3
+  might: 3
+  triggers:
+  - when:
+      you_play:
+        card_type: gear
+    effect:
+      do: ready
+      target: me
+  text: When you play a gear, ready me.
+  tags:
+  - Bandle City
+  status: implemented
+- id: rb:ogn-092-298
+  name: Riptide Rex
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 6
+  power_cost: 2
+  might: 6
+  triggers:
+  - when: played
+    effect:
+      do: deal
+      amount: 6
+      target: enemy_unit_at_battlefield
+  text: When you play me, deal 6 to an enemy unit at a battlefield.
+  tags:
+  - Pirate
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-093-298
+  name: Smoke Screen
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: might
+    amount: -4
+    target: any_unit
+    minimum: 1
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Give a unit -4 Might this turn, to a minimum of 1 Might.
+  status: implemented
+- id: rb:ogn-094-298
+  name: Sprite Call
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 3
+  keywords:
+  - hidden
+  - action
+  effect:
+    do: token
+    token:
+      name: Sprite
+      card_type: unit
+      might: 3
+      keywords:
+      - temporary
+    count: 1
+    choose: true
+    ready: true
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    [Action] (Play on your turn or in showdowns.)
+    Play a ready 3 Might Sprite unit token with [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)
+  status: implemented
+- id: rb:ogn-095-298
+  name: Stupefy
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: then
+    steps:
+    - do: might
+      amount: -1
+      target: any_unit
+      minimum: 1
+    - do: draw
+      count: 1
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Give a unit -1 Might this turn, to a minimum of 1 Might. Draw 1.
+  status: implemented
+- id: rb:ogn-096-298
+  name: Watchful Sentry
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 2
+  might: 1
+  triggers:
+  - when: dies
+    effect:
+      do: draw
+      count: 1
+  text: '[Deathknell] — Draw 1. (When I die, get the effect.)'
+  tags:
+  - Freljord
+  status: implemented
+- id: rb:ogn-097-298
+  name: Blastcone Fae
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 2
+  power_cost: 1
+  might: 2
+  keywords:
+  - hidden
+  triggers:
+  - when: played
+    effect:
+      do: might
+      amount: -2
+      target: any_unit
+      minimum: 1
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    When you play me, give a unit -2 Might this turn, to a minimum of 1 Might.
+  tags:
+  - Fae
+  - Bandle City
+  status: implemented
+- id: rb:ogn-098-298
+  name: Energy Conduit
+  card_type: gear
+  domains:
+  - mind
+  energy_cost: 3
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 1
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] {1}. (Abilities that add resources can''t be reacted to.)'
+  status: implemented
+- id: rb:ogn-099-298
+  name: Garbage Grabber
+  card_type: gear
+  domains:
+  - mind
+  energy_cost: 2
+  activated:
+  - energy: 1
+    exhaust: true
+    recycle: 3
+    effect:
+      do: draw
+      count: 1
+  text: 'Recycle 3 from your trash, {1}, Exhaust: Draw 1.'
+  status: implemented
+- id: rb:ogn-100-298
+  name: Gemcraft Seer
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  keywords:
+  - vision
+  text: |-
+    [Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)
+    Other friendly units have [Vision].
+  tags:
+  - Mount Targon
+  auras:
+  - to: other_friendly_unit
+    grant:
+      keywords:
+      - vision
+  status: implemented
+- id: rb:ogn-101-298
+  name: Mushroom Pouch
+  card_type: gear
+  domains:
+  - mind
+  energy_cost: 2
+  triggers:
+  - when: start_of_turn
+    effect:
+      do: draw
+      count: 1
+    condition:
+      is: facedown
+  text: At the start of your Beginning Phase, if you control a facedown card at a battlefield, draw 1.
+  status: implemented
+- id: rb:ogn-102-298
+  name: Portal Rescue
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 3
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: put
+      target: friendly_unit
+      to: banishment
+    - do: its_controller
+      effect:
+        do: play
+        target: it
+        cost: ignore
+        to_base: true
+      owner: true
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Banish a friendly unit, then its owner plays it to their base, ignoring its cost.
+  status: implemented
+- id: rb:ogn-103-298
+  name: Ravenbloom Student
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 2
+  might: 2
+  triggers:
+  - when:
+      you_play:
+        card_type: spell
+    effect:
+      do: might
+      amount: 1
+      target: me
+  text: When you play a spell, give me +1 Might this turn.
+  tags:
+  - Noxus
+  status: implemented
+- id: rb:ogn-104-298
+  name: Retreat
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: then
+    steps:
+    - do: put
+      target: friendly_unit
+      to: hand
+    - do: its_controller
+      effect:
+        do: channel
+        count: 1
+        exhausted: true
+      owner: true
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Return a friendly unit to its owner's hand. Its owner channels 1 rune exhausted.
+  status: implemented
+- id: rb:ogn-105-298
+  name: Singularity
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 6
+  power_cost: 2
+  effect:
+    do: then
+    steps:
+    - do: may
+      effect:
+        do: deal
+        amount: 6
+        target: any_unit
+    - do: may
+      effect:
+        do: deal
+        amount: 6
+        target: any_unit
+  text: Deal 6 to each of up to two units.
+  status: implemented
+- id: rb:ogn-106-298
+  name: Sprite Mother
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 4
+  power_cost: 1
+  might: 3
+  triggers:
+  - when: played
+    effect:
+      do: token
+      token:
+        name: Sprite
+        card_type: unit
+        might: 3
+        keywords:
+        - temporary
+      count: 1
+      here: true
+      ready: true
+  text: When you play me, play a ready 3 Might Sprite unit token with [Temporary] here. (Kill it at the start of its controller's Beginning Phase, before scoring.)
+  tags:
+  - Fae
+  status: implemented
+- id: rb:ogn-107-298
+  name: Ava Achiever
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 5
+  might: 4
+  triggers:
+  - when: attack
+    effect:
+      do: pay
+      power:
+      - mind
+      effect:
+        do: choose_on_resolve
+        effect:
+          do: where
+          filter:
+            keyword: hidden
+          effect:
+            do: play
+            target:
+              what: card
+              whose: friendly
+              at: hand
+            cost: ignore
+            here: true
+    optional: true
+  text: When I attack, you may pay [Mind] to play a card with [Hidden] from your hand here, ignoring its cost.
+  tags:
+  - Bandle City
+  - Yordle
+  status: implemented
+- id: rb:ogn-108-298
+  name: Convergent Mutation
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: might_to
+    target: friendly_unit
+    from: friendly_unit
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Choose a friendly unit. This turn, increase its Might to the Might of another friendly unit.
+  status: implemented
+- id: rb:ogn-109-298
+  name: Dr. Mundo, Expert
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 8
+  power_cost: 2
+  might: 6
+  champion: true
+  triggers:
+  - when: start_of_turn
+    effect:
+      do: times
+      count: 3
+      effect:
+        do: put
+        target:
+          what: card
+          whose: friendly
+          at: trash
+        to: deck_bottom
+  text: |-
+    My Might is increased by the number of cards in your trash.
+    At the start of your Beginning Phase, recycle 3 from your trash.
+  tags:
+  - Dr. Mundo
+  - Zaun
+  auras:
+  - to: me
+    grant:
+      might: 1
+    per: cards_in_trash
+  status: implemented
+- id: rb:ogn-110-298
+  name: Ekko, Recurrent
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 5
+  power_cost: 1
+  might: 5
+  champion: true
+  keywords:
+  - accelerate
+  triggers:
+  - when: dies
+    effect:
+      do: if_you_do
+      action:
+        do: put
+        target: me
+        to: deck_bottom
+      effect:
+        do: ready_runes
+      cost: true
+  text: |-
+    [Accelerate] (You may pay {1}[Mind] as an additional cost to have me enter ready.)
+    [Deathknell] — Recycle me to ready your runes. (When I die, get the effect.)
+  tags:
+  - Ekko
+  - Zaun
+  status: implemented
+- id: rb:ogn-111-298
+  name: Heimerdinger, Inventor
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  champion: true
+  keywords:
+  - borrow-exhaust
+  text: I have all Exhaust abilities of all friendly legends, units, and gear.
+  tags:
+  - Yordle
+  - Heimerdinger
+  - Piltover
+  status: implemented
+- id: rb:ogn-112-298
+  name: Kai'Sa, Evolutionary
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 6
+  power_cost: 1
+  might: 6
+  champion: true
+  keywords:
+  - ganking
+  triggers:
+  - when: conquer
+    effect:
+      do: where
+      filter:
+        below_points: true
+      effect:
+        do: play
+        target: trash_spell
+        cost: ignore_energy
+        recycle: true
+    optional: true
+  text: |-
+    [Ganking] (I can move from battlefield to battlefield.)
+    When I conquer, you may play a spell from your trash with Energy cost less than your points without paying its Energy cost. Then recycle it. (You must still pay its Power cost.)
+  tags:
+  - Kai'Sa
+  - The Void
+  status: implemented
+- id: rb:ogn-113-298
+  name: Malzahar, Fanatic
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 4
+  might: 3
+  champion: true
+  activated:
+  - energy: 0
+    exhaust: true
+    kill_units: 1
+    kill_what: unit_or_gear
+    effect:
+      do: add
+      energy: 0
+      power:
+      - any
+      - any
+    action: true
+  text: 'Kill a friendly unit or gear, Exhaust: [Action] — [Add] [Rainbow][Rainbow]. (Use on your turn or in showdowns. Abilities that add resources can''t be reacted to.)'
+  tags:
+  - Malzahar
+  - The Void
+  status: implemented
+- id: rb:ogn-114-298
+  name: Progress Day
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 6
+  power_cost: 1
+  effect:
+    do: draw
+    count: 4
+  text: Draw 4.
+  status: implemented
+- id: rb:ogn-115-298
+  name: Promising Future
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 5
+  power_cost: 1
+  effect:
+    do: then
+    steps:
+    - do: each_player
+      effect:
+        do: dig
+        count: 5
+        take: keep
+    - do: each_player
+      effect:
+        do: play
+        target: chosen_card
+        cost: ignore_energy
+      from_next: true
+  text: Each player looks at the top 5 cards of their Main Deck, banishes one of them, then recycles the rest. Starting with the next player, each player plays those cards, ignoring Energy costs. (They must still pay Power costs.)
+  status: implemented
+- id: rb:ogn-116-298
+  name: Thousand-Tailed Watcher
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 7
+  power_cost: 1
+  might: 7
+  keywords:
+  - accelerate
+  triggers:
+  - when: played
+    effect:
+      do: each
+      group: enemy_unit
+      effect:
+        do: might
+        amount: -3
+        target: any_unit
+        minimum: 1
+  text: |-
+    [Accelerate] (You may pay {1}[Mind] as an additional cost to have me enter ready.)
+    When you play me, give enemy units -3 Might this turn, to a minimum of 1 Might.
+  tags:
+  - Ionia
+  status: implemented
+- id: rb:ogn-117-298
+  name: Viktor, Innovator
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 4
+  power_cost: 1
+  might: 3
+  champion: true
+  triggers:
+  - when:
+      you_play:
+        opponent_turn: true
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 1
+  text: When you play a card on an opponent's turn, play a 1 Might Recruit unit token in your base.
+  tags:
+  - Viktor
+  - Zaun
+  status: implemented
+- id: rb:ogn-118-298
+  name: Wraith of Echoes
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 6
+  power_cost: 1
+  might: 5
+  triggers:
+  - when: friendly_unit_dies
+    effect:
+      do: draw
+      count: 1
+    once_per_turn: true
+  text: The first time a friendly unit dies each turn, draw 1.
+  tags:
+  - Spirit
+  - Shadow Isles
+  status: implemented
+- id: rb:ogn-119-298
+  name: Ahri, Inquisitive
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  champion: true
+  triggers:
+  - when: attack
+    effect:
+      do: might
+      amount: -2
+      target: enemy_unit_here
+      minimum: 1
+  - when: defend
+    effect:
+      do: might
+      amount: -2
+      target: enemy_unit_here
+      minimum: 1
+  text: When I attack or defend, give an enemy unit here -2 Might this turn, to a minimum of 1 Might.
+  tags:
+  - Ahri
+  - Ionia
+  status: implemented
+- id: rb:ogn-120-298
+  name: Seal of Insight
+  card_type: gear
+  domains:
+  - mind
+  power_cost: 1
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 0
+      power:
+      - mind
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] [Mind]. (Abilities that add resources can''t be reacted to.)'
+  status: implemented
+- id: rb:ogn-121-298
+  name: Teemo, Strategist
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 2
+  power_cost: 1
+  might: 2
+  champion: true
+  keywords:
+  - hidden
+  triggers:
+  - when: defend
+    effect:
+      do: then
+      steps:
+      - do: reveal_top
+        count: 5
+        filter:
+          keyword: hidden
+      - do: deal
+        amount: revealed
+        target: enemy_unit_here
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    When I defend, choose an enemy unit here and reveal the top 5 cards of your Main Deck. Deal 1 to that unit for each card with [Hidden] revealed this way, then recycle the revealed cards.
+  tags:
+  - Yordle
+  - Teemo
+  - Bandle City
+  status: implemented
+- id: rb:ogn-122-298
+  name: Time Warp
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 10
+  power_cost: 4
+  effect:
+    do: then
+    steps:
+    - do: extra_turn
+    - do: put
+      target: me
+      to: banishment
+  text: Take a turn after this one. Banish this.
+  status: implemented
+- id: rb:ogn-123-298
+  name: Unchecked Power
+  card_type: spell
+  domains:
+  - mind
+  energy_cost: 7
+  power_cost: 2
+  effect:
+    do: then
+    steps:
+    - do: each
+      group: friendly_unit
+      effect:
+        do: exhaust
+        target: any_unit
+    - do: each
+      group: any_unit_at_battlefield
+      effect:
+        do: deal
+        amount: 12
+        target: any_unit
+  text: Exhaust all friendly units, then deal 12 to all units at battlefields.
+  status: implemented
+- id: rb:ogn-124-298
+  name: Arena Bar
+  card_type: gear
+  domains:
+  - body
+  energy_cost: 3
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: where
+      filter:
+        exhausted: true
+      effect:
+        do: give_buff
+        target: friendly_unit
+  text: 'Exhaust: Buff an exhausted friendly unit. (If it doesn''t have a buff, it gets a +1 Might buff.)'
+  status: implemented
+- id: rb:ogn-125-298
+  name: Bilgewater Bully
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 6
+  might: 6
+  text: While I'm buffed, I have [Ganking]. (I can move from battlefield to battlefield.)
+  tags:
+  - Bilgewater
+  auras:
+  - to: me
+    grant:
+      keywords:
+      - ganking
+    conditions:
+    - is: buffed
+      who: me
+  status: implemented
+- id: rb:ogn-126-298
+  name: Body Rune
+  card_type: rune
+  domains:
+  - body
+  status: implemented
+- id: rb:ogn-127-298
+  name: Cannon Barrage
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: each
+    group:
+      what: unit
+      whose: enemy
+      at: combat
+    effect:
+      do: deal
+      amount: 2
+      target: any_unit
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Deal 2 to all enemy units in combat.
+  status: implemented
+- id: rb:ogn-128-298
+  name: Challenge
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: trade
+    target: friendly_unit
+    other: enemy_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Choose a friendly unit and an enemy unit. They deal damage equal to their Mights to each other.
+  status: implemented
+- id: rb:ogn-129-298
+  name: Confront
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 2
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: units_enter_ready
+    - do: draw
+      count: 1
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Units you play this turn enter ready. Draw 1.
+  status: implemented
+- id: rb:ogn-130-298
+  name: Crackshot Corsair
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 3
+  might: 3
+  triggers:
+  - when: attack
+    effect:
+      do: deal
+      amount: 1
+      target: enemy_unit_here
+  text: When I attack, deal 1 to an enemy unit here.
+  tags:
+  - Pirate
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-131-298
+  name: Dune Drake
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 5
+  might: 5
+  triggers:
+  - when: attack
+    effect:
+      do: if
+      condition:
+        is: ready_enemy_here
+      effect:
+        do: might
+        amount: 2
+        target: me
+  text: When I attack, give me +2 Might this turn if there is a ready enemy unit here.
+  tags:
+  - Dragon
+  - Shurima
+  status: implemented
+- id: rb:ogn-132-298
+  name: First Mate
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 3
+  might: 3
+  triggers:
+  - when: played
+    effect:
+      do: ready
+      target: other_unit
+  text: When you play me, ready another unit.
+  tags:
+  - Pirate
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-133-298
+  name: Flurry of Blades
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: each
+    group: any_unit_at_battlefield
+    effect:
+      do: deal
+      amount: 1
+      target: any_unit
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Deal 1 to all units at battlefields.
+  status: implemented
+- id: rb:ogn-134-298
+  name: Mobilize
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 2
+  effect:
+    do: if
+    condition:
+      is: count
+      count: runes_in_deck
+      max: 0
+    effect:
+      do: draw
+      count: 1
+    otherwise:
+      do: channel
+      count: 1
+      exhausted: true
+  text: Channel 1 rune exhausted. If you can't, draw 1.
+  status: implemented
+- id: rb:ogn-135-298
+  name: Pakaa Cub
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 3
+  might: 3
+  keywords:
+  - hidden
+  text: '[Hidden] (Hide now for [Rainbow] to react with later for {0}.)'
+  tags:
+  - Cat
+  - Ixtal
+  status: implemented
+- id: rb:ogn-136-298
+  name: Pit Rookie
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 2
+  might: 2
+  triggers:
+  - when: played
+    effect:
+      do: give_buff
+      target: other_friendly_unit
+  text: When you play me, buff another friendly unit. (If it doesn't have a buff, it gets a +1 Might buff.)
+  tags:
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-137-298
+  name: Stormclaw Ursine
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 7
+  might: 6
+  keywords:
+  - tank
+  triggers:
+  - when: played
+    effect:
+      do: channel
+      count: 1
+      exhausted: true
+  text: |-
+    [Tank] (I must be assigned combat damage first.)
+    When you play me, channel 1 rune exhausted.
+  tags:
+  - Freljord
+  status: implemented
+- id: rb:ogn-138-298
+  name: Catalyst of Aeons
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 4
+  effect:
+    do: if
+    condition:
+      is: count
+      count: runes_in_deck
+      min: 2
+    effect:
+      do: channel
+      count: 2
+      exhausted: true
+    otherwise:
+      do: then
+      steps:
+      - do: channel
+        count: 2
+        exhausted: true
+      - do: draw
+        count: 1
+  text: Channel 2 runes exhausted. If you couldn't channel 2 runes this way, draw 1.
+  status: implemented
+- id: rb:ogn-139-298
+  name: Cithria of Cloudfield
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 2
+  might: 1
+  triggers:
+  - when:
+      you_play:
+        card_type: unit
+        other: true
+    effect:
+      do: give_buff
+      target: me
+  text: When you play another unit, buff me. (If I don't have a buff, I get a +1 Might buff.)
+  tags:
+  - Elite
+  - Demacia
+  status: implemented
+- id: rb:ogn-140-298
+  name: Herald of Scales
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 4
+  might: 3
+  text: Your Dragons' Energy costs are reduced by {2}, to a minimum of {1}.
+  tags:
+  - Mount Targon
+  cost_changes:
+  - where:
+      tag: Dragon
+    energy: -2
+    minimum: 1
+  status: implemented
+- id: rb:ogn-141-298
+  name: Kinkou Monk
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  triggers:
+  - when: played
+    effect:
+      do: up_to
+      count: 2
+      effect:
+        do: give_buff
+        target: other_friendly_unit
+  text: When you play me, buff up to two other friendly units. (Each one that doesn't have a buff gets a +1 Might buff.)
+  tags:
+  - Ionia
+  status: implemented
+- id: rb:ogn-142-298
+  name: Mountain Drake
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 9
+  might: 10
+  tags:
+  - Dragon
+  status: implemented
+- id: rb:ogn-143-298
+  name: Pirate's Haven
+  card_type: gear
+  domains:
+  - body
+  energy_cost: 3
+  triggers:
+  - when:
+      on: readied
+      who: friendly_unit
+    effect:
+      do: might
+      amount: 1
+      target: it
+  text: When you ready a friendly unit, give it +1 Might this turn.
+  status: implemented
+- id: rb:ogn-144-298
+  name: Spoils of War
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 4
+  power_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: draw
+    count: 2
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    If an enemy unit has died this turn, this costs {2} less.
+    Draw 2.
+  discounts:
+  - energy: 2
+    condition:
+      is: died_this_turn
+      enemy: true
+  status: implemented
+- id: rb:ogn-145-298
+  name: Unyielding Spirit
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 1
+  power_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: prevent_spell_damage
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Prevent all spell and ability damage this turn.
+  status: implemented
+- id: rb:ogn-146-298
+  name: Wallop
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 2
+  keywords:
+  - action
+  effect:
+    do: ready
+    target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    As you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.
+    Ready a unit.
+  discounts:
+  - energy: 3
+    condition:
+      is: paid_additional
+  cost_action:
+    action:
+      do: where
+      filter:
+        buffed: true
+      effect:
+        do: remove_buff
+        target: friendly_unit
+    optional: true
+  status: implemented
+- id: rb:ogn-147-298
+  name: Wildclaw Shaman
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 4
+  might: 3
+  triggers:
+  - when: played
+    effect:
+      do: if_you_do
+      action:
+        do: spend_buff
+      effect:
+        do: then
+        steps:
+        - do: give_buff
+          target: me
+        - do: ready
+          target: me
+      cost: true
+    optional: true
+  text: When you play me, you may spend a buff to buff me and ready me. (If I don't have a buff, I get a +1 Might buff.)
+  tags:
+  - Freljord
+  status: implemented
+- id: rb:ogn-148-298
+  name: Anivia, Primal
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 7
+  power_cost: 2
+  might: 8
+  champion: true
+  triggers:
+  - when: attack
+    effect:
+      do: each
+      group: enemy_unit_here
+      effect:
+        do: deal
+        amount: 3
+        target: any_unit
+  text: When I attack, deal 3 to all enemy units here.
+  tags:
+  - Bird
+  - Anivia
+  - Freljord
+  status: implemented
+- id: rb:ogn-149-298
+  name: Carnivorous Snapvine
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 5
+  power_cost: 2
+  might: 6
+  triggers:
+  - when: played
+    effect:
+      do: trade
+      target: me
+      other: enemy_unit_at_battlefield
+  text: When you play me, choose an enemy unit at a battlefield. We deal damage equal to our Mights to each other.
+  tags:
+  - Shadow Isles
+  status: implemented
+- id: rb:ogn-150-298
+  name: Kraken Hunter
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 3
+  power_cost: 2
+  might: 5
+  keywords:
+  - accelerate
+  - assault
+  text: |-
+    [Accelerate] (You may pay {1}[Body] as an additional cost to have me enter ready.)
+    [Assault] (+1 Might while I'm an attacker.)
+    As you play me, you may spend any number of buffs as an additional cost. Reduce my cost by [Body] for each buff you spend.
+  tags:
+  - Pirate
+  - Bilgewater
+  discounts:
+  - power:
+    - body
+    per: cost_count
+  cost_action:
+    action:
+      do: where
+      filter:
+        buffed: true
+      effect:
+        do: remove_buff
+        target: friendly_unit
+    optional: true
+    any_number: true
+  status: implemented
+- id: rb:ogn-151-298
+  name: Lee Sin, Centered
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 6
+  might: 6
+  champion: true
+  keywords:
+  - accelerate
+  text: |-
+    [Accelerate] (You may pay {1}[Body] as an additional cost to have me enter ready.)
+    Other buffed friendly units at my battlefield have +2 Might.
+  tags:
+  - Lee Sin
+  - Ionia
+  auras:
+  - to:
+      what: unit
+      whose: friendly
+      at: here
+      other: true
+      where:
+        buffed: true
+    grant:
+      might: 2
+    conditions:
+    - is: at_battlefield
+      who: me
+  status: implemented
+- id: rb:ogn-152-298
+  name: Mistfall
+  card_type: gear
+  domains:
+  - body
+  energy_cost: 3
+  triggers:
+  - when: friendly_unit_buffed
+    effect:
+      do: pay
+      power:
+      - body
+      exhaust: true
+      effect:
+        do: ready
+        target: it
+    optional: true
+  text: When you buff a friendly unit, you may pay [Body] and exhaust this to ready it.
+  status: implemented
+- id: rb:ogn-153-298
+  name: Overt Operation
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 5
+  power_cost: 2
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: choose_on_resolve
+      effect:
+        do: up_to
+        count: 40
+        effect:
+          do: where
+          filter:
+            buffed: true
+          effect:
+            do: then
+            steps:
+            - do: remove_buff
+              target: friendly_unit
+            - do: ready
+              target: it
+    - do: each
+      group: friendly_unit
+      effect:
+        do: give_buff
+        target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    For each friendly unit, you may spend its buff to ready it. Then buff all friendly units. (Each one that doesn't have a buff gets a +1 Might buff.)
+  status: implemented
+- id: rb:ogn-154-298
+  name: Primal Strength
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 4
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: might
+    amount: 7
+    target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Give a unit +7 Might this turn.
+  status: implemented
+- id: rb:ogn-155-298
+  name: Qiyana, Victorious
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  champion: true
+  keywords:
+  - deflect
+  triggers:
+  - when: conquer
+    effect:
+      do: choose
+      one:
+      - do: draw
+        count: 1
+      - do: channel
+        count: 1
+        exhausted: true
+  text: |-
+    [Deflect] (Opponents must pay [Rainbow] to choose me with a spell or ability.)
+    When I conquer, draw 1 or channel 1 rune exhausted.
+  tags:
+  - Qiyana
+  - Ixtal
+  status: implemented
+- id: rb:ogn-156-298
+  name: Sabotage
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 1
+  power_cost: 1
+  effect:
+    do: chosen_player
+    side: enemy
+    effect:
+      do: reveal_hand
+      filter:
+        not_type: unit
+      take: recycle
+  text: Choose an opponent. They reveal their hand. Choose a non-unit card from it, and recycle that card.
+  status: implemented
+- id: rb:ogn-157-298
+  name: Udyr, Wildman
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 6
+  power_cost: 1
+  might: 6
+  champion: true
+  activated:
+  - energy: 0
+    exhaust: false
+    spend_buff: true
+    once_per_turn: true
+    effect:
+      do: deal
+      amount: 2
+      target: any_unit_at_battlefield
+  - energy: 0
+    exhaust: false
+    spend_buff: true
+    once_per_turn: true
+    effect:
+      do: stun
+      target: any_unit_at_battlefield
+  - energy: 0
+    exhaust: false
+    spend_buff: true
+    once_per_turn: true
+    effect:
+      do: ready
+      target: me
+  - energy: 0
+    exhaust: false
+    spend_buff: true
+    once_per_turn: true
+    effect:
+      do: give_keywords
+      keywords:
+      - ganking
+      target: me
+  text: |-
+    Spend my buff: Choose one you've not chosen this turn —
+    • Deal 2 to a unit at a battlefield.
+    • Stun a unit at a battlefield.
+    • Ready me.
+    • Give me [Ganking] this turn.
+  tags:
+  - Udyr
+  - Freljord
+  status: implemented
+- id: rb:ogn-158-298
+  name: Volibear, Imposing
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 12
+  power_cost: 2
+  might: 10
+  champion: true
+  keywords:
+  - shield:3
+  - tank
+  triggers:
+  - when:
+      on: move_together
+      who:
+        what: unit
+        whose: enemy
+        at: elsewhere
+      together: 1
+    effect:
+      do: draw
+      count: 1
+  text: |-
+    [Shield 3] (+3 Might while I'm a defender.)
+    [Tank] (I must be assigned combat damage first.)
+    When an opponent moves to a battlefield other than mine, draw 1. (Bases are not battlefields.)
+  tags:
+  - Volibear
+  - Freljord
+  status: implemented
+- id: rb:ogn-159-298
+  name: Warwick, Hunter
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 6
+  power_cost: 1
+  might: 5
+  champion: true
+  keywords:
+  - enters-ready
+  triggers:
+  - when: attack
+    effect:
+      do: each
+      group: enemy_unit_here
+      effect:
+        do: where
+        filter:
+          damaged: true
+        effect:
+          do: kill
+          target: any_unit
+  text: |-
+    I enter ready.
+    When I attack, kill all damaged enemy units here.
+  tags:
+  - Dog
+  - Warwick
+  - Zaun
+  status: implemented
+- id: rb:ogn-160-298
+  name: Dazzling Aurora
+  card_type: gear
+  domains:
+  - body
+  energy_cost: 9
+  power_cost: 2
+  triggers:
+  - when: end_of_turn
+    effect:
+      do: reveal_until
+      what: unit
+  text: At the end of your turn, reveal cards from the top of your Main Deck until you reveal a unit and banish it. Play it, ignoring its cost, and recycle the rest.
+  status: implemented
+- id: rb:ogn-161-298
+  name: Deadbloom Predator
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 8
+  power_cost: 2
+  might: 8
+  keywords:
+  - deflect
+  - play-to-occupied-enemy
+  text: |-
+    [Deflect] (Opponents must pay [Rainbow] to choose me with a spell or ability.)
+    You may play me to an occupied enemy battlefield.
+  tags:
+  - Shadow Isles
+  status: implemented
+- id: rb:ogn-162-298
+  name: Miss Fortune, Captain
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 5
+  power_cost: 1
+  might: 5
+  champion: true
+  keywords:
+  - accelerate
+  - ganking
+  triggers:
+  - when: move
+    effect:
+      do: where
+      filter:
+        exhausted: true
+      effect:
+        do: ready
+        target:
+          what: something
+          other: true
+    optional: true
+    once_per_turn: true
+  text: |-
+    [Accelerate] (You may pay {1}[Body] as an additional cost to have me enter ready.)
+    [Ganking] (I can move from battlefield to battlefield.)
+    The first time I move each turn, you may ready something else that's exhausted.
+  tags:
+  - Pirate
+  - Miss Fortune
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-163-298
+  name: Seal of Strength
+  card_type: gear
+  domains:
+  - body
+  power_cost: 1
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 0
+      power:
+      - body
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] [Body]. (Abilities that add resources can''t be reacted to.)'
+  status: implemented
+- id: rb:ogn-164-298
+  name: Sett, Brawler
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 5
+  power_cost: 1
+  might: 4
+  champion: true
+  triggers:
+  - when: played
+    effect:
+      do: give_buff
+      target: me
+  - when: conquer
+    effect:
+      do: give_buff
+      target: me
+  activated:
+  - energy: 0
+    exhaust: false
+    spend_buff: true
+    effect:
+      do: might
+      amount: 4
+      target: me
+  text: |-
+    When I'm played and when I conquer, buff me. (If I don't have a buff, I get a +1 Might buff.)
+    Spend my buff: Give me +4 Might this turn.
+  tags:
+  - Sett
+  - Ionia
+  status: implemented
+- id: rb:ogn-165-298
+  name: Cemetery Attendant
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  triggers:
+  - when: played
+    effect:
+      do: put
+      target: trash_unit
+      to: hand
+  text: When you play me, return a unit from your trash to your hand.
+  tags:
+  - Dog
+  - Shadow Isles
+  status: implemented
+- id: rb:ogn-166-298
+  name: Chaos Rune
+  card_type: rune
+  domains:
+  - chaos
+  status: implemented
+- id: rb:ogn-167-298
+  name: Ember Monk
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 4
+  might: 4
+  triggers:
+  - when:
+      you_play:
+        facedown: true
+    effect:
+      do: might
+      amount: 2
+      target: me
+  text: When you play a card from [Hidden], give me +2 Might this turn.
+  tags:
+  - Bandle City
+  status: implemented
+- id: rb:ogn-168-298
+  name: Fight or Flight
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 2
+  keywords:
+  - hidden
+  - action
+  effect:
+    do: move
+    target: any_unit_at_battlefield
+    to: base
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    [Action] (Play on your turn or in showdowns.)
+    Move a unit from a battlefield to its base.
+  status: implemented
+- id: rb:ogn-169-298
+  name: Gust
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 1
+  keywords:
+  - reaction
+  effect:
+    do: where
+    filter:
+      max_might: 3
+    effect:
+      do: put
+      target: any_unit_at_battlefield
+      to: hand
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Return a unit at a battlefield with 3 Might or less to its owner's hand.
+  status: implemented
+- id: rb:ogn-170-298
+  name: Morbid Return
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 2
+  keywords:
+  - action
+  effect:
+    do: put
+    target: trash_unit
+    to: hand
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Return a unit from your trash to your hand.
+  status: implemented
+- id: rb:ogn-171-298
+  name: Mystic Poro
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 2
+  might: 2
+  keywords:
+  - vision
+  text: '[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)'
+  tags:
+  - Poro
+  status: implemented
+- id: rb:ogn-172-298
+  name: Rebuke
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 2
+  power_cost: 2
+  keywords:
+  - action
+  effect:
+    do: put
+    target: any_unit_at_battlefield
+    to: hand
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Return a unit at a battlefield to its owner's hand.
+  status: implemented
+- id: rb:ogn-173-298
+  name: Ride the Wind
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: move
+      target: friendly_unit
+    - do: ready
+      target: it
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Move a friendly unit and ready it.
+  status: implemented
+- id: rb:ogn-174-298
+  name: Sai Scout
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 6
+  might: 5
+  keywords:
+  - vision
+  - play-to-open
+  text: |-
+    [Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)
+    You may play me to an open battlefield.
+  tags:
+  - Shurima
+  status: implemented
+- id: rb:ogn-175-298
+  name: Shipyard Skulker
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 3
+  might: 3
+  tags:
+  - Pirate
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-176-298
+  name: Sneaky Deckhand
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 3
+  might: 2
+  keywords:
+  - play-to-open
+  text: You may play me to an open battlefield.
+  tags:
+  - Pirate
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-177-298
+  name: Stealthy Pursuer
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  triggers:
+  - when:
+      on: move
+      who: friendly_unit
+    effect:
+      do: move
+      target: me
+      to: with_it
+    optional: true
+    condition:
+      is: left_my_place
+      who: it
+  text: When a friendly unit moves from my location, I may be moved with it.
+  tags:
+  - Shurima
+  status: implemented
+- id: rb:ogn-178-298
+  name: Undercover Agent
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 5
+  power_cost: 1
+  might: 5
+  triggers:
+  - when: dies
+    effect:
+      do: then
+      steps:
+      - do: discard
+        count: 2
+      - do: draw
+        count: 2
+  text: '[Deathknell] — Discard 2, then draw 2. (When I die, get the effect.)'
+  status: implemented
+- id: rb:ogn-179-298
+  name: Acceptable Losses
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 1
+  keywords:
+  - action
+  effect:
+    do: each_player
+    effect:
+      do: kill
+      target: friendly_gear
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Each player kills one of their gear.
+  status: implemented
+- id: rb:ogn-180-298
+  name: Fading Memories
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 4
+  power_cost: 1
+  effect:
+    do: where
+    filter:
+      units_at_battlefield: true
+    effect:
+      do: give_keywords
+      keywords:
+      - temporary
+      target: any_unit_or_gear
+      lasting: true
+  text: Give a unit at a battlefield or a gear [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)
+  status: implemented
+- id: rb:ogn-181-298
+  name: Pack of Wonders
+  card_type: gear
+  domains:
+  - chaos
+  energy_cost: 2
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: put
+      target:
+        what: card
+        whose: friendly
+        other: true
+      to: hand
+  text: 'Exhaust: Return another friendly gear, unit, or [Hidden] card to its owner''s hand.'
+  status: implemented
+- id: rb:ogn-182-298
+  name: Scrapheap
+  card_type: gear
+  domains:
+  - chaos
+  energy_cost: 2
+  triggers:
+  - when: played
+    effect:
+      do: draw
+      count: 1
+  - when: discarded
+    effect:
+      do: draw
+      count: 1
+  - when: dies
+    effect:
+      do: draw
+      count: 1
+  text: When this is played, discarded, or killed, draw 1.
+  status: implemented
+- id: rb:ogn-183-298
+  name: Stacked Deck
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 1
+  keywords:
+  - action
+  effect:
+    do: dig
+    count: 3
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Look at the top 3 cards of your Main Deck. Put 1 into your hand and recycle the rest.
+  status: implemented
+- id: rb:ogn-184-298
+  name: The Syren
+  card_type: gear
+  domains:
+  - chaos
+  energy_cost: 2
+  activated:
+  - energy: 1
+    exhaust: true
+    effect:
+      do: move
+      target: friendly_unit_at_battlefield
+      to: base
+  text: '{1}, Exhaust: Move a friendly unit at a battlefield to your base.'
+  status: implemented
+- id: rb:ogn-185-298
+  name: Traveling Merchant
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 2
+  might: 2
+  triggers:
+  - when: move
+    effect:
+      do: then
+      steps:
+      - do: discard
+        count: 1
+      - do: draw
+        count: 1
+  text: When I move, discard 1, then draw 1.
+  tags:
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-186-298
+  name: Treasure Trove
+  card_type: gear
+  domains:
+  - chaos
+  energy_cost: 2
+  triggers:
+  - when: leaves_board
+    effect:
+      do: then
+      steps:
+      - do: draw
+        count: 1
+      - do: channel
+        count: 1
+        exhausted: true
+  activated:
+  - energy: 0
+    power:
+    - chaos
+    exhaust: true
+    effect:
+      do: kill
+      target: me
+  text: |-
+    When this leaves the board, draw 1 and channel 1 rune exhausted.
+    [Chaos], Exhaust: Kill this.
+  status: implemented
+- id: rb:ogn-187-298
+  name: Whirlwind
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 4
+  power_cost: 1
+  effect:
+    do: each_player
+    effect:
+      do: may
+      effect:
+        do: put
+        target: any_unit
+        to: hand
+    from_next: true
+  text: Starting with the next player, each player may return a unit to its owner's hand.
+  status: implemented
+- id: rb:ogn-188-298
+  name: Zaunite Bouncer
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 4
+  power_cost: 2
+  might: 2
+  triggers:
+  - when: played
+    effect:
+      do: put
+      target:
+        what: unit
+        at: battlefield
+        other: true
+      to: hand
+  text: When you play me, return another unit at a battlefield to its owner's hand.
+  tags:
+  - Zaun
+  status: implemented
+- id: rb:ogn-189-298
+  name: Kayn, Unleashed
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 6
+  power_cost: 1
+  might: 6
+  champion: true
+  keywords:
+  - ganking
+  text: |-
+    [Ganking] (I can move from battlefield to battlefield.)
+    If I have moved twice this turn, I don't take damage.
+  tags:
+  - Kayn
+  - Ionia
+  prohibitions:
+  - cant: be_dealt_damage
+    condition:
+      is: moves
+      who: me
+      times: 2
+      at_least: true
+  status: implemented
+- id: rb:ogn-190-298
+  name: Kog'Maw, Caustic
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 3
+  power_cost: 1
+  might: 1
+  champion: true
+  triggers:
+  - when: dies
+    effect:
+      do: each
+      group: any_unit_here
+      effect:
+        do: deal
+        amount: 4
+        target: any_unit
+  text: '[Deathknell] — Deal 4 to all units at my battlefield. (When I die, get the effect.)'
+  tags:
+  - Kog'Maw
+  - The Void
+  status: implemented
+- id: rb:ogn-191-298
+  name: Maddened Marauder
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 5
+  might: 4
+  keywords:
+  - tank
+  triggers:
+  - when: played
+    effect:
+      do: move
+      target: any_unit_at_battlefield
+      to: base
+  text: |-
+    [Tank] (I must be assigned combat damage first.)
+    When you play me, move a unit from a battlefield to its base.
+  tags:
+  - Pirate
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-192-298
+  name: Mindsplitter
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 7
+  power_cost: 2
+  might: 7
+  triggers:
+  - when: played
+    effect:
+      do: chosen_player
+      side: enemy
+      effect:
+        do: reveal_hand
+        take: discard
+  text: When you play me, choose an opponent. They reveal their hand. Choose a card from it, and they discard that card.
+  tags:
+  - Dragon
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-193-298
+  name: Miss Fortune, Buccaneer
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  champion: true
+  keywords:
+  - play-to-open
+  - units-play-to-open
+  text: |-
+    You may play me to an open battlefield.
+    Friendly units may be played to open battlefields.
+  tags:
+  - Pirate
+  - Miss Fortune
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-194-298
+  name: Nocturne, Horrifying
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  champion: true
+  keywords:
+  - ganking
+  - seen-plays
+  text: |-
+    [Ganking] (I can move from battlefield to battlefield.)
+    As you look at or reveal me from the top of your deck, you may banish me. If you do, you may play me for [Rainbow].
+  tags:
+  - Nocturne
+  status: implemented
+- id: rb:ogn-195-298
+  name: Rhasa the Sunderer
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 10
+  power_cost: 1
+  might: 6
+  text: I cost {1} less for each card in your trash.
+  tags:
+  - Spirit
+  - Shadow Isles
+  discounts:
+  - energy: 1
+    per: cards_in_trash
+  status: implemented
+- id: rb:ogn-196-298
+  name: Soulgorger
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 8
+  power_cost: 2
+  might: 5
+  triggers:
+  - when: played
+    effect:
+      do: play
+      target: trash_unit
+      cost: ignore_energy
+    optional: true
+  text: When you play me, you may play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)
+  tags:
+  - Spirit
+  - Shadow Isles
+  status: implemented
+- id: rb:ogn-197-298
+  name: Teemo, Scout
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 2
+  might: 1
+  champion: true
+  keywords:
+  - hidden
+  triggers:
+  - when: played
+    effect:
+      do: might
+      amount: 3
+      target: me
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    When you play me, give me +3 Might this turn.
+  tags:
+  - Yordle
+  - Teemo
+  - Bandle City
+  status: implemented
+- id: rb:ogn-198-298
+  name: The Harrowing
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 6
+  power_cost: 2
+  effect:
+    do: play
+    target: trash_unit
+    cost: ignore_energy
+  text: Play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)
+  status: implemented
+- id: rb:ogn-199-298
+  name: Tideturner
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 2
+  might: 2
+  keywords:
+  - hidden
+  triggers:
+  - when: played
+    effect:
+      do: swap_places
+      target:
+        what: unit
+        whose: friendly
+        at: elsewhere
+    optional: true
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    When you play me, you may choose a unit you control at another location. Move me to its location and it to my original location.
+  tags:
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-200-298
+  name: Twisted Fate, Gambler
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 4
+  might: 4
+  champion: true
+  triggers:
+  - when: attack
+    effect:
+      do: reveal_rune
+      cases:
+      - domain: fury
+        effect:
+          do: choose_on_resolve
+          effect:
+            do: then
+            steps:
+            - do: deal
+              amount: 2
+              target: enemy_unit_here
+            - do: each
+              group:
+                what: unit
+                whose: enemy
+                at: here
+                other: true
+              effect:
+                do: deal
+                amount: 1
+                target: any_unit
+      - domain: mind
+        effect:
+          do: draw
+          count: 1
+      - domain: order
+        effect:
+          do: choose_on_resolve
+          effect:
+            do: stun
+            target: enemy_unit
+  text: |-
+    When I attack, reveal the top rune of your rune deck, then recycle it. Do one of the following based on its domain:
+    • [Fury] — Deal 2 to an enemy unit here and 1 to all other enemy units here.
+    • [Mind] — Draw 1.
+    • [Order] — Stun an enemy unit.
+  tags:
+  - Twisted Fate
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-201-298
+  name: Invert Timelines
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 3
+  power_cost: 1
+  effect:
+    do: each_player
+    effect:
+      do: then
+      steps:
+      - do: times
+        count: cards_in_hand
+        effect:
+          do: discard
+          count: 1
+      - do: draw
+        count: 4
+  text: Each player discards their hand, then draws 4.
+  status: implemented
+- id: rb:ogn-202-298
+  name: Jinx, Rebel
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 5
+  power_cost: 1
+  might: 5
+  champion: true
+  triggers:
+  - when: you_discard
+    effect:
+      do: then
+      steps:
+      - do: ready
+        target: me
+      - do: might
+        amount: 1
+        target: me
+  text: When you discard one or more cards, ready me and give me +1 Might this turn.
+  tags:
+  - Jinx
+  - Zaun
+  status: implemented
+- id: rb:ogn-203-298
+  name: Possession
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 8
+  power_cost: 3
+  keywords:
+  - action
+  effect:
+    do: take_control
+    target: enemy_unit_at_battlefield
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Choose an enemy unit at a battlefield. Take control of it and recall it. (Send it to your base. This isn't a move.)
+  status: implemented
+- id: rb:ogn-204-298
+  name: Seal of Discord
+  card_type: gear
+  domains:
+  - chaos
+  power_cost: 1
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 0
+      power:
+      - chaos
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] [Chaos]. (Abilities that add resources can''t be reacted to.)'
+  status: implemented
+- id: rb:ogn-205-298
+  name: Yasuo, Windrider
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 5
+  power_cost: 1
+  might: 4
+  champion: true
+  keywords:
+  - ganking
+  triggers:
+  - when: move
+    effect:
+      do: score
+      points: 1
+    condition:
+      is: moves
+      who: me
+      times: 3
+  text: |-
+    [Ganking] (I can move from battlefield to battlefield.)
+    The third time I move in a turn, you score 1 point.
+  tags:
+  - Yasuo
+  - Ionia
+  status: implemented
+- id: rb:ogn-206-298
+  name: Back to Back
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 3
+  keywords:
+  - reaction
+  effect:
+    do: then
+    steps:
+    - do: might
+      amount: 2
+      target: friendly_unit
+    - do: might
+      amount: 2
+      target: friendly_unit
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Give two friendly units each +2 Might this turn.
+  status: implemented
+- id: rb:ogn-207-298
+  name: Call to Glory
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 3
+  keywords:
+  - reaction
+  effect:
+    do: might
+    amount: 3
+    target: any_unit
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    As you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.
+    Give a unit +3 Might this turn.
+  discounts:
+  - energy: 3
+    condition:
+      is: paid_additional
+  cost_action:
+    action:
+      do: where
+      filter:
+        buffed: true
+      effect:
+        do: remove_buff
+        target: friendly_unit
+    optional: true
+  status: implemented
+- id: rb:ogn-208-298
+  name: Cruel Patron
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  might: 6
+  text: As an additional cost to play me, kill a friendly unit.
+  tags:
+  - Noxus
+  cost_action:
+    action:
+      do: kill
+      target: friendly_unit
+  status: implemented
+- id: rb:ogn-209-298
+  name: Cull the Weak
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 2
+  power_cost: 1
+  effect:
+    do: each_player
+    effect:
+      do: kill
+      target: friendly_unit
+  text: Each player kills one of their units.
+  status: implemented
+- id: rb:ogn-210-298
+  name: Daring Poro
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 2
+  might: 2
+  keywords:
+  - assault
+  text: '[Assault] (+1 Might while I''m an attacker.)'
+  tags:
+  - Poro
+  status: implemented
+- id: rb:ogn-211-298
+  name: Faithful Manufactor
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 3
+  might: 2
+  triggers:
+  - when: played
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 1
+      here: true
+  text: When you play me, play a 1 Might Recruit unit token here.
+  tags:
+  - Piltover
+  status: implemented
+- id: rb:ogn-212-298
+  name: Forge of the Future
+  card_type: gear
+  domains:
+  - order
+  energy_cost: 2
+  triggers:
+  - when: played
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 1
+  activated:
+  - energy: 0
+    exhaust: false
+    kill_self: true
+    effect:
+      do: up_to
+      count: 4
+      effect:
+        do: put
+        target:
+          what: card
+          at: trash
+        to: deck_bottom
+  text: |-
+    When you play this, play a 1 Might Recruit unit token at your base.
+    Kill this: Recycle up to 4 cards from trashes.
+  status: implemented
+- id: rb:ogn-213-298
+  name: Hidden Blade
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - hidden
+  - action
+  effect:
+    do: then
+    steps:
+    - do: kill
+      target: any_unit_at_battlefield
+    - do: its_controller
+      effect:
+        do: draw
+        count: 2
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    [Action] (Play on your turn or in showdowns.)
+    Kill a unit at a battlefield. Its controller draws 2.
+  status: implemented
+- id: rb:ogn-214-298
+  name: Order Rune
+  card_type: rune
+  domains:
+  - order
+  status: implemented
+- id: rb:ogn-215-298
+  name: Petty Officer
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 5
+  might: 5
+  keywords:
+  - assault
+  text: '[Assault] (+1 Might while I''m an attacker.)'
+  tags:
+  - Pirate
+  - Bilgewater
+  status: implemented
+- id: rb:ogn-216-298
+  name: Soaring Scout
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 2
+  might: 1
+  triggers:
+  - when: dies
+    effect:
+      do: channel
+      count: 1
+      exhausted: true
+  text: '[Deathknell] — Channel 1 rune exhausted. (When I die, get the effect.)'
+  tags:
+  - Bird
+  - Freljord
+  status: implemented
+- id: rb:ogn-217-298
+  name: Trifarian Gloryseeker
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 2
+  might: 2
+  triggers:
+  - when: played
+    effect:
+      do: give_buff
+      target: me
+    condition:
+      is: legion
+  text: '[Legion] — When you play me, buff me. (If I don''t have a buff, I get a +1 Might buff. Get the effect if you''ve played another card this turn.)'
+  tags:
+  - Trifarian
+  - Noxus
+  status: implemented
+- id: rb:ogn-218-298
+  name: Vanguard Captain
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  triggers:
+  - when: played
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 2
+      here: true
+    condition:
+      is: legion
+  text: '[Legion] — When you play me, play two 1 Might Recruit unit tokens here. (Get the effect if you''ve played another card this turn.)'
+  tags:
+  - Elite
+  - Demacia
+  status: implemented
+- id: rb:ogn-219-298
+  name: Vanguard Sergeant
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  might: 4
+  tags:
+  - Elite
+  - Demacia
+  status: implemented
+- id: rb:ogn-220-298
+  name: Facebreaker
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 2
+  keywords:
+  - hidden
+  - action
+  effect:
+    do: same_battlefield
+    effect:
+      do: then
+      steps:
+      - do: stun
+        target: friendly_unit_at_battlefield
+      - do: stun
+        target: enemy_unit_at_battlefield
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    [Action] (Play on your turn or in showdowns.)
+    Stun a friendly unit and an enemy unit at the same battlefield. (They don't deal combat damage this turn.)
+  status: implemented
+- id: rb:ogn-221-298
+  name: Imperial Decree
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 5
+  power_cost: 2
+  keywords:
+  - action
+  effect:
+    do: later
+    at: unit_damaged
+    effect:
+      do: kill
+      target: it
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    When any unit takes damage this turn, kill it.
+  status: implemented
+- id: rb:ogn-222-298
+  name: Noxian Drummer
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 3
+  might: 3
+  triggers:
+  - when: move_to_battlefield
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 1
+      here: true
+  text: When I move to a battlefield, play a 1 Might Recruit unit token here. (It is also at the battlefield.)
+  tags:
+  - Trifarian
+  - Noxus
+  status: implemented
+- id: rb:ogn-223-298
+  name: Peak Guardian
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 1
+  might: 5
+  triggers:
+  - when: played
+    effect:
+      do: then
+      steps:
+      - do: give_buff
+        target: me
+      - do: if
+        condition:
+          is: at_battlefield
+          who: me
+        effect:
+          do: each
+          group:
+            what: unit
+            whose: friendly
+            at: here
+            other: true
+          effect:
+            do: give_buff
+            target: any_unit
+  text: When you play me, buff me. Then, if I am at a battlefield, buff all other friendly units there. (To buff a unit, give it a +1 Might buff if it doesn't already have one.)
+  tags:
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-224-298
+  name: Salvage
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 2
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: may
+      effect:
+        do: kill
+        target: any_gear
+    - do: draw
+      count: 1
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    You may kill a gear. Draw 1.
+  status: implemented
+- id: rb:ogn-225-298
+  name: Solari Chief
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 5
+  power_cost: 1
+  might: 4
+  triggers:
+  - when: played
+    effect:
+      do: if
+      condition:
+        is: stunned
+        who: it
+      effect:
+        do: kill
+        target: enemy_unit
+      otherwise:
+        do: stun
+        target: enemy_unit
+  text: When you play me, choose an enemy unit. If it is stunned, kill it. Otherwise, stun it. (It doesn't deal combat damage this turn.)
+  tags:
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-226-298
+  name: Spectral Matron
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  power_cost: 2
+  might: 4
+  triggers:
+  - when: played
+    effect:
+      do: may
+      effect:
+        do: where
+        filter:
+          max_energy: 3
+          max_power: 1
+        effect:
+          do: play
+          target: trash_unit
+          cost: ignore
+  text: When you play me, you may play a unit costing no more than {3} and no more than [Rainbow] from your trash, ignoring its cost.
+  tags:
+  - Spirit
+  - Shadow Isles
+  status: implemented
+- id: rb:ogn-227-298
+  name: Symbol of the Solari
+  card_type: gear
+  domains:
+  - order
+  energy_cost: 1
+  keywords:
+  - tie-recalls-all
+  text: If a combat where you are the attacker ends in a tie, recall ALL units instead. (Send them to base. This isn't a move. Ties are calculated after combat damage is dealt.)
+  status: implemented
+- id: rb:ogn-228-298
+  name: Vanguard Helm
+  card_type: gear
+  domains:
+  - order
+  energy_cost: 2
+  triggers:
+  - when:
+      on: dies
+      who: friendly_unit
+      where:
+        buffed: true
+    effect:
+      do: give_buff
+      target: other_friendly_unit
+  text: When a buffed friendly unit dies, buff another friendly unit. (If it doesn't have a buff, it gets a +1 Might buff.)
+  status: implemented
+- id: rb:ogn-229-298
+  name: Vengeance
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 4
+  power_cost: 2
+  effect:
+    do: kill
+    target: any_unit
+  text: Kill a unit.
+  status: implemented
+- id: rb:ogn-230-298
+  name: Albus Ferros
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  might: 3
+  triggers:
+  - when: played
+    effect:
+      do: up_to
+      count: 40
+      effect:
+        do: where
+        filter:
+          buffed: true
+        effect:
+          do: then
+          steps:
+          - do: remove_buff
+            target: friendly_unit
+          - do: channel
+            count: 1
+            exhausted: true
+  text: When you play me, spend any number of buffs. For each buff spent, channel 1 rune exhausted.
+  tags:
+  - Piltover
+  status: implemented
+- id: rb:ogn-231-298
+  name: Commander Ledros
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 4
+  might: 8
+  keywords:
+  - deflect
+  - ganking
+  text: |-
+    As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by [Order] for each killed this way.
+    [Deflect] (Opponents must pay [Rainbow] to choose me with a spell or ability.)
+    [Ganking] (I can move from battlefield to battlefield.)
+  tags:
+  - Spirit
+  - Shadow Isles
+  discounts:
+  - power:
+    - order
+    per: cost_count
+  cost_action:
+    action:
+      do: kill
+      target: friendly_unit
+    optional: true
+    any_number: true
+  status: implemented
+- id: rb:ogn-232-298
+  name: Fiora, Victorious
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  might: 4
+  champion: true
+  text: While I'm [Mighty], I have [Deflect], [Ganking], and [Shield]. (I'm Mighty while I have 5+ Might.)
+  tags:
+  - Fiora
+  - Demacia
+  auras:
+  - to: me
+    grant:
+      keywords:
+      - deflect
+      - ganking
+      - shield
+    conditions:
+    - is: mighty
+      who: me
+  status: implemented
+- id: rb:ogn-233-298
+  name: Grand Strategem
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 3
+  keywords:
+  - action
+  effect:
+    do: each
+    group: friendly_unit
+    effect:
+      do: might
+      amount: 5
+      target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Give friendly units +5 Might this turn.
+  status: implemented
+- id: rb:ogn-234-298
+  name: Harnessed Dragon
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 8
+  power_cost: 2
+  might: 6
+  triggers:
+  - when: played
+    effect:
+      do: kill
+      target: enemy_unit
+  text: When you play me, kill an enemy unit.
+  tags:
+  - Dragon
+  - Demacia
+  status: implemented
+- id: rb:ogn-235-298
+  name: Karma, Channeler
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 1
+  might: 6
+  champion: true
+  keywords:
+  - vision
+  triggers:
+  - when: you_recycle
+    effect:
+      do: give_buff
+      target: friendly_unit
+  text: |-
+    [Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)
+    When you recycle one or more cards, buff a friendly unit. (If it doesn't have a buff, it gets a +1 Might buff. Runes aren't cards.)
+  tags:
+  - Karma
+  - Ionia
+  status: implemented
+- id: rb:ogn-236-298
+  name: Karthus, Eternal
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  champion: true
+  keywords:
+  - deathknell-twice
+  text: Your [Deathknell] effects trigger an additional time.
+  tags:
+  - Spirit
+  - Karthus
+  - Shadow Isles
+  status: implemented
+- id: rb:ogn-237-298
+  name: King's Edict
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 2
+  effect:
+    do: each_player
+    effect:
+      do: kill
+      target: friendly_unit
+    from_next: true
+    opponents: true
+  text: Starting with the next player, each other player chooses a unit you don't control that hasn't been chosen for this spell. Kill those units.
+  status: implemented
+- id: rb:ogn-238-298
+  name: Leona, Determined
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  champion: true
+  keywords:
+  - shield
+  triggers:
+  - when: attack
+    effect:
+      do: stun
+      target: enemy_unit_here
+  text: |-
+    [Shield] (+1 Might while I'm a defender.)
+    When I attack, stun an enemy unit here. (It doesn't deal combat damage this turn.)
+  tags:
+  - Leona
+  - Mount Targon
+  status: implemented
+- id: rb:ogn-239-298
+  name: Machine Evangel
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 5
+  power_cost: 1
+  might: 4
+  triggers:
+  - when: dies
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 3
+  text: '[Deathknell] — Play three 1 Might Recruit unit tokens into your base. (When I die, get the effect.)'
+  tags:
+  - Piltover
+  status: implemented
+- id: rb:ogn-240-298
+  name: Sett, Kingpin
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  power_cost: 1
+  might: 5
+  champion: true
+  keywords:
+  - tank
+  text: |-
+    [Tank] (I must be assigned combat damage first.)
+    I get +1 Might for each buffed friendly unit at my battlefield.
+  tags:
+  - Sett
+  - Ionia
+  auras:
+  - to: me
+    grant:
+      might: 1
+    conditions:
+    - is: at_battlefield
+      who: me
+    per:
+      objects:
+        what: unit
+        whose: friendly
+        at: here
+        where:
+          buffed: true
+  status: implemented
+- id: rb:ogn-241-298
+  name: Shen, Kinkou
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 3
+  power_cost: 1
+  might: 3
+  champion: true
+  keywords:
+  - reaction
+  - shield:2
+  - tank
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.)
+    [Shield 2] (+2 Might while I'm a defender.)
+    [Tank] (I must be assigned combat damage first.)
+  tags:
+  - Shen
+  - Ionia
+  status: implemented
+- id: rb:ogn-242-298
+  name: Baited Hook
+  card_type: gear
+  domains:
+  - order
+  energy_cost: 3
+  activated:
+  - energy: 1
+    power:
+    - order
+    exhaust: true
+    effect:
+      do: then
+      steps:
+      - do: kill
+        target: friendly_unit
+      - do: dig
+        count: 5
+        what: unit
+        may: true
+        take: play_free
+        might_over_it: 1
+  text: '{1}[Order], Exhaust: Kill a friendly unit. Look at the top 5 cards of your Main Deck. You may banish a unit from among them that has Might up to 1 more than the killed unit and play it, ignoring its cost. Then recycle the rest.'
+  status: implemented
+- id: rb:ogn-243-298
+  name: Darius, Executioner
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 1
+  might: 6
+  champion: true
+  triggers:
+  - when: played
+    effect:
+      do: ready
+      target: me
+    condition:
+      is: legion
+  text: |-
+    [Legion] — When you play me, ready me. (Get the effect if you've played another card this turn)
+    Other friendly units have +1 Might here.
+  tags:
+  - Trifarian
+  - Darius
+  - Noxus
+  auras:
+  - to:
+      what: unit
+      whose: friendly
+      at: here
+      other: true
+    grant:
+      might: 1
+  status: implemented
+- id: rb:ogn-244-298
+  name: Divine Judgment
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 7
+  power_cost: 2
+  effect:
+    do: then
+    steps:
+    - do: times
+      count: 2
+      effect:
+        do: each_player
+        effect:
+          do: spare
+          target: friendly_unit
+    - do: times
+      count: 2
+      effect:
+        do: each_player
+        effect:
+          do: spare
+          target: friendly_gear
+    - do: times
+      count: 2
+      effect:
+        do: each_player
+        effect:
+          do: spare
+          target:
+            what: rune
+            whose: friendly
+    - do: times
+      count: 2
+      effect:
+        do: each_player
+        effect:
+          do: spare
+          target:
+            what: card
+            whose: friendly
+            at: hand
+    - do: the_rest
+      recycle: true
+  text: Each player chooses 2 units, 2 gear, 2 runes, and 2 cards in their hands. Recycle the rest.
+  status: implemented
+- id: rb:ogn-245-298
+  name: Seal of Unity
+  card_type: gear
+  domains:
+  - order
+  power_cost: 1
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 0
+      power:
+      - order
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] [Order]. (Abilities that add resources can''t be reacted to.)'
+  status: implemented
+- id: rb:ogn-246-298
+  name: Viktor, Leader
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  power_cost: 1
+  might: 4
+  champion: true
+  triggers:
+  - when:
+      on: dies
+      who: other_friendly_unit
+      where:
+        not_tag: Recruit
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 1
+  text: When another non-Recruit unit you control dies, play a 1 Might Recruit unit token into your base.
+  tags:
+  - Viktor
+  - Zaun
+  status: implemented
+- id: rb:ogn-247-298
+  name: Kai'Sa, Daughter of the Void
+  card_type: legend
+  domains:
+  - fury
+  - mind
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 0
+      power:
+      - any
+      only: spells
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] [Rainbow]. Use only to play spells. (Abilities that add resources can''t be reacted to.)'
+  tags:
+  - Kai'Sa
+  status: implemented
+- id: rb:ogn-248-298
+  name: Icathian Rain
+  card_type: spell
+  domains:
+  - fury
+  - mind
+  energy_cost: 7
+  power_cost: 3
+  signature: true
+  effect:
+    do: times
+    count: 6
+    effect:
+      do: deal
+      amount: 2
+      target: any_unit
+  text: 'Do this 6 times: Deal 2 to a unit. (You can choose different units).'
+  tags:
+  - Kai'Sa
+  status: implemented
+- id: rb:ogn-249-298
+  name: Volibear, Relentless Storm
+  card_type: legend
+  domains:
+  - fury
+  - body
+  triggers:
+  - when:
+      you_play:
+        card_type: unit
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: channel
+        count: 1
+        exhausted: true
+    optional: true
+    condition:
+      is: mighty
+      who: it
+  text: When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ Might.)
+  tags:
+  - Volibear
+  status: implemented
+- id: rb:ogn-250-298
+  name: Stormbringer
+  card_type: spell
+  domains:
+  - fury
+  - body
+  energy_cost: 6
+  power_cost: 2
+  signature: true
+  effect:
+    do: at_battlefield
+    effect:
+      do: then
+      steps:
+      - do: each
+        group: enemy_unit_here
+        effect:
+          do: deal
+          amount:
+            might_of: first
+          target: any_unit
+      - do: move
+        target:
+          what: unit
+          whose: friendly
+          at: base
+        to: here
+  text: Choose a friendly unit in your base. Deal damage equal to its Might to all enemy units at a battlefield, then move your unit there.
+  tags:
+  - Volibear
+  status: implemented
+- id: rb:ogn-251-298
+  name: Jinx, Loose Cannon
+  card_type: legend
+  domains:
+  - fury
+  - chaos
+  triggers:
+  - when: start_of_turn
+    effect:
+      do: draw
+      count: 1
+    condition:
+      is: count
+      count: cards_in_hand
+      max: 1
+  text: At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand.
+  tags:
+  - Jinx
+  status: implemented
+- id: rb:ogn-252-298
+  name: Super Mega Death Rocket!
+  card_type: spell
+  domains:
+  - fury
+  - chaos
+  energy_cost: 4
+  power_cost: 1
+  signature: true
+  effect:
+    do: deal
+    amount: 5
+    target: any_unit
+  text: |-
+    Deal 5 to a unit.
+    When you conquer, you may discard 1 to return this from your trash to your hand.
+  tags:
+  - Jinx
+  trash_triggers:
+  - when: conquer
+    effect:
+      do: if_you_do
+      action:
+        do: discard_card
+        target:
+          what: card
+          whose: friendly
+          at: hand
+      effect:
+        do: put
+        target: me
+        to: hand
+      cost: true
+    optional: true
+  status: implemented
+- id: rb:ogn-253-298
+  name: Darius, Hand of Noxus
+  card_type: legend
+  domains:
+  - fury
+  - order
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: if
+      condition:
+        is: legion
+      effect:
+        do: add
+        energy: 1
+    reaction: true
+  text: 'Exhaust: [Reaction], [Legion] — [Add] {1}. (Abilities that add resources can''t be reacted to. Get the effect if you''ve played a card this turn.)'
+  tags:
+  - Darius
+  status: implemented
+- id: rb:ogn-254-298
+  name: Noxian Guillotine
+  card_type: spell
+  domains:
+  - fury
+  - order
+  energy_cost: 4
+  power_cost: 1
+  signature: true
+  keywords:
+  - action
+  effect:
+    do: if
+    condition:
+      is: legion
+    effect:
+      do: kill
+      target: any_unit
+    otherwise:
+      do: later
+      at: it_damaged
+      effect:
+        do: kill
+        target: it
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Choose a unit. Kill it the next time it takes damage this turn.
+    [Legion] — Kill it now instead. (Get the effect if you've played another card this turn.)
+  tags:
+  - Darius
+  status: implemented
+- id: rb:ogn-255-298
+  name: Ahri, Nine-Tailed Fox
+  card_type: legend
+  domains:
+  - calm
+  - mind
+  triggers:
+  - when:
+      on: attack
+      who: enemy_unit
+    effect:
+      do: might
+      amount: -1
+      target: it
+      minimum: 1
+    condition:
+      is: at_battlefield
+      who: it
+      controlled: true
+  text: When an enemy unit attacks a battlefield you control, give it -1 Might this turn, to a minimum of 1 Might.
+  tags:
+  - Ahri
+  status: implemented
+- id: rb:ogn-256-298
+  name: Fox-Fire
+  card_type: spell
+  domains:
+  - calm
+  - mind
+  energy_cost: 3
+  signature: true
+  keywords:
+  - hidden
+  - action
+  effect:
+    do: up_to
+    count: 40
+    total_might: 4
+    effect:
+      do: kill
+      target: any_unit_at_battlefield
+  text: |-
+    [Hidden] (Hide now for [Rainbow] to react with later for {0}.)
+    [Action] (Play on your turn or in showdowns.)
+    Kill any number of units at a battlefield with total Might 4 or less.
+  tags:
+  - Ahri
+  status: implemented
+- id: rb:ogn-257-298
+  name: Lee Sin, Blind Monk
+  card_type: legend
+  domains:
+  - calm
+  - body
+  activated:
+  - energy: 1
+    exhaust: true
+    effect:
+      do: give_buff
+      target: friendly_unit
+  text: '{1}, Exhaust: Buff a friendly unit. (If it doesn''t have a buff, it gets a +1 Might buff.)'
+  tags:
+  - Lee Sin
+  status: implemented
+- id: rb:ogn-258-298
+  name: Dragon's Rage
+  card_type: spell
+  domains:
+  - calm
+  - body
+  energy_cost: 4
+  power_cost: 1
+  signature: true
+  effect:
+    do: then
+    steps:
+    - do: move
+      target: enemy_unit
+    - do: choose_on_resolve
+      effect:
+        do: trade
+        target: enemy_unit
+        other: it
+  text: Move an enemy unit. Then choose another enemy unit at its destination. They deal damage equal to their Mights to each other.
+  tags:
+  - Lee Sin
+  status: implemented
+- id: rb:ogn-259-298
+  name: Yasuo, Unforgiven
+  card_type: legend
+  domains:
+  - calm
+  - chaos
+  activated:
+  - energy: 2
+    exhaust: true
+    effect:
+      do: move
+      target: friendly_unit
+      to: to_or_from_base
+  text: '{2}, Exhaust: Move a friendly unit to or from your base.'
+  tags:
+  - Yasuo
+  status: implemented
+- id: rb:ogn-260-298
+  name: Last Breath
+  card_type: spell
+  domains:
+  - calm
+  - chaos
+  energy_cost: 3
+  power_cost: 2
+  signature: true
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: ready
+      target: friendly_unit
+    - do: deal
+      amount:
+        might_of: it
+      target: enemy_unit_at_battlefield
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Ready a friendly unit. It deals damage equal to its Might to an enemy unit at a battlefield.
+  tags:
+  - Yasuo
+  status: implemented
+- id: rb:ogn-261-298
+  name: Leona, Radiant Dawn
+  card_type: legend
+  domains:
+  - calm
+  - order
+  triggers:
+  - when:
+      on: you_stun
+      who: enemy_unit
+    effect:
+      do: give_buff
+      target: friendly_unit
+  text: When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 Might buff.)
+  tags:
+  - Leona
+  status: implemented
+- id: rb:ogn-262-298
+  name: Zenith Blade
+  card_type: spell
+  domains:
+  - calm
+  - order
+  energy_cost: 3
+  power_cost: 2
+  signature: true
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: stun
+      target: enemy_unit_at_battlefield
+    - do: may
+      effect:
+        do: move
+        target: friendly_unit
+        to: first
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Stun an enemy unit at a battlefield. You may move a friendly unit to that enemy unit's battlefield. (A stunned unit doesn't deal combat damage this turn.)
+  tags:
+  - Leona
+  status: implemented
+- id: rb:ogn-263-298
+  name: Teemo, Swift Scout
+  card_type: legend
+  domains:
+  - mind
+  - chaos
+  keywords:
+  - hide-for-energy
+  activated:
+  - energy: 1
+    exhaust: true
+    effect:
+      do: pick_up
+      tags:
+      - Teemo
+  text: |-
+    You may pay {1} to hide a card with [Hidden] instead of [Rainbow].
+    {1}, Exhaust: Put a Teemo unit you own into your hand from your Champion Zone or the board.
+  tags:
+  - Teemo
+  status: implemented
+- id: rb:ogn-264-298
+  name: Guerilla Warfare
+  card_type: spell
+  domains:
+  - mind
+  - chaos
+  energy_cost: 2
+  power_cost: 1
+  signature: true
+  effect:
+    do: then
+    steps:
+    - do: up_to
+      count: 2
+      effect:
+        do: where
+        filter:
+          keyword: hidden
+        effect:
+          do: put
+          target:
+            what: card
+            whose: friendly
+            at: trash
+          to: hand
+    - do: free_hides
+  text: Return up to two cards with [Hidden] from your trash to your hand. You can hide ignoring costs this turn.
+  tags:
+  - Teemo
+  status: implemented
+- id: rb:ogn-265-298
+  name: Viktor, Herald of the Arcane
+  card_type: legend
+  domains:
+  - mind
+  - order
+  activated:
+  - energy: 1
+    exhaust: true
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 1
+      choose: true
+  text: '{1}, Exhaust: Play a 1 Might Recruit unit token.'
+  tags:
+  - Viktor
+  status: implemented
+- id: rb:ogn-266-298
+  name: Siphon Power
+  card_type: spell
+  domains:
+  - mind
+  - order
+  energy_cost: 2
+  power_cost: 1
+  signature: true
+  keywords:
+  - reaction
+  effect:
+    do: at_battlefield
+    effect:
+      do: then
+      steps:
+      - do: each
+        group: friendly_unit_here
+        effect:
+          do: might
+          amount: 1
+          target: it
+      - do: each
+        group: enemy_unit_here
+        effect:
+          do: might
+          amount: -1
+          target: it
+          minimum: 1
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Choose a battlefield. Give friendly units there +1 Might this turn and enemy units there -1 Might this turn, to a minimum of 1 Might.
+  tags:
+  - Viktor
+  status: implemented
+- id: rb:ogn-267-298
+  name: Miss Fortune, Bounty Hunter
+  card_type: legend
+  domains:
+  - body
+  - chaos
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: give_keywords
+      keywords:
+      - ganking
+      target: any_unit
+  text: 'Exhaust: Give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)'
+  tags:
+  - Miss Fortune
+  status: implemented
+- id: rb:ogn-268-298
+  name: Bullet Time
+  card_type: spell
+  domains:
+  - body
+  - chaos
+  energy_cost: 1
+  signature: true
+  keywords:
+  - action
+  effect:
+    do: at_battlefield
+    effect:
+      do: pay_any
+      power: true
+      effect:
+        do: each
+        group: enemy_unit_here
+        effect:
+          do: deal
+          amount: paid
+          target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Pay any amount of [Rainbow] to deal that much damage to all enemy units at a battlefield.
+  tags:
+  - Miss Fortune
+  status: implemented
+- id: rb:ogn-269-298
+  name: Sett, The Boss
+  card_type: legend
+  domains:
+  - body
+  - order
+  triggers:
+  - when: conquer
+    effect:
+      do: ready
+      target: me
+  text: |-
+    If a buffed unit you control would die, you may pay [Rainbow], exhaust me, and spend its buff to heal it, exhaust it, and recall it instead. (Send it to base. This isn't a move.)
+    When you conquer, ready me.
+  tags:
+  - Sett
+  replacements:
+  - where:
+      buffed: true
+    who: friendly_unit
+    instead:
+      do: pay
+      power:
+      - any
+      exhaust: true
+      effect:
+        do: then
+        steps:
+        - do: remove_buff
+          target: it
+        - do: heal
+          target: it
+        - do: exhaust
+          target: it
+        - do: put
+          target: it
+          to: base
+  status: implemented
+- id: rb:ogn-270-298
+  name: Showstopper
+  card_type: spell
+  domains:
+  - body
+  - order
+  energy_cost: 1
+  power_cost: 1
+  signature: true
+  effect:
+    do: then
+    steps:
+    - do: give_buff
+      target:
+        what: unit
+        whose: friendly
+        at: base
+    - do: move
+      target: it
+  text: Buff a friendly unit in your base, then move it to a battlefield. (If it doesn't have a buff, it gets a +1 Might buff.)
+  tags:
+  - Sett
+  status: implemented
+- id: rb:ogn-271-298
+  name: Recruit (DE)
+  card_type: unit
+  might: 1
+  tags:
+  - Recruit
+  status: implemented
+- id: rb:ogn-274-298
+  name: Sprite
+  card_type: unit
+  might: 3
+  keywords:
+  - temporary
+  text: '[Temporary] (Kill me at the start of your Beginning Phase, before scoring.)'
+  tags:
+  - Fae
+  status: implemented
+- id: rb:ogn-275-298
+  name: Altar to Unity
+  card_type: battlefield
+  triggers:
+  - when: hold
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 1
+  text: When you hold here, play a 1 Might Recruit unit token in your base.
+  status: implemented
+- id: rb:ogn-276-298
+  name: Aspirant's Climb
+  card_type: battlefield
+  keywords:
+  - raise-victory-score
+  text: Increase the points needed to win the game by 1.
+  status: implemented
+- id: rb:ogn-277-298
+  name: Back-Alley Bar
+  card_type: battlefield
+  triggers:
+  - when: moves_from_here
+    effect:
+      do: might
+      amount: 1
+      target: it
+  text: When a unit moves from here, give it +1 Might this turn.
+  status: implemented
+- id: rb:ogn-278-298
+  name: Bandle Tree
+  card_type: battlefield
+  keywords:
+  - extra-hide
+  text: You may hide an additional card here.
+  status: implemented
+- id: rb:ogn-279-298
+  name: Fortified Position
+  card_type: battlefield
+  triggers:
+  - when: defend
+    effect:
+      do: this_combat
+      effect:
+        do: give_keywords
+        keywords:
+        - shield:2
+        target: any_unit
+  text: When you defend here, choose a unit. It gains [Shield 2] this combat. (+2 Might while it's a defender.)
+  status: implemented
+- id: rb:ogn-280-298
+  name: Grove of the God-Willow
+  card_type: battlefield
+  triggers:
+  - when: hold
+    effect:
+      do: draw
+      count: 1
+  text: When you hold here, draw 1.
+  status: implemented
+- id: rb:ogn-281-298
+  name: Hallowed Tomb
+  card_type: battlefield
+  triggers:
+  - when: hold
+    effect:
+      do: return_champion
+    optional: true
+  text: When you hold here, you may return your Chosen Champion from your trash to your Champion Zone if it is empty.
+  status: implemented
+- id: rb:ogn-282-298
+  name: Monastery of Hirana
+  card_type: battlefield
+  triggers:
+  - when: conquer
+    effect:
+      do: if_you_do
+      action:
+        do: spend_buff
+      effect:
+        do: draw
+        count: 1
+      cost: true
+    optional: true
+  text: When you conquer here, you may spend a buff to draw 1.
+  status: implemented
+- id: rb:ogn-283-298
+  name: Navori Fighting Pit
+  card_type: battlefield
+  triggers:
+  - when: hold
+    effect:
+      do: give_buff
+      target: any_unit_here
+  text: When you hold here, buff a unit here. (If it doesn't have a buff, it gets a +1 Might buff.)
+  status: implemented
+- id: rb:ogn-284-298
+  name: Obelisk of Power
+  card_type: battlefield
+  triggers:
+  - when: each_start_of_turn
+    effect:
+      do: channel
+      count: 1
+    condition:
+      is: first_turn
+  text: At the start of each player's first Beginning Phase, that player channels 1 rune.
+  status: implemented
+- id: rb:ogn-285-298
+  name: Reaver's Row
+  card_type: battlefield
+  triggers:
+  - when: defend
+    effect:
+      do: move
+      target: friendly_unit_here
+      to: base
+    optional: true
+  text: When you defend here, you may move a friendly unit here to base.
+  status: implemented
+- id: rb:ogn-286-298
+  name: Reckoner's Arena
+  card_type: battlefield
+  triggers:
+  - when: hold
+    effect:
+      do: conquer_effects
+  text: When you hold here, activate the conquer effects of units here.
+  status: implemented
+- id: rb:ogn-287-298
+  name: Sigil of the Storm
+  card_type: battlefield
+  triggers:
+  - when: conquer
+    effect:
+      do: recycle_runes
+      one: true
+  text: When you conquer here, recycle one of your runes.
+  status: implemented
+- id: rb:ogn-288-298
+  name: Startipped Peak
+  card_type: battlefield
+  triggers:
+  - when: hold
+    effect:
+      do: channel
+      count: 1
+      exhausted: true
+    optional: true
+  text: When you hold here, you may channel 1 rune exhausted.
+  status: implemented
+- id: rb:ogn-289-298
+  name: Targon's Peak
+  card_type: battlefield
+  triggers:
+  - when: conquer
+    effect:
+      do: at_end_of_turn
+      effect:
+        do: ready_runes
+        count: 2
+        up_to: true
+  text: When you conquer here, ready up to 2 runes at the end of this turn.
+  status: implemented
+- id: rb:ogn-290-298
+  name: The Arena's Greatest
+  card_type: battlefield
+  triggers:
+  - when: each_start_of_turn
+    effect:
+      do: score
+      points: 1
+    condition:
+      is: first_turn
+  text: At the start of each player's first Beginning Phase, that player gains 1 point.
+  status: implemented
+- id: rb:ogn-291-298
+  name: The Candlelit Sanctum
+  card_type: battlefield
+  triggers:
+  - when: conquer
+    effect:
+      do: predict
+      count: 2
+  text: When you conquer here, look at the top two cards of your Main Deck. You may recycle one or both of them. Put those you don't back in any order.
+  status: implemented
+- id: rb:ogn-292-298
+  name: The Dreaming Tree
+  card_type: battlefield
+  triggers:
+  - when: chosen_by_spell
+    effect:
+      do: draw
+      count: 1
+  text: When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1.
+  status: implemented
+- id: rb:ogn-293-298
+  name: The Grand Plaza
+  card_type: battlefield
+  triggers:
+  - when: hold
+    effect:
+      do: win_game
+    condition:
+      is: count
+      count:
+        objects: friendly_unit_here
+      min: 7
+  text: When you hold here, if you have 7+ units here, you win the game.
+  status: implemented
+- id: rb:ogn-294-298
+  name: Trifarian War Camp
+  card_type: battlefield
+  text: Units here have +1 Might. (This includes attackers.)
+  auras:
+  - to: any_unit_here
+    grant:
+      might: 1
+  status: implemented
+- id: rb:ogn-295-298
+  name: Vilemaw's Lair
+  card_type: battlefield
+  text: Units can't move from here to base.
+  prohibitions:
+  - cant: move_to_base
+    whose: any
+    here: true
+  status: implemented
+- id: rb:ogn-296-298
+  name: Void Gate
+  card_type: battlefield
+  keywords:
+  - bonus-damage-here
+  text: Spells and abilities affecting units here each deal 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)
+  status: implemented
+- id: rb:ogn-297-298
+  name: Windswept Hillock
+  card_type: battlefield
+  text: Units here have [Ganking]. (They can move from battlefield to battlefield.)
+  auras:
+  - to: any_unit_here
+    grant:
+      keywords:
+      - ganking
+  status: implemented
+- id: rb:ogn-298-298
+  name: Zaun Warrens
+  card_type: battlefield
+  triggers:
+  - when: conquer
+    effect:
+      do: then
+      steps:
+      - do: discard
+        count: 1
+      - do: draw
+        count: 1
+  text: When you conquer here, discard 1, then draw 1.
+  status: implemented

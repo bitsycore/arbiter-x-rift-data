@@ -1,0 +1,55 @@
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-63/
+# event or product: Manila Showdown 2026 (513 players; placement data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 63rd (Top 64 of 513)
+# note: legal under the 2026-11-23 Standard ban list (checked); every earlier Poppy list has a banned card
+
+Legend
+1 Poppy, Keeper of the Hammer
+
+Champion
+1 Poppy, Paragon
+
+Main Deck
+1 Demacian Diplomat
+3 Enthralling Protector
+1 Gemhand Hunter
+3 Trifarian Captain
+1 First Mate
+1 Kayle, Justified
+2 Kennen, Keeper of Balance
+1 Kinkou Initiate
+1 Shen, Kinkou
+3 Fiora, Victorious
+2 Master Yi, Tempered
+1 Rengar, Trophy Hunter
+1 Vi, Peacekeeper
+2 Elnuk Herd
+3 Punch First
+1 Repulse
+2 Hidden Blade
+2 Keeper's Verdict
+1 Salvage
+2 Rampage
+3 Shepherd's Heirloom
+2 Hunter's Machete
+
+Battlefields
+1 Fortified Position
+1 Packed Amphitheater
+1 Trifarian War Camp
+
+Rune Pool
+8 Body Rune
+4 Order Rune
+
+Sideboard
+1 Repulse
+1 Unyielding Spirit
+1 Keeper's Verdict
+1 Stare Down
+1 Kayle, Justified
+3 Stalwart Goatherd
+1 Rengar, Trophy Hunter
+1 Vi, Peacekeeper

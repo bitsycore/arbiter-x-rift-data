@@ -1,0 +1,52 @@
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-131/
+# event or product: Budapest Showdown 2026 (545 players; placement data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 131st (lower-placing budget pick)
+# note: legal under the 2026-11-23 Standard ban list (checked)
+
+Legend
+1 Vex, Gloomist
+
+Champion
+1 Vex, Apathetic
+
+Main Deck
+3 Bedeviling Stranger
+3 Mutated Mouser
+3 Overzealous Fan
+1 Janna, Savior
+3 Shadow
+2 K'Sante, Dauntless
+3 Sona, Harmonious
+2 Vilemaw
+2 Charm
+3 Defy
+1 Existential Dread
+2 Discipline
+1 Not So Fast
+1 Ride the Wind
+1 Siren's Song
+1 Switcheroo
+2 Back Off
+2 Star-Crossed
+3 Boots of Swiftness
+
+Battlefields
+1 Bandle Scouts' Academy
+1 Grove of the God-Willow
+1 Hunters' Circle
+
+Rune Pool
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard
+2 Decree of Focus
+1 Hush
+2 An Offer You Can't Refuse
+1 Not So Fast
+1 Switcheroo
+1 Allay, Eager Admirer
+1 Janna, Savior
+1 Vex, Apathetic

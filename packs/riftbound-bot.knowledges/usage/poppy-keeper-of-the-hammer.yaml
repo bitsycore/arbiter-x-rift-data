@@ -1,0 +1,79 @@
+legend: Poppy, Keeper of the Hammer
+decks: 1
+cards:
+- card: Demacian Diplomat
+  share: 100
+  copies: 1.0
+- card: Elnuk Herd
+  share: 100
+  copies: 2.0
+- card: Enthralling Protector
+  share: 100
+  copies: 3.0
+- card: Fiora, Victorious
+  share: 100
+  copies: 3.0
+- card: First Mate
+  share: 100
+  copies: 1.0
+- card: Gemhand Hunter
+  share: 100
+  copies: 1.0
+- card: Hidden Blade
+  share: 100
+  copies: 2.0
+- card: Hunter's Machete
+  share: 100
+  copies: 2.0
+- card: Kayle, Justified
+  share: 100
+  copies: 1.0
+- card: Keeper's Verdict
+  share: 100
+  copies: 2.0
+- card: Kennen, Keeper of Balance
+  share: 100
+  copies: 2.0
+- card: Kinkou Initiate
+  share: 100
+  copies: 1.0
+- card: Master Yi, Tempered
+  share: 100
+  copies: 2.0
+- card: Poppy, Paragon
+  share: 100
+  copies: 1.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Rampage
+  share: 100
+  copies: 2.0
+- card: Rengar, Trophy Hunter
+  share: 100
+  copies: 1.0
+- card: Repulse
+  share: 100
+  copies: 1.0
+- card: Salvage
+  share: 100
+  copies: 1.0
+- card: Shen, Kinkou
+  share: 100
+  copies: 1.0
+- card: Shepherd's Heirloom
+  share: 100
+  copies: 3.0
+- card: Trifarian Captain
+  share: 100
+  copies: 3.0
+- card: Vi, Peacekeeper
+  share: 100
+  copies: 1.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 8.0
+- card: Order Rune
+  share: 100
+  copies: 4.0

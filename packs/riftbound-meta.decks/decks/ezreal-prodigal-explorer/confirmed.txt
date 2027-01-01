@@ -1,0 +1,50 @@
+# source: https://riftwatch.gg/decks/murcia-16/
+# event or product: Murcia Showdown 2026 (765 players; via riftwatch.gg)
+# date: 2026-10-03/04
+# level: 3
+# placement: 16th
+# note: legal under the 2026-11-23 ban list
+
+Legend
+1 Ezreal, Prodigal Explorer
+
+Champion
+1 Ezreal, Prodigy
+
+Main Deck
+3 Bewitching Spirit
+3 Fizz, Trickster
+3 Vex, Apathetic
+2 Thousand-Tailed Watcher
+1 Acceptable Losses
+3 Bellows Breath
+3 Gust
+3 Stupefy
+1 Turn to Dust
+2 Star-Crossed
+3 Wages of Pain
+3 Deadly Flourish
+1 Singularity
+2 The List
+3 Pack of Wonders
+1 Sprite Fountain
+2 Treasure Trove
+
+Battlefields
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Void Gate
+
+Rune Pool
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard
+1 Acceptable Losses
+1 Turn to Dust
+1 Pickpocket
+2 Ravenbloom Prefect
+1 Star-Crossed
+2 Kha'Zix, Mutating Horror
+1 Angler Beast
+1 Singularity

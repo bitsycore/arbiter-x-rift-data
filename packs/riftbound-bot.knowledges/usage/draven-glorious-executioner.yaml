@@ -1,0 +1,58 @@
+legend: Draven, Glorious Executioner
+decks: 1
+cards:
+- card: Bedeviling Stranger
+  share: 100
+  copies: 3.0
+- card: Boots of Swiftness
+  share: 100
+  copies: 3.0
+- card: Draven, Showboat
+  share: 100
+  copies: 1.0
+- card: Edge of Night
+  share: 100
+  copies: 2.0
+- card: Evelynn, Entrancing
+  share: 100
+  copies: 3.0
+- card: Falling Star
+  share: 100
+  copies: 1.0
+- card: Gust
+  share: 100
+  copies: 3.0
+- card: Kai'Sa, Survivor
+  share: 100
+  copies: 3.0
+- card: Overzealous Fan
+  share: 100
+  copies: 2.0
+- card: Pyke, Returned
+  share: 100
+  copies: 3.0
+- card: Rebuke
+  share: 100
+  copies: 3.0
+- card: Reckless Innovator
+  share: 100
+  copies: 2.0
+- card: Sneaky Deckhand
+  share: 100
+  copies: 3.0
+- card: Spinning Axe
+  share: 100
+  copies: 3.0
+- card: Switcheroo
+  share: 100
+  copies: 2.0
+- card: Vex, Apathetic
+  share: 100
+  copies: 3.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 8.0
+- card: Fury Rune
+  share: 100
+  copies: 4.0

@@ -1,0 +1,52 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 3
+# placement: Top 4
+Legend
+1 Irelia, Blade Dancer (SFD-195/221)
+
+Champion
+1 Irelia, Fervent (SFD-057/221)
+
+Main Deck
+3 Orianna, Exquisite (RAD-042/167)
+2 Reckless Innovator (RAD-105/167)
+3 Scuttle Crab (UNL-053/219)
+3 Tideturner (OGN-199/298)
+1 Vex, Apathetic (UNL-150/219)
+1 Battle Preparations (RAD-032/167)
+1 Charm (OGN-043/298)
+3 Defiant Dance (SFD-196/221)
+3 Defy (OGN-045/298)
+3 Discipline (OGN-058/298)
+1 En Garde (OGN-046/298)
+2 Gust (OGN-169/298)
+1 Not So Fast (SFD-045/221)
+1 Ride The Wind (OGN-173/298)
+1 Twilight Shroud (VEN-31/246)
+3 Boots of Swiftness (SFD-133/221)
+2 Edge of Night (SFD-139/221)
+3 Guardian Angel (SFD-051/221)
+2 The Good Stuff (RAD-106/167)
+
+Battlefields
+1 Abandoned Hall (UNL-205/219)
+1 Sunken Temple (SFD-218/221)
+1 Targon's Peak (OGN-289/298)
+
+Rune Pool
+6 Calm Rune (OGN-042/298)
+6 Chaos Rune (OGN-166/298)
+
+Sideboard
+1 Abandon (UNL-131/219)
+2 Adaptatron (OGN-056/298)
+1 Decree of Focus (VEN-40/246)
+1 En Garde (OGN-046/298)
+1 Hush (RAD-041/167)
+1 Rebuke (OGN-172/298)
+1 Star-Crossed (UNL-128/219)
+1 Twilight Shroud (VEN-31/246)
+1 Vex, Apathetic (UNL-150/219)

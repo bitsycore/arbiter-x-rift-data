@@ -1,0 +1,100 @@
+legend: Ornn, Fire Below the Mountain
+decks: 3
+cards:
+- card: Clockwork Keeper
+  share: 100
+  copies: 2.3
+- card: Cloth Armor
+  share: 100
+  copies: 1.3
+- card: Defy
+  share: 100
+  copies: 2.7
+- card: Ornn, Blacksmith
+  share: 100
+  copies: 1.0
+- card: Patched Porobot
+  share: 100
+  copies: 3.0
+- card: Pit Crew
+  share: 100
+  copies: 3.0
+- card: Poro Snax
+  share: 100
+  copies: 2.7
+- card: Sprite Fountain
+  share: 100
+  copies: 2.7
+- card: Sterak's Gage
+  share: 100
+  copies: 3.0
+- card: Twilight Shroud
+  share: 100
+  copies: 1.0
+- card: Aspiring Engineer
+  share: 67
+  copies: 1.5
+- card: Brutalizer
+  share: 67
+  copies: 3.0
+- card: Charm
+  share: 67
+  copies: 2.0
+- card: Forgefire Cape
+  share: 67
+  copies: 1.0
+- card: Guardian Angel
+  share: 67
+  copies: 1.5
+- card: Scuttle Crab
+  share: 67
+  copies: 2.5
+- card: Seal of Focus
+  share: 67
+  copies: 3.0
+- card: Akali, Silent
+  share: 33
+  copies: 2.0
+- card: 'Command: Attack'
+  share: 33
+  copies: 1.0
+- card: Consult the Past
+  share: 33
+  copies: 2.0
+- card: Discipline
+  share: 33
+  copies: 2.0
+- card: Dropboarder
+  share: 33
+  copies: 2.0
+- card: Emperor's Divide
+  share: 33
+  copies: 1.0
+- card: Forgotten Signpost
+  share: 33
+  copies: 2.0
+- card: Frigid Jewel
+  share: 33
+  copies: 3.0
+- card: Helm of Suppression
+  share: 33
+  copies: 1.0
+- card: Hush
+  share: 33
+  copies: 1.0
+- card: Lonely Poro
+  share: 33
+  copies: 3.0
+- card: Mask of Foresight
+  share: 33
+  copies: 1.0
+- card: Stupefy
+  share: 33
+  copies: 2.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 8.3
+- card: Mind Rune
+  share: 100
+  copies: 3.7

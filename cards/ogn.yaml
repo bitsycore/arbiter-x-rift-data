@@ -1,0 +1,2538 @@
+- id: ogn-001-298
+  name: Blazing Scorcher
+  type: Unit
+  domains: [Fury]
+  energy: 5
+  might: 5
+  tags: [Dragon, Noxus]
+  rarity: Common
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)"
+- id: ogn-002-298
+  name: Brazen Buccaneer
+  type: Unit
+  domains: [Fury]
+  energy: 6
+  might: 5
+  tags: [Pirate, Bilgewater]
+  rarity: Common
+  text: "As you play me, you may discard a card as an additional cost. If you do, reduce my cost by :rb_energy_2:."
+- id: ogn-003-298
+  name: Chemtech Enforcer
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [Zaun]
+  rarity: Common
+  text: "[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you play me, discard 1."
+- id: ogn-004-298
+  name: Cleave
+  type: Spell
+  domains: [Fury]
+  energy: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nGive a unit [Assault 3] this turn. (+3 :rb_might: while it's an attacker.)"
+- id: ogn-005-298
+  name: Disintegrate
+  type: Spell
+  domains: [Fury]
+  energy: 4
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield. If this kills it, draw 1."
+- id: ogn-006-298
+  name: Flame Chompers
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [Zaun]
+  rarity: Common
+  text: "When you discard me, you may pay :rb_rune_fury: to play me."
+- id: ogn-007-298
+  name: Fury Rune
+  type: Rune
+  supertype: Basic
+  domains: [Fury]
+  rarity: Common
+  reprints: [ven-r01, rad-r01]
+- id: ogn-008-298
+  name: Get Excited!
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nDiscard 1. Deal its Energy cost as damage to a unit at a battlefield. (Ignore its Power cost.)"
+- id: ogn-009-298
+  name: Hextech Ray
+  type: Spell
+  domains: [Fury]
+  energy: 1
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield."
+- id: ogn-010-298
+  name: Legion Rearguard
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [Trifarian, Noxus]
+  rarity: Common
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)"
+- id: ogn-011-298
+  name: Magma Wurm
+  type: Unit
+  domains: [Fury]
+  energy: 8
+  power: 1
+  might: 8
+  tags: [Freljord]
+  rarity: Common
+  text: Other friendly units enter ready.
+- id: ogn-012-298
+  name: Noxus Hopeful
+  type: Unit
+  domains: [Fury]
+  energy: 4
+  might: 4
+  tags: [Trifarian, Noxus]
+  rarity: Common
+  text: "[Legion] — I cost :rb_energy_2: less. (Get the effect if you've played another card this turn.)"
+- id: ogn-013-298
+  name: Pouty Poro
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [Poro]
+  rarity: Common
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)"
+- id: ogn-014-298
+  name: Sky Splitter
+  type: Spell
+  domains: [Fury]
+  energy: 8
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nThis spell's Energy cost is reduced by the highest Might among units you control.\nDeal 5 to a unit at a battlefield."
+- id: ogn-015-298
+  name: Captain Farron
+  type: Unit
+  domains: [Fury]
+  energy: 4
+  power: 1
+  might: 5
+  tags: [Trifarian, Noxus]
+  rarity: Uncommon
+  text: "Other friendly units here have [Assault]. (+1 :rb_might: while they're attackers.)"
+- id: ogn-016-298
+  name: Dangerous Duo
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [Mech, Bandle City]
+  rarity: Uncommon
+  text: "[Legion] — When you play me, give a unit +2 :rb_might: this turn. (Get the effect if you've played another card this turn.)"
+- id: ogn-017-298
+  name: Iron Ballista
+  type: Gear
+  domains: [Fury]
+  energy: 3
+  rarity: Uncommon
+  text: "This enters exhausted.\n:rb_exhaust:: Deal 2 to a unit at a battlefield."
+- id: ogn-018-298
+  name: Noxus Saboteur
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [Trifarian, Noxus]
+  rarity: Uncommon
+  text: "Your opponents' [Hidden] cards can't be revealed here."
+- id: ogn-019-298
+  name: Raging Soul
+  type: Unit
+  domains: [Fury]
+  energy: 4
+  might: 4
+  tags: [Spirit, Shadow Isles]
+  rarity: Uncommon
+  text: "If you've discarded a card this turn, I have [Assault] and [Ganking]. (+1 :rb_might: while I'm an attacker. I can move from battlefield to battlefield.)"
+- id: ogn-020-298
+  name: Scrapyard Champion
+  type: Unit
+  domains: [Fury]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Mech, Bandle City]
+  rarity: Uncommon
+  text: "[Legion] — When you play me, discard 2, then draw 2. (Get the effect if you've played another card this turn.)"
+- id: ogn-021-298
+  name: Sun Disc
+  type: Gear
+  domains: [Fury]
+  energy: 2
+  power: 1
+  rarity: Uncommon
+  text: ":rb_exhaust:: [Legion] — The next unit you play this turn enters ready. (Get the effect if you've played another card this turn.)"
+- id: ogn-022-298
+  name: Thermo Beam
+  type: Spell
+  domains: [Fury]
+  energy: 5
+  power: 2
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nKill all gear."
+- id: ogn-023-298
+  name: Unlicensed Armory
+  type: Gear
+  domains: [Fury]
+  energy: 2
+  rarity: Uncommon
+  text: "Discard 1, :rb_exhaust:: Choose a friendly unit. The next time it dies this turn, you may pay :rb_rune_fury: to recall it exhausted instead. (Send it to base. This isn't a move.)"
+- id: ogn-024-298
+  name: Void Seeker
+  type: Spell
+  domains: [Fury]
+  energy: 3
+  power: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nDeal 4 to a unit at a battlefield. Draw 1."
+- id: ogn-025-298
+  name: Blind Fury
+  type: Spell
+  domains: [Fury]
+  energy: 4
+  power: 2
+  rarity: Rare
+  text: "[Action] (Play on your turn or in showdowns.)\nEach opponent reveals the top card of their Main Deck. Choose one and banish it, then play it, ignoring its cost. Then recycle the rest."
+- id: ogn-026-298
+  name: Brynhir Thundersong
+  type: Unit
+  domains: [Fury]
+  energy: 6
+  might: 5
+  tags: [Freljord]
+  rarity: Rare
+  text: "When you play me, opponents can't play cards this turn."
+- id: ogn-027-298
+  name: "Darius, Trifarian"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Trifarian, Darius, Noxus]
+  rarity: Rare
+  text: "When you play your second card in a turn, give me +2 :rb_might: this turn and ready me."
+- id: ogn-028-298
+  name: "Draven, Showboat"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 5
+  power: 1
+  might: 3
+  tags: [Draven, Noxus]
+  rarity: Rare
+  text: My Might is increased by your points.
+- id: ogn-029-298
+  name: Falling Star
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  power: 2
+  rarity: Rare
+  text: "Do  this 2 times: Deal 3 to a unit. (You can choose different units)."
+- id: ogn-030-298
+  name: "Jinx, Demolitionist"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 3
+  power: 1
+  might: 4
+  tags: [Jinx, Zaun]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you play me, discard 2."
+- id: ogn-031-298
+  name: Raging Firebrand
+  type: Unit
+  domains: [Fury]
+  energy: 6
+  power: 1
+  might: 4
+  tags: [Dragon, Mount Targon]
+  rarity: Rare
+  text: "When you play me, the next spell you play this turn costs :rb_energy_5: less."
+- id: ogn-032-298
+  name: Ravenborn Tome
+  type: Gear
+  domains: [Fury]
+  energy: 3
+  rarity: Rare
+  text: ":rb_exhaust:: The next spell you play this turn deals 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)"
+- id: ogn-033-298
+  name: Shakedown
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  power: 1
+  rarity: Rare
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose an enemy unit. Deal 6 to it unless its controller has you draw 2."
+- id: ogn-034-298
+  name: "Tryndamere, Barbarian"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 7
+  power: 2
+  might: 8
+  tags: [Tryndamere, Freljord]
+  rarity: Rare
+  text: "When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 point."
+- id: ogn-035-298
+  name: "Vayne, Hunter"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 4
+  power: 1
+  might: 2
+  tags: [Vayne, Demacia]
+  rarity: Rare
+  text: "[Assault 3] (+3 :rb_might: while I'm an attacker.)\nIf an opponent controls a battlefield, I enter ready.\nWhen I conquer, you may pay :rb_energy_1: to return me to my owner's hand."
+- id: ogn-036-298
+  name: "Vi, Destructive"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 2
+  power: 1
+  might: 3
+  tags: [Vi, Piltover]
+  rarity: Rare
+  text: "[Ganking] (I can move from battlefield to battlefield.)\nRecycle 1 from your trash: Give me +1 :rb_might: this turn."
+- id: ogn-037-298
+  name: Immortal Phoenix
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Spirit]
+  rarity: Epic
+  text: "[Assault 2] (+2 :rb_might: while I'm an attacker.)\nWhen you kill a unit with a spell, you may pay :rb_energy_1::rb_rune_fury: to play me from your trash."
+- id: ogn-038-298
+  name: Kadregrin the Infernal
+  type: Unit
+  domains: [Fury]
+  energy: 9
+  power: 2
+  might: 9
+  tags: [Dragon, Demacia]
+  rarity: Epic
+  text: "When you play me, draw 1 for each of your [Mighty] units. (A unit is Mighty while it has 5+ :rb_might:.)"
+- id: ogn-039-298
+  name: "Kai'Sa, Survivor"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 4
+  might: 4
+  tags: [Kai'Sa, The Void]
+  rarity: Epic
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\nWhen I conquer, draw 1."
+  reprints: [ven-sp1-006]
+- id: ogn-040-298
+  name: Seal of Rage
+  type: Gear
+  domains: [Fury]
+  energy: 0
+  power: 1
+  rarity: Epic
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_rune_fury:. (Abilities that add resources can't be reacted to.)"
+- id: ogn-041-298
+  name: "Volibear, Furious"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 10
+  power: 2
+  might: 9
+  tags: [Volibear, Freljord]
+  rarity: Epic
+  text: "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\nWhen I attack, deal 5 damage split among any number of enemy units here."
+- id: ogn-042-298
+  name: Calm Rune
+  type: Rune
+  supertype: Basic
+  domains: [Calm]
+  rarity: Common
+  reprints: [ven-r02, rad-r02]
+- id: ogn-043-298
+  name: Charm
+  type: Spell
+  domains: [Calm]
+  energy: 1
+  power: 1
+  rarity: Common
+  text: Move an enemy unit.
+- id: ogn-044-298
+  name: Clockwork Keeper
+  type: Unit
+  domains: [Calm]
+  energy: 2
+  might: 2
+  tags: [Shurima]
+  rarity: Common
+  text: "As you play me, you may pay :rb_rune_calm: as an additional cost. If you do, draw 1."
+- id: ogn-045-298
+  name: Defy
+  type: Spell
+  domains: [Calm]
+  energy: 1
+  power: 1
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell that costs no more than :rb_energy_4: and no more than :rb_rune_rainbow:."
+- id: ogn-046-298
+  name: En Garde
+  type: Spell
+  domains: [Calm]
+  energy: 1
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a friendly unit +1 :rb_might: this turn, then an additional +1 :rb_might: this turn if it is the only unit you control there."
+- id: ogn-047-298
+  name: Find Your Center
+  type: Spell
+  domains: [Calm]
+  energy: 3
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nIf an opponent's score is within 3 points of the Victory Score, this costs :rb_energy_2: less.\nDraw 1 and channel 1 rune exhausted."
+- id: ogn-048-298
+  name: Meditation
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs an additional cost to play this, you may exhaust a friendly unit. If you do, draw 2. Otherwise, draw 1."
+- id: ogn-049-298
+  name: Playful Phantom
+  type: Unit
+  domains: [Calm]
+  energy: 5
+  might: 5
+  tags: [Spirit, Shadow Isles]
+  rarity: Common
+- id: ogn-050-298
+  name: Rune Prison
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nStun a unit. (It doesn't deal combat damage this turn.)"
+- id: ogn-051-298
+  name: Solari Shieldbearer
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  might: 2
+  tags: [Mount Targon]
+  rarity: Common
+  text: "When you play me, stun a unit. (It doesn't deal combat damage this turn.)"
+- id: ogn-052-298
+  name: Stalwart Poro
+  type: Unit
+  domains: [Calm]
+  energy: 2
+  might: 2
+  tags: [Poro]
+  rarity: Common
+  text: "[Shield] (+1 :rb_might: while I'm a defender.)"
+- id: ogn-053-298
+  name: Stand United
+  type: Spell
+  domains: [Calm]
+  energy: 3
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nBuff a friendly unit. Buffs give an additional +1 :rb_might: to friendly units this turn. (To buff a unit, give it a +1 :rb_might: buff if it doesn't already have one.)"
+- id: ogn-054-298
+  name: Sunlit Guardian
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  might: 3
+  tags: [Shurima]
+  rarity: Common
+  text: "[Shield] (+1 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)"
+- id: ogn-055-298
+  name: Wielder of Water
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  might: 2
+  tags: [Ionia]
+  rarity: Common
+  text: "While I'm attacking or defending alone, I have +2 :rb_might:."
+- id: ogn-056-298
+  name: Adaptatron
+  type: Unit
+  domains: [Calm]
+  energy: 4
+  might: 3
+  tags: [Mech, Piltover]
+  rarity: Uncommon
+  text: "When I conquer, you may kill a gear. If you do, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)"
+- id: ogn-057-298
+  name: Block
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  rarity: Uncommon
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nGive a unit [Shield 3] and [Tank] this turn. (+3 :rb_might: while it's a defender. It must be assigned combat damage first.)"
+- id: ogn-058-298
+  name: Discipline
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +2 :rb_might: this turn. Draw 1."
+- id: ogn-059-298
+  name: Eclipse Herald
+  type: Unit
+  domains: [Calm]
+  energy: 7
+  power: 1
+  might: 7
+  tags: [Bird, Mount Targon]
+  rarity: Uncommon
+  text: "When you stun an enemy unit, ready me and give me +1 :rb_might: this turn."
+- id: ogn-060-298
+  name: Mask of Foresight
+  type: Gear
+  domains: [Calm]
+  energy: 2
+  rarity: Uncommon
+  text: "When a friendly unit attacks or defends alone, give it +1 :rb_might: this turn."
+- id: ogn-061-298
+  name: Poro Herder
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Freljord]
+  rarity: Uncommon
+  text: "When you play me, if you control a Poro, buff me and draw 1. (If I don't have a buff, I get a +1 :rb_might: buff.)"
+- id: ogn-062-298
+  name: Reinforce
+  type: Spell
+  domains: [Calm]
+  energy: 5
+  rarity: Uncommon
+  text: "Look at the top 5 cards of your Main Deck. You may banish a unit from among them, then play it, reducing its cost by :rb_energy_5:. Recycle the remaining cards."
+- id: ogn-063-298
+  name: Spirit's Refuge
+  type: Gear
+  domains: [Calm]
+  energy: 2
+  power: 1
+  rarity: Uncommon
+  text: "When you play this, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)\nFriendly buffed units have [Deflect] if they didn't already. (Opponents must pay :rb_rune_rainbow: to choose those units with a spell or ability.)"
+- id: ogn-064-298
+  name: Wind Wall
+  type: Spell
+  domains: [Calm]
+  energy: 3
+  power: 2
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter a spell."
+- id: ogn-065-298
+  name: Wizened Elder
+  type: Unit
+  domains: [Calm]
+  energy: 4
+  might: 4
+  tags: [Ionia]
+  rarity: Uncommon
+  text: "While I'm buffed, I have an additional +1 :rb_might:."
+- id: ogn-066-298
+  name: "Ahri, Alluring"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 5
+  power: 1
+  might: 4
+  tags: [Ahri, Ionia]
+  rarity: Rare
+  text: "When I hold, you score 1 point."
+- id: ogn-067-298
+  name: "Blitzcrank, Impassive"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Mech, Blitzcrank, Zaun]
+  rarity: Rare
+  text: "[Tank] (I must be assigned combat damage first.)\nWhen you play me to a battlefield, you may move an enemy unit to here.\nWhen I hold, return me to my owner's hand."
+- id: ogn-068-298
+  name: "Caitlyn, Patrolling"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Caitlyn, Piltover]
+  rarity: Rare
+  text: "I must be assigned combat damage last.\n:rb_exhaust:: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield."
+- id: ogn-069-298
+  name: Last Stand
+  type: Spell
+  domains: [Calm]
+  energy: 3
+  power: 1
+  rarity: Rare
+  text: "[Action] (Play on your turn or in showdowns.)\nDouble a friendly unit's Might this turn. Give it [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)"
+- id: ogn-070-298
+  name: Mageseeker Warden
+  type: Unit
+  domains: [Calm]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [Demacia]
+  rarity: Rare
+  text: "While I'm at a battlefield, opponents can only play units to their base.\nWhile I'm at a battlefield, spells and abilities can't ready enemy units and gear."
+- id: ogn-071-298
+  name: Party Favors
+  type: Spell
+  domains: [Calm]
+  energy: 3
+  rarity: Rare
+  text: "Each other player chooses Cards or Runes. For each player that chooses Cards, you and that player each draw 1. For each player that chooses Runes, you and that player each channel 1 rune exhausted."
+- id: ogn-072-298
+  name: Solari Shrine
+  type: Gear
+  domains: [Calm]
+  energy: 3
+  rarity: Rare
+  text: "When you kill a stunned enemy unit, you may exhaust this to draw 1."
+- id: ogn-073-298
+  name: "Sona, Harmonious"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Sona, Demacia]
+  rarity: Rare
+  text: "While I'm at a battlefield, ready 4 friendly runes at the end of your turn."
+  reprints: [ven-sp2-006]
+- id: ogn-074-298
+  name: "Taric, Protector"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Taric, Mount Targon]
+  rarity: Rare
+  text: "[Shield] (+1 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nOther friendly units here have [Shield]."
+- id: ogn-075-298
+  name: Tasty Faefolk
+  type: Unit
+  domains: [Calm]
+  energy: 7
+  might: 6
+  tags: [Fae, Bandle City]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_calm: as an additional cost to have me enter ready.)\n[Deathknell] — Channel 2 runes exhausted and draw 1. (When I die, get the effect.)"
+- id: ogn-076-298
+  name: "Yasuo, Remorseful"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 6
+  power: 2
+  might: 6
+  tags: [Yasuo, Ionia]
+  rarity: Rare
+  text: "When I attack, deal damage equal to my Might to an enemy unit here."
+- id: ogn-077-298
+  name: Zhonya's Hourglass
+  type: Gear
+  domains: [Calm]
+  energy: 2
+  rarity: Rare
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nThe next time a friendly unit would die, kill this instead. Recall that unit exhausted. (Send it to base. This isn't a move.)"
+- id: ogn-078-298
+  name: "Lee Sin, Ascetic"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Lee Sin, Ionia]
+  rarity: Epic
+  text: "[Shield] (+1 :rb_might: while I'm a defender.)\n:rb_exhaust:: Buff me. (I get a +1 :rb_might: buff.)\nI can have any number of buffs."
+- id: ogn-079-298
+  name: "Leona, Zealot"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Leona, Mount Targon]
+  rarity: Epic
+  text: "If an opponent's score is within 3 points of the Victory Score, I enter ready.\nStunned enemy units here have -8 :rb_might:, to a minimum of 1 :rb_might:."
+- id: ogn-080-298
+  name: Mystic Reversal
+  type: Spell
+  domains: [Calm]
+  energy: 4
+  power: 3
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nGain control of a spell. You may make new choices for it."
+- id: ogn-081-298
+  name: Seal of Focus
+  type: Gear
+  domains: [Calm]
+  energy: 0
+  power: 1
+  rarity: Epic
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_rune_calm:. (Abilities that add resources can't be reacted to.)"
+- id: ogn-082-298
+  name: Whiteflame Protector
+  type: Unit
+  domains: [Calm]
+  energy: 8
+  power: 2
+  might: 8
+  tags: [Dragon, Mount Targon]
+  rarity: Epic
+  text: "When you play me, give a unit +8 :rb_might: this turn."
+- id: ogn-083-298
+  name: Consult the Past
+  type: Spell
+  domains: [Mind]
+  energy: 4
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Reaction] (Play any time, even before spells and abilities resolve.)\nDraw 2."
+- id: ogn-084-298
+  name: Eager Apprentice
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  might: 3
+  tags: [Piltover]
+  rarity: Common
+  text: "While I'm at a battlefield, the Energy costs for spells you play is reduced by :rb_energy_1:, to a minimum of :rb_energy_1:."
+- id: ogn-085-298
+  name: Falling Comet
+  type: Spell
+  domains: [Mind]
+  energy: 5
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nDeal 6 to a unit at a battlefield."
+- id: ogn-086-298
+  name: Jeweled Colossus
+  type: Unit
+  domains: [Mind]
+  energy: 5
+  might: 5
+  tags: [Mount Targon]
+  rarity: Common
+  text: "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\n[Shield] (+1 :rb_might: while I'm a defender.)"
+- id: ogn-087-298
+  name: Lecturing Yordle
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  might: 2
+  tags: [Yordle, Bandle City]
+  rarity: Common
+  text: "[Tank] (I must be assigned combat damage first.)\nWhen you play me, draw 1."
+- id: ogn-088-298
+  name: Mega-Mech
+  type: Unit
+  domains: [Mind]
+  energy: 7
+  might: 8
+  tags: [Mech, Bandle City]
+  rarity: Common
+- id: ogn-089-298
+  name: Mind Rune
+  type: Rune
+  supertype: Basic
+  domains: [Mind]
+  rarity: Common
+  reprints: [ven-r03, rad-r03]
+- id: ogn-090-298
+  name: Orb of Regret
+  type: Gear
+  domains: [Mind]
+  energy: 1
+  rarity: Common
+  text: ":rb_exhaust:: Give a unit -1 :rb_might: this turn, to a minimum of 1 :rb_might:."
+- id: ogn-091-298
+  name: Pit Crew
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  might: 3
+  tags: [Bandle City]
+  rarity: Common
+  text: "When you play a gear, ready me."
+- id: ogn-092-298
+  name: Riptide Rex
+  type: Unit
+  domains: [Mind]
+  energy: 6
+  power: 2
+  might: 6
+  tags: [Pirate, Bilgewater]
+  rarity: Common
+  text: "When you play me, deal 6 to an enemy unit at a battlefield."
+- id: ogn-093-298
+  name: Smoke Screen
+  type: Spell
+  domains: [Mind]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -4 :rb_might: this turn, to a minimum of 1 :rb_might:."
+- id: ogn-094-298
+  name: Sprite Call
+  type: Spell
+  domains: [Mind]
+  energy: 3
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nPlay a ready 3 :rb_might: Sprite unit token with [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)"
+- id: ogn-095-298
+  name: Stupefy
+  type: Spell
+  domains: [Mind]
+  energy: 1
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit -1 :rb_might: this turn, to a minimum of 1 :rb_might:. Draw 1."
+- id: ogn-096-298
+  name: Watchful Sentry
+  type: Unit
+  domains: [Mind]
+  energy: 2
+  might: 1
+  tags: [Freljord]
+  rarity: Common
+  text: "[Deathknell] — Draw 1. (When I die, get the effect.)"
+- id: ogn-097-298
+  name: Blastcone Fae
+  type: Unit
+  domains: [Mind]
+  energy: 2
+  power: 1
+  might: 2
+  tags: [Fae, Bandle City]
+  rarity: Uncommon
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give a unit -2 :rb_might: this turn, to a minimum of 1 :rb_might:."
+- id: ogn-098-298
+  name: Energy Conduit
+  type: Gear
+  domains: [Mind]
+  energy: 3
+  rarity: Uncommon
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to.)"
+- id: ogn-099-298
+  name: Garbage Grabber
+  type: Gear
+  domains: [Mind]
+  energy: 2
+  rarity: Uncommon
+  text: "Recycle 3 from your trash, :rb_energy_1:, :rb_exhaust:: Draw 1."
+- id: ogn-100-298
+  name: Gemcraft Seer
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Mount Targon]
+  rarity: Uncommon
+  text: "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nOther friendly units have [Vision]."
+- id: ogn-101-298
+  name: Mushroom Pouch
+  type: Gear
+  domains: [Mind]
+  energy: 2
+  rarity: Uncommon
+  text: "At the start of your Beginning Phase, if you control a facedown card at a battlefield, draw 1."
+- id: ogn-102-298
+  name: Portal Rescue
+  type: Spell
+  domains: [Mind]
+  energy: 3
+  power: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nBanish a friendly unit, then play it to base, ignoring its cost."
+- id: ogn-103-298
+  name: Ravenbloom Student
+  type: Unit
+  domains: [Mind]
+  energy: 2
+  might: 2
+  tags: [Noxus]
+  rarity: Uncommon
+  text: "When you play a spell, give me +1 :rb_might: this turn."
+- id: ogn-104-298
+  name: Retreat
+  type: Spell
+  domains: [Mind]
+  energy: 1
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nReturn a friendly unit to its owner's hand. Its owner channels 1 rune exhausted."
+- id: ogn-105-298
+  name: Singularity
+  type: Spell
+  domains: [Mind]
+  energy: 6
+  power: 2
+  rarity: Uncommon
+  text: Deal 6 to each of up to two units.
+- id: ogn-106-298
+  name: Sprite Mother
+  type: Unit
+  domains: [Mind]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Fae]
+  rarity: Uncommon
+  text: "When you play me, play a ready 3 :rb_might: Sprite unit token with [Temporary] here. (Kill it at the start of its controller's Beginning Phase, before scoring.)"
+- id: ogn-107-298
+  name: Ava Achiever
+  type: Unit
+  domains: [Mind]
+  energy: 5
+  might: 4
+  tags: [Bandle City, Yordle]
+  rarity: Rare
+  text: "When I attack, you may pay :rb_rune_mind: to play a card with [Hidden] from your hand here, ignoring its cost."
+- id: ogn-108-298
+  name: Convergent Mutation
+  type: Spell
+  domains: [Mind]
+  energy: 2
+  power: 1
+  rarity: Rare
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit. This turn, increase its Might to the Might of another friendly unit."
+- id: ogn-109-298
+  name: "Dr. Mundo, Expert"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 8
+  power: 2
+  might: 6
+  tags: [Dr. Mundo, Zaun]
+  rarity: Rare
+  text: "My Might is increased by the number of cards in your trash.\nAt the start of your Beginning Phase, recycle 3 from your trash."
+- id: ogn-110-298
+  name: "Ekko, Recurrent"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Ekko, Zaun]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\n[Deathknell] — Recycle me to ready your runes. (When I die, get the effect.)"
+- id: ogn-111-298
+  name: "Heimerdinger, Inventor"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Yordle, Heimerdinger, Piltover]
+  rarity: Rare
+  text: "I have all :rb_exhaust: abilities of all friendly legends, units, and gear."
+- id: ogn-112-298
+  name: "Kai'Sa, Evolutionary"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Kai'Sa, The Void]
+  rarity: Rare
+  text: "[Ganking] (I can move from battlefield to battlefield.)\nWhen I conquer, you may play a spell from your trash with Energy cost less than your points without paying its Energy cost. Then recycle it. (You must still pay its Power cost.)"
+- id: ogn-113-298
+  name: "Malzahar, Fanatic"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 4
+  might: 3
+  tags: [Malzahar, The Void]
+  rarity: Rare
+  text: "Kill a friendly unit or gear, :rb_exhaust:: [Action] — [Add] :rb_rune_rainbow::rb_rune_rainbow:. (Use on your turn or in showdowns. Abilities that add resources can't be reacted to.)"
+- id: ogn-114-298
+  name: Progress Day
+  type: Spell
+  domains: [Mind]
+  energy: 6
+  power: 1
+  rarity: Rare
+  text: Draw 4.
+- id: ogn-115-298
+  name: Promising Future
+  type: Spell
+  domains: [Mind]
+  energy: 5
+  power: 1
+  rarity: Rare
+  text: "Each player looks at the top 5 cards of their Main Deck, chooses one, then recycles the rest. Starting with the next player, each player plays those cards, ignoring Energy costs. (They must still pay Power costs.)"
+- id: ogn-116-298
+  name: Thousand-Tailed Watcher
+  type: Unit
+  domains: [Mind]
+  energy: 7
+  power: 1
+  might: 7
+  tags: [Ionia]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\nWhen you play me, give enemy units -3 :rb_might: this turn, to a minimum of 1 :rb_might:."
+- id: ogn-117-298
+  name: "Viktor, Innovator"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Viktor, Zaun]
+  rarity: Rare
+  text: "When you play a card on an opponent's turn, play a 1 :rb_might: Recruit unit token in your base."
+- id: ogn-118-298
+  name: Wraith of Echoes
+  type: Unit
+  domains: [Mind]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [Spirit, Shadow Isles]
+  rarity: Rare
+  text: "The first time a friendly unit dies each turn, draw 1."
+- id: ogn-119-298
+  name: "Ahri, Inquisitive"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Ahri, Ionia]
+  rarity: Epic
+  text: "When I attack or defend, give an enemy unit here -2 :rb_might: this turn, to a minimum of 1 :rb_might:."
+  reprints: [ven-sp3-006]
+- id: ogn-120-298
+  name: Seal of Insight
+  type: Gear
+  domains: [Mind]
+  energy: 0
+  power: 1
+  rarity: Epic
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_rune_mind:. (Abilities that add resources can't be reacted to.)"
+- id: ogn-121-298
+  name: "Teemo, Strategist"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 2
+  power: 1
+  might: 2
+  tags: [Yordle, Teemo, Bandle City]
+  rarity: Epic
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen I defend or I'm played from [Hidden], reveal the top 5 cards of your Main Deck. Deal 1 to an enemy unit here for each card with [Hidden], then recycle them."
+- id: ogn-122-298
+  name: Time Warp
+  type: Spell
+  domains: [Mind]
+  energy: 10
+  power: 4
+  rarity: Epic
+  text: Take a turn after this one. Banish this.
+- id: ogn-123-298
+  name: Unchecked Power
+  type: Spell
+  domains: [Mind]
+  energy: 7
+  power: 2
+  rarity: Epic
+  text: "Exhaust all friendly units, then deal 12 to all units at battlefields."
+- id: ogn-124-298
+  name: Arena Bar
+  type: Gear
+  domains: [Body]
+  energy: 3
+  rarity: Common
+  text: ":rb_exhaust:: Buff an exhausted friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)"
+- id: ogn-125-298
+  name: Bilgewater Bully
+  type: Unit
+  domains: [Body]
+  energy: 6
+  might: 6
+  tags: [Bilgewater]
+  rarity: Common
+  text: "While I'm buffed, I have [Ganking]. (I can move from battlefield to battlefield.)"
+- id: ogn-126-298
+  name: Body Rune
+  type: Rune
+  supertype: Basic
+  domains: [Body]
+  rarity: Common
+  reprints: [ven-r04, rad-r04]
+- id: ogn-127-298
+  name: Cannon Barrage
+  type: Spell
+  domains: [Body]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nDeal 2 to all enemy units in combat."
+- id: ogn-128-298
+  name: Challenge
+  type: Spell
+  domains: [Body]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nChoose a friendly unit and an enemy unit. They deal damage equal to their Mights to each other."
+- id: ogn-129-298
+  name: Confront
+  type: Spell
+  domains: [Body]
+  energy: 2
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nUnits you play this turn enter ready. Draw 1."
+- id: ogn-130-298
+  name: Crackshot Corsair
+  type: Unit
+  domains: [Body]
+  energy: 3
+  might: 3
+  tags: [Pirate, Bilgewater]
+  rarity: Common
+  text: "When I attack, deal 1 to an enemy unit here."
+- id: ogn-131-298
+  name: Dune Drake
+  type: Unit
+  domains: [Body]
+  energy: 5
+  might: 5
+  tags: [Dragon, Shurima]
+  rarity: Common
+  text: "When I attack, give me +2 :rb_might: this turn if there is a ready enemy unit here."
+- id: ogn-132-298
+  name: First Mate
+  type: Unit
+  domains: [Body]
+  energy: 3
+  might: 3
+  tags: [Pirate, Bilgewater]
+  rarity: Common
+  text: "When you play me, ready another unit."
+- id: ogn-133-298
+  name: Flurry of Blades
+  type: Spell
+  domains: [Body]
+  energy: 1
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nDeal 1 to all units at battlefields."
+- id: ogn-134-298
+  name: Mobilize
+  type: Spell
+  domains: [Body]
+  energy: 2
+  rarity: Common
+  text: "Channel 1 rune exhausted. If you can't, draw 1."
+- id: ogn-135-298
+  name: Pakaa Cub
+  type: Unit
+  domains: [Body]
+  energy: 3
+  might: 3
+  tags: [Cat, Ixtal]
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)"
+- id: ogn-136-298
+  name: Pit Rookie
+  type: Unit
+  domains: [Body]
+  energy: 2
+  might: 2
+  tags: [Bilgewater]
+  rarity: Common
+  text: "When you play me, buff another friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)"
+- id: ogn-137-298
+  name: Stormclaw Ursine
+  type: Unit
+  domains: [Body]
+  energy: 7
+  might: 6
+  tags: [Freljord]
+  rarity: Common
+  text: "[Tank] (I must be assigned combat damage first.)\nWhen you play me, channel 1 rune exhausted."
+- id: ogn-138-298
+  name: Catalyst of Aeons
+  type: Spell
+  domains: [Body]
+  energy: 4
+  rarity: Uncommon
+  text: "Channel 2 runes exhausted. If you couldn't channel 2 runes this way, draw 1."
+- id: ogn-139-298
+  name: Cithria of Cloudfield
+  type: Unit
+  domains: [Body]
+  energy: 2
+  might: 1
+  tags: [Elite, Demacia]
+  rarity: Uncommon
+  text: "When you play another unit, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)"
+- id: ogn-140-298
+  name: Herald of Scales
+  type: Unit
+  domains: [Body]
+  energy: 4
+  might: 3
+  tags: [Mount Targon]
+  rarity: Uncommon
+  text: "Your Dragons' Energy costs are reduced by :rb_energy_2:, to a minimum of :rb_energy_1:."
+- id: ogn-141-298
+  name: Kinkou Monk
+  type: Unit
+  domains: [Body]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Ionia]
+  rarity: Uncommon
+  text: "When you play me, buff up to two other friendly units. (Each one that doesn't have a buff gets a +1 :rb_might: buff.)"
+- id: ogn-142-298
+  name: Mountain Drake
+  type: Unit
+  domains: [Body]
+  energy: 9
+  might: 10
+  tags: [Dragon]
+  rarity: Uncommon
+- id: ogn-143-298
+  name: Pirate's Haven
+  type: Gear
+  domains: [Body]
+  energy: 3
+  rarity: Uncommon
+  text: "When you ready a friendly unit, give it +1 :rb_might: this turn."
+- id: ogn-144-298
+  name: Spoils of War
+  type: Spell
+  domains: [Body]
+  energy: 4
+  power: 1
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nIf an enemy unit has died this turn, this costs :rb_energy_2: less.\nDraw 2."
+- id: ogn-145-298
+  name: Unyielding Spirit
+  type: Spell
+  domains: [Body]
+  energy: 1
+  power: 1
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nPrevent all spell and ability damage this turn."
+- id: ogn-146-298
+  name: Wallop
+  type: Spell
+  domains: [Body]
+  energy: 2
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nAs you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.\nReady a unit."
+- id: ogn-147-298
+  name: Wildclaw Shaman
+  type: Unit
+  domains: [Body]
+  energy: 4
+  might: 3
+  tags: [Freljord]
+  rarity: Uncommon
+  text: "When you play me, you may spend a buff to buff me and ready me. (If I don't have a buff, I get a +1 :rb_might: buff.)"
+- id: ogn-148-298
+  name: "Anivia, Primal"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 7
+  power: 2
+  might: 8
+  tags: [Bird, Anivia, Freljord]
+  rarity: Rare
+  text: "When I attack, deal 3 to all enemy units here."
+- id: ogn-149-298
+  name: Carnivorous Snapvine
+  type: Unit
+  domains: [Body]
+  energy: 5
+  power: 2
+  might: 6
+  tags: [Shadow Isles]
+  rarity: Rare
+  text: "When you play me, choose an enemy unit at a battlefield. We deal damage equal to our Mights to each other."
+- id: ogn-150-298
+  name: Kraken Hunter
+  type: Unit
+  domains: [Body]
+  energy: 3
+  power: 2
+  might: 5
+  tags: [Pirate, Bilgewater]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\n[Assault] (+1 :rb_might: while I'm an attacker.)\nAs you play me, you may spend any number of buffs as an additional cost. Reduce my cost by :rb_rune_body: for each buff you spend."
+- id: ogn-151-298
+  name: "Lee Sin, Centered"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 6
+  might: 6
+  tags: [Lee Sin, Ionia]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\nOther buffed friendly units at my battlefield have +2 :rb_might:."
+- id: ogn-152-298
+  name: Mistfall
+  type: Gear
+  domains: [Body]
+  energy: 3
+  rarity: Rare
+  text: "When you buff a friendly unit, you may pay :rb_rune_body: and exhaust this to ready it."
+- id: ogn-153-298
+  name: Overt Operation
+  type: Spell
+  domains: [Body]
+  energy: 5
+  power: 2
+  rarity: Rare
+  text: "[Action] (Play on your turn or in showdowns.)\nFor each friendly unit, you may spend its buff to ready it. Then buff all friendly units. (Each one that doesn't have a buff gets a +1 :rb_might: buff.)"
+- id: ogn-154-298
+  name: Primal Strength
+  type: Spell
+  domains: [Body]
+  energy: 4
+  power: 1
+  rarity: Rare
+  text: "[Action] (Play on your turn or in showdowns.)\nGive a unit +7 :rb_might: this turn."
+- id: ogn-155-298
+  name: "Qiyana, Victorious"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Qiyana, Ixtal]
+  rarity: Rare
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen I conquer, draw 1 or channel 1 rune exhausted."
+- id: ogn-156-298
+  name: Sabotage
+  type: Spell
+  domains: [Body]
+  energy: 1
+  power: 1
+  rarity: Rare
+  text: "Choose an opponent. They reveal their hand. Choose a non-unit card from it, and recycle that card."
+- id: ogn-157-298
+  name: "Udyr, Wildman"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Udyr, Freljord]
+  rarity: Rare
+  text: "Spend my buff: Choose one you've not chosen this turn —\n• Deal 2 to a unit at a battlefield.\n• Stun a unit at a battlefield.\n• Ready me.\n• Give me [Ganking] this turn."
+- id: ogn-158-298
+  name: "Volibear, Imposing"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 12
+  power: 2
+  might: 10
+  tags: [Volibear, Freljord]
+  rarity: Rare
+  text: "[Shield 3] (+3 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nWhen an opponent moves to a battlefield other than mine, draw 1. (Bases are not battlefields.)"
+- id: ogn-159-298
+  name: "Warwick, Hunter"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [Dog, Warwick, Zaun]
+  rarity: Rare
+  text: "I enter ready.\nWhen I attack, kill all damaged enemy units here."
+- id: ogn-160-298
+  name: Dazzling Aurora
+  type: Gear
+  domains: [Body]
+  energy: 9
+  power: 2
+  rarity: Epic
+  text: "At the end of your turn, reveal cards from the top of your Main Deck until you reveal a unit. Play it, ignoring its cost, and recycle the rest."
+- id: ogn-161-298
+  name: Deadbloom Predator
+  type: Unit
+  domains: [Body]
+  energy: 8
+  power: 2
+  might: 8
+  tags: [Shadow Isles]
+  rarity: Epic
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nYou may play me to an occupied enemy battlefield."
+- id: ogn-162-298
+  name: "Miss Fortune, Captain"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Pirate, Miss Fortune, Bilgewater]
+  rarity: Epic
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\n[Ganking] (I can move from battlefield to battlefield.)\nThe first time I move each turn, you may ready something else that's exhausted."
+- id: ogn-163-298
+  name: Seal of Strength
+  type: Gear
+  domains: [Body]
+  energy: 0
+  power: 1
+  rarity: Epic
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_rune_body:. (Abilities that add resources can't be reacted to.)"
+- id: ogn-164-298
+  name: "Sett, Brawler"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 5
+  power: 1
+  might: 4
+  tags: [Sett, Ionia]
+  rarity: Epic
+  text: "When I'm played and when I conquer, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)\nSpend my buff: Give me +4 :rb_might: this turn."
+  reprints: [ven-sp4-006]
+- id: ogn-165-298
+  name: Cemetery Attendant
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Dog, Shadow Isles]
+  rarity: Common
+  text: "When you play me, return a unit from your trash to your hand."
+- id: ogn-166-298
+  name: Chaos Rune
+  type: Rune
+  supertype: Basic
+  domains: [Chaos]
+  rarity: Common
+  reprints: [ven-r05, rad-r05]
+- id: ogn-167-298
+  name: Ember Monk
+  type: Unit
+  domains: [Chaos]
+  energy: 4
+  might: 4
+  tags: [Bandle City]
+  rarity: Common
+  text: "When you play a card from [Hidden], give me +2 :rb_might: this turn."
+- id: ogn-168-298
+  name: Fight or Flight
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nMove a unit from a battlefield to its base."
+- id: ogn-169-298
+  name: Gust
+  type: Spell
+  domains: [Chaos]
+  energy: 1
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nReturn a unit at a battlefield with 3 :rb_might: or less to its owner's hand."
+- id: ogn-170-298
+  name: Morbid Return
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nReturn a unit from your trash to your hand."
+- id: ogn-171-298
+  name: Mystic Poro
+  type: Unit
+  domains: [Chaos]
+  energy: 2
+  might: 2
+  tags: [Poro]
+  rarity: Common
+  text: "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)"
+- id: ogn-172-298
+  name: Rebuke
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  power: 2
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nReturn a unit at a battlefield to its owner's hand."
+- id: ogn-173-298
+  name: Ride the Wind
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nMove a friendly unit and ready it."
+- id: ogn-174-298
+  name: Sai Scout
+  type: Unit
+  domains: [Chaos]
+  energy: 6
+  might: 5
+  tags: [Shurima]
+  rarity: Common
+  text: "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nYou may play me to an open battlefield."
+- id: ogn-175-298
+  name: Shipyard Skulker
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  might: 3
+  tags: [Pirate, Bilgewater]
+  rarity: Common
+- id: ogn-176-298
+  name: Sneaky Deckhand
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  might: 2
+  tags: [Pirate, Bilgewater]
+  rarity: Common
+  text: You may play me to an open battlefield.
+- id: ogn-177-298
+  name: Stealthy Pursuer
+  type: Unit
+  domains: [Chaos]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Shurima]
+  rarity: Common
+  text: "When a friendly unit moves from my location, I may be moved with it."
+- id: ogn-178-298
+  name: Undercover Agent
+  type: Unit
+  domains: [Chaos]
+  energy: 5
+  power: 1
+  might: 5
+  rarity: Common
+  text: "[Deathknell] — Discard 2, then draw 2. (When I die, get the effect.)"
+- id: ogn-179-298
+  name: Acceptable Losses
+  type: Spell
+  domains: [Chaos]
+  energy: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nEach player kills one of their gear."
+- id: ogn-180-298
+  name: Fading Memories
+  type: Spell
+  domains: [Chaos]
+  energy: 4
+  power: 1
+  rarity: Uncommon
+  text: "Give a unit at a battlefield or a gear [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)"
+- id: ogn-181-298
+  name: Pack of Wonders
+  type: Gear
+  domains: [Chaos]
+  energy: 2
+  rarity: Uncommon
+  text: ":rb_exhaust:: Return another friendly gear, unit, or [Hidden] card to its owner's hand."
+- id: ogn-182-298
+  name: Scrapheap
+  type: Gear
+  domains: [Chaos]
+  energy: 2
+  rarity: Uncommon
+  text: "When this is played, discarded, or killed, draw 1."
+- id: ogn-183-298
+  name: Stacked Deck
+  type: Spell
+  domains: [Chaos]
+  energy: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nLook at the top 3 cards of your Main Deck. Put 1 into your hand and recycle the rest."
+- id: ogn-184-298
+  name: The Syren
+  type: Gear
+  domains: [Chaos]
+  energy: 2
+  rarity: Uncommon
+  text: ":rb_energy_1:, :rb_exhaust:: Move a friendly unit at a battlefield to your base."
+- id: ogn-185-298
+  name: Traveling Merchant
+  type: Unit
+  domains: [Chaos]
+  energy: 2
+  might: 2
+  tags: [Bilgewater]
+  rarity: Uncommon
+  text: "When I move, discard 1, then draw 1."
+- id: ogn-186-298
+  name: Treasure Trove
+  type: Gear
+  domains: [Chaos]
+  energy: 2
+  rarity: Uncommon
+  text: "When this leaves the board, draw 1 and channel 1 rune exhausted.\n:rb_rune_chaos:, :rb_exhaust:: Kill this."
+- id: ogn-187-298
+  name: Whirlwind
+  type: Spell
+  domains: [Chaos]
+  energy: 4
+  power: 1
+  rarity: Uncommon
+  text: "Starting with the next player, each player may return a unit to its owner's hand."
+- id: ogn-188-298
+  name: Zaunite Bouncer
+  type: Unit
+  domains: [Chaos]
+  energy: 4
+  power: 2
+  might: 2
+  tags: [Zaun]
+  rarity: Uncommon
+  text: "When you play me, return another unit at a battlefield to its owner's hand."
+- id: ogn-189-298
+  name: "Kayn, Unleashed"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Kayn, Ionia]
+  rarity: Rare
+  text: "[Ganking] (I can move from battlefield to battlefield.)\nIf I have moved twice this turn, I don't take damage."
+- id: ogn-190-298
+  name: "Kog'Maw, Caustic"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  might: 1
+  tags: [Kog'Maw, The Void]
+  rarity: Rare
+  text: "[Deathknell] — Deal 4 to all units at my battlefield. (When I die, get the effect.)"
+- id: ogn-191-298
+  name: Maddened Marauder
+  type: Unit
+  domains: [Chaos]
+  energy: 5
+  might: 4
+  tags: [Pirate, Bilgewater]
+  rarity: Rare
+  text: "[Tank] (I must be assigned combat damage first.)\nWhen you play me, move a unit from a battlefield to its base."
+- id: ogn-192-298
+  name: Mindsplitter
+  type: Unit
+  domains: [Chaos]
+  energy: 7
+  power: 2
+  might: 7
+  tags: [Dragon, Mount Targon]
+  rarity: Rare
+  text: "When you play me, choose an opponent. They reveal their hand. Choose a card from it, and they discard that card."
+- id: ogn-193-298
+  name: "Miss Fortune, Buccaneer"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Pirate, Miss Fortune, Bilgewater]
+  rarity: Rare
+  text: "You may play me to an open battlefield.\nFriendly units may be played to open battlefields."
+- id: ogn-194-298
+  name: "Nocturne, Horrifying"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Nocturne]
+  rarity: Rare
+  text: "[Ganking] (I can move from battlefield to battlefield.)\nWhen you look at cards from the top of your deck (and don't draw them) and see me, you may play me for :rb_rune_rainbow:."
+- id: ogn-195-298
+  name: Rhasa the Sunderer
+  type: Unit
+  domains: [Chaos]
+  energy: 10
+  power: 1
+  might: 6
+  tags: [Spirit, Shadow Isles]
+  rarity: Rare
+  text: "I cost :rb_energy_1: less for each card in your trash."
+- id: ogn-196-298
+  name: Soulgorger
+  type: Unit
+  domains: [Chaos]
+  energy: 8
+  power: 2
+  might: 5
+  tags: [Spirit, Shadow Isles]
+  rarity: Rare
+  text: "When you play me, you may play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)"
+- id: ogn-197-298
+  name: "Teemo, Scout"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 2
+  might: 1
+  tags: [Yordle, Teemo, Bandle City]
+  rarity: Rare
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, give me +3 :rb_might: this turn."
+- id: ogn-198-298
+  name: The Harrowing
+  type: Spell
+  domains: [Chaos]
+  energy: 6
+  power: 2
+  rarity: Rare
+  text: "Play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)"
+- id: ogn-199-298
+  name: Tideturner
+  type: Unit
+  domains: [Chaos]
+  energy: 2
+  might: 2
+  tags: [Bilgewater]
+  rarity: Rare
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, you may choose a friendly unit. Move me to its location and it to my original location."
+- id: ogn-200-298
+  name: "Twisted Fate, Gambler"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 4
+  might: 4
+  tags: [Twisted Fate, Bilgewater]
+  rarity: Rare
+  text: "When I attack, reveal the top rune of your rune deck, then recycle it. Do one of the following based on its domain:\n• :rb_rune_fury: — Deal 2 to an enemy unit here and 1 to all other enemy units here.\n• :rb_rune_mind: — Draw 1.\n• :rb_rune_order: — Stun an enemy unit."
+- id: ogn-201-298
+  name: Invert Timelines
+  type: Spell
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  rarity: Epic
+  text: "Each player discards their hand, then draws 4."
+- id: ogn-202-298
+  name: "Jinx, Rebel"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Jinx, Zaun]
+  rarity: Epic
+  text: "When you discard one or more cards, ready me and give me +1 :rb_might: this turn."
+- id: ogn-203-298
+  name: Possession
+  type: Spell
+  domains: [Chaos]
+  energy: 8
+  power: 3
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nChoose an enemy unit at a battlefield. Take control of it and recall it. (Send it to your base. This isn't a move.)"
+- id: ogn-204-298
+  name: Seal of Discord
+  type: Gear
+  domains: [Chaos]
+  energy: 0
+  power: 1
+  rarity: Epic
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_rune_chaos:. (Abilities that add resources can't be reacted to.)"
+- id: ogn-205-298
+  name: "Yasuo, Windrider"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 5
+  power: 1
+  might: 4
+  tags: [Yasuo, Ionia]
+  rarity: Epic
+  text: "[Ganking] (I can move from battlefield to battlefield.)\nThe third time I move in a turn, you score 1 point."
+- id: ogn-206-298
+  name: Back to Back
+  type: Spell
+  domains: [Order]
+  energy: 3
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive two friendly units each +2 :rb_might: this turn."
+- id: ogn-207-298
+  name: Call to Glory
+  type: Spell
+  domains: [Order]
+  energy: 3
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nAs you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.\nGive a unit +3 :rb_might: this turn."
+- id: ogn-208-298
+  name: Cruel Patron
+  type: Unit
+  domains: [Order]
+  energy: 4
+  might: 6
+  tags: [Noxus]
+  rarity: Common
+  text: "As an additional cost to play me, kill a friendly unit."
+- id: ogn-209-298
+  name: Cull the Weak
+  type: Spell
+  domains: [Order]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: Each player kills one of their units.
+- id: ogn-210-298
+  name: Daring Poro
+  type: Unit
+  domains: [Order]
+  energy: 2
+  might: 2
+  tags: [Poro]
+  rarity: Common
+  text: "[Assault] (+1 :rb_might: while I'm an attacker.)"
+- id: ogn-211-298
+  name: Faithful Manufactor
+  type: Unit
+  domains: [Order]
+  energy: 3
+  might: 2
+  tags: [Piltover]
+  rarity: Common
+  text: "When you play me, play a 1 :rb_might: Recruit unit token here."
+- id: ogn-212-298
+  name: Forge of the Future
+  type: Gear
+  domains: [Order]
+  energy: 2
+  rarity: Common
+  text: "When you play this, play a 1 :rb_might: Recruit unit token at your base.\nKill this: Recycle up to 4 cards from trashes."
+- id: ogn-213-298
+  name: Hidden Blade
+  type: Spell
+  domains: [Order]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield. Its controller draws 2."
+- id: ogn-214-298
+  name: Order Rune
+  type: Rune
+  supertype: Basic
+  domains: [Order]
+  rarity: Common
+  reprints: [ven-r06, rad-r06]
+- id: ogn-215-298
+  name: Petty Officer
+  type: Unit
+  domains: [Order]
+  energy: 5
+  might: 5
+  tags: [Pirate, Bilgewater]
+  rarity: Common
+  text: "[Assault] (+1 :rb_might: while I'm an attacker.)"
+- id: ogn-216-298
+  name: Soaring Scout
+  type: Unit
+  domains: [Order]
+  energy: 2
+  might: 1
+  tags: [Bird, Freljord]
+  rarity: Common
+  text: "[Deathknell] — Channel 1 rune exhausted. (When I die, get the effect.)"
+- id: ogn-217-298
+  name: Trifarian Gloryseeker
+  type: Unit
+  domains: [Order]
+  energy: 2
+  might: 2
+  tags: [Trifarian, Noxus]
+  rarity: Common
+  text: "[Legion] — When you play me, buff me. (If I don't have a buff, I get a +1 :rb_might: buff. Get the effect if you've played another card this turn.)"
+- id: ogn-218-298
+  name: Vanguard Captain
+  type: Unit
+  domains: [Order]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Elite, Demacia]
+  rarity: Common
+  text: "[Legion] — When you play me, play two 1 :rb_might: Recruit unit tokens here. (Get the effect if you've played another card this turn.)"
+- id: ogn-219-298
+  name: Vanguard Sergeant
+  type: Unit
+  domains: [Order]
+  energy: 4
+  might: 4
+  tags: [Elite, Demacia]
+  rarity: Common
+- id: ogn-220-298
+  name: Facebreaker
+  type: Spell
+  domains: [Order]
+  energy: 2
+  rarity: Uncommon
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nStun a friendly unit and an enemy unit at the same battlefield. (They don't deal combat damage this turn.)"
+- id: ogn-221-298
+  name: Imperial Decree
+  type: Spell
+  domains: [Order]
+  energy: 5
+  power: 2
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nWhen any unit takes damage this turn, kill it."
+- id: ogn-222-298
+  name: Noxian Drummer
+  type: Unit
+  domains: [Order]
+  energy: 3
+  might: 3
+  tags: [Trifarian, Noxus]
+  rarity: Uncommon
+  text: "When I move to a battlefield, play a 1 :rb_might: Recruit unit token here. (It is also at the battlefield.)"
+- id: ogn-223-298
+  name: Peak Guardian
+  type: Unit
+  domains: [Order]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [Mount Targon]
+  rarity: Uncommon
+  text: "When you play me, buff me. Then, if I am at a battlefield, buff all other friendly units there. (To buff a unit, give it a +1 :rb_might: buff if it doesn't already have one.)"
+- id: ogn-224-298
+  name: Salvage
+  type: Spell
+  domains: [Order]
+  energy: 2
+  power: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nYou may kill a gear. Draw 1."
+- id: ogn-225-298
+  name: Solari Chief
+  type: Unit
+  domains: [Order]
+  energy: 5
+  power: 1
+  might: 4
+  tags: [Mount Targon]
+  rarity: Uncommon
+  text: "When you play me, choose an enemy unit. If it is stunned, kill it. Otherwise, stun it. (It doesn't deal combat damage this turn.)"
+- id: ogn-226-298
+  name: Spectral Matron
+  type: Unit
+  domains: [Order]
+  energy: 4
+  power: 2
+  might: 4
+  tags: [Spirit, Shadow Isles]
+  rarity: Uncommon
+  text: "When you play me, you may play a unit costing no more than :rb_energy_3: and no more than :rb_rune_rainbow: from your trash, ignoring its cost."
+- id: ogn-227-298
+  name: Symbol of the Solari
+  type: Gear
+  domains: [Order]
+  energy: 1
+  rarity: Uncommon
+  text: "If a combat where you are the attacker ends in a tie, recall ALL units instead. (Send them to base. This isn't a move. Ties are calculated after combat damage is dealt.)"
+- id: ogn-228-298
+  name: Vanguard Helm
+  type: Gear
+  domains: [Order]
+  energy: 2
+  rarity: Uncommon
+  text: "When a buffed friendly unit dies, buff another friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)"
+- id: ogn-229-298
+  name: Vengeance
+  type: Spell
+  domains: [Order]
+  energy: 4
+  power: 2
+  rarity: Uncommon
+  text: Kill a unit.
+- id: ogn-230-298
+  name: Albus Ferros
+  type: Unit
+  domains: [Order]
+  energy: 4
+  might: 3
+  tags: [Piltover]
+  rarity: Rare
+  text: "When you play me, spend any number of buffs. For each buff spent, channel 1 rune exhausted."
+- id: ogn-231-298
+  name: Commander Ledros
+  type: Unit
+  domains: [Order]
+  energy: 6
+  power: 4
+  might: 8
+  tags: [Spirit, Shadow Isles]
+  rarity: Rare
+  text: "As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by :rb_rune_order: for each killed this way.\n[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\n[Ganking] (I can move from battlefield to battlefield.)"
+- id: ogn-232-298
+  name: "Fiora, Victorious"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 4
+  might: 4
+  tags: [Fiora, Demacia]
+  rarity: Rare
+  text: "While I'm [Mighty], I have [Deflect], [Ganking], and [Shield]. (I'm Mighty while I have 5+ :rb_might:.)"
+- id: ogn-233-298
+  name: Grand Strategem
+  type: Spell
+  domains: [Order]
+  energy: 6
+  power: 3
+  rarity: Rare
+  text: "[Action] (Play on your turn or in showdowns.)\nGive friendly units +5 :rb_might: this turn."
+- id: ogn-234-298
+  name: Harnessed Dragon
+  type: Unit
+  domains: [Order]
+  energy: 8
+  power: 2
+  might: 6
+  tags: [Dragon, Demacia]
+  rarity: Rare
+  text: "When you play me, kill an enemy unit."
+- id: ogn-235-298
+  name: "Karma, Channeler"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Karma, Ionia]
+  rarity: Rare
+  text: "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)\nWhen you recycle one or more cards, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff. Runes aren't cards.)"
+- id: ogn-236-298
+  name: "Karthus, Eternal"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Spirit, Karthus, Shadow Isles]
+  rarity: Rare
+  text: "Your [Deathknell] effects trigger an additional time."
+- id: ogn-237-298
+  name: King's Edict
+  type: Spell
+  domains: [Order]
+  energy: 6
+  power: 2
+  rarity: Rare
+  text: "Starting with the next player, each other player chooses a unit you don't control that hasn't been chosen for this spell. Kill those units."
+- id: ogn-238-298
+  name: "Leona, Determined"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Leona, Mount Targon]
+  rarity: Rare
+  text: "[Shield] (+1 :rb_might: while I'm a defender.)\nWhen I attack, stun an enemy unit here. (It doesn't deal combat damage this turn.)"
+- id: ogn-239-298
+  name: Machine Evangel
+  type: Unit
+  domains: [Order]
+  energy: 5
+  power: 1
+  might: 4
+  tags: [Piltover]
+  rarity: Rare
+  text: "[Deathknell] — Play three 1 :rb_might: Recruit unit tokens into your base. (When I die, get the effect.)"
+- id: ogn-240-298
+  name: "Sett, Kingpin"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 4
+  power: 1
+  might: 5
+  tags: [Sett, Ionia]
+  rarity: Rare
+  text: "[Tank] (I must be assigned combat damage first.)\nI get +1 :rb_might: for each buffed friendly unit at my battlefield."
+- id: ogn-241-298
+  name: "Shen, Kinkou"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Shen, Ionia]
+  rarity: Rare
+  text: "[Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.)\n[Shield 2] (+2 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)"
+- id: ogn-242-298
+  name: Baited Hook
+  type: Gear
+  domains: [Order]
+  energy: 3
+  rarity: Epic
+  text: ":rb_energy_1::rb_rune_order:, :rb_exhaust:: Kill a friendly unit. Look at the top 5 cards of your Main Deck. You may banish a unit from among them that has Might up to 1 more than the killed unit and play it, ignoring its cost. Then recycle the rest."
+- id: ogn-243-298
+  name: "Darius, Executioner"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Trifarian, Darius, Noxus]
+  rarity: Epic
+  text: "[Legion] — When you play me, ready me. (Get the effect if you've played another card this turn)\nOther friendly units have +1 :rb_might: here."
+- id: ogn-244-298
+  name: Divine Judgment
+  type: Spell
+  domains: [Order]
+  energy: 7
+  power: 2
+  rarity: Epic
+  text: "Each player chooses 2 units, 2 gear, 2 runes, and 2 cards in their hands. Recycle the rest."
+- id: ogn-245-298
+  name: Seal of Unity
+  type: Gear
+  domains: [Order]
+  energy: 0
+  power: 1
+  rarity: Epic
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_rune_order:. (Abilities that add resources can't be reacted to.)"
+- id: ogn-246-298
+  name: "Viktor, Leader"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Viktor, Zaun]
+  rarity: Epic
+  text: "When another non-Recruit unit you control dies, play a 1 :rb_might: Recruit unit token into your base."
+- id: ogn-247-298
+  name: "Kai'Sa, Daughter of the Void"
+  type: Legend
+  domains: [Fury, Mind]
+  tags: [Kai'Sa]
+  rarity: Rare
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play spells. (Abilities that add resources can't be reacted to.)"
+- id: ogn-248-298
+  name: Icathian Rain
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Mind]
+  energy: 7
+  power: 3
+  tags: [Kai'Sa]
+  rarity: Epic
+  text: "Do this 6 times: Deal 2 to a unit. (You can choose different units)."
+- id: ogn-249-298
+  name: "Volibear, Relentless Storm"
+  type: Legend
+  domains: [Fury, Body]
+  tags: [Volibear]
+  rarity: Rare
+  text: "When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)"
+- id: ogn-250-298
+  name: Stormbringer
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Body]
+  energy: 6
+  power: 2
+  tags: [Volibear]
+  rarity: Epic
+  text: "Choose a friendly unit in your base. Deal damage equal to its Might to all enemy units at a battlefield, then move your unit there."
+- id: ogn-251-298
+  name: "Jinx, Loose Cannon"
+  type: Legend
+  domains: [Fury, Chaos]
+  tags: [Jinx]
+  rarity: Rare
+  text: "At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand."
+- id: ogn-252-298
+  name: Super Mega Death Rocket!
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Chaos]
+  energy: 4
+  power: 1
+  tags: [Jinx]
+  rarity: Epic
+  text: "Deal 5 to a unit.\nWhen you conquer, you may discard 1 to return this from your trash to your hand."
+- id: ogn-253-298
+  name: "Darius, Hand of Noxus"
+  type: Legend
+  domains: [Fury, Order]
+  tags: [Darius]
+  rarity: Rare
+  text: ":rb_exhaust:: [Reaction], [Legion] — [Add] :rb_energy_1:. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)"
+- id: ogn-254-298
+  name: Noxian Guillotine
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Order]
+  energy: 4
+  power: 1
+  tags: [Darius]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nChoose a unit. Kill it the next time it takes damage this turn.\n[Legion] — Kill it now instead. (Get the effect if you've played another card this turn.)"
+- id: ogn-255-298
+  name: "Ahri, Nine-Tailed Fox"
+  type: Legend
+  domains: [Calm, Mind]
+  tags: [Ahri]
+  rarity: Rare
+  text: "When an enemy unit attacks a battlefield you control, give it -1 :rb_might: this turn, to a minimum of 1 :rb_might:."
+- id: ogn-256-298
+  name: Fox-Fire
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Mind]
+  energy: 3
+  tags: [Ahri]
+  rarity: Epic
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nKill any number of units at a battlefield with total Might 4 or less."
+- id: ogn-257-298
+  name: "Lee Sin, Blind Monk"
+  type: Legend
+  domains: [Calm, Body]
+  tags: [Lee Sin]
+  rarity: Rare
+  text: ":rb_energy_1:, :rb_exhaust:: Buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)"
+- id: ogn-258-298
+  name: Dragon's Rage
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Body]
+  energy: 4
+  power: 1
+  tags: [Lee Sin]
+  rarity: Epic
+  text: Move an enemy unit. Then choose another enemy unit at its destination. They deal damage equal to their Mights to each other.
+- id: ogn-259-298
+  name: "Yasuo, Unforgiven"
+  type: Legend
+  domains: [Calm, Chaos]
+  tags: [Yasuo]
+  rarity: Rare
+  text: ":rb_energy_2:, :rb_exhaust:: Move a friendly unit to or from your base."
+- id: ogn-260-298
+  name: Last Breath
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Chaos]
+  energy: 3
+  power: 2
+  tags: [Yasuo]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nReady a friendly unit. It deals damage equal to its Might to an enemy unit at a battlefield."
+- id: ogn-261-298
+  name: "Leona, Radiant Dawn"
+  type: Legend
+  domains: [Calm, Order]
+  tags: [Leona]
+  rarity: Rare
+  text: "When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)"
+- id: ogn-262-298
+  name: Zenith Blade
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Order]
+  energy: 3
+  power: 2
+  tags: [Leona]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nStun an enemy unit at a battlefield. You may move a friendly unit to that enemy unit's battlefield. (A stunned unit doesn't deal combat damage this turn.)"
+- id: ogn-263-298
+  name: "Teemo, Swift Scout"
+  type: Legend
+  domains: [Mind, Chaos]
+  tags: [Teemo]
+  rarity: Rare
+  text: "You may pay :rb_energy_1: to hide a card with [Hidden] instead of :rb_rune_rainbow:.\n:rb_energy_1:, :rb_exhaust:: Put a Teemo unit you own into your hand from your Champion Zone or the board."
+- id: ogn-264-298
+  name: Guerilla Warfare
+  type: Spell
+  supertype: Signature
+  domains: [Mind, Chaos]
+  energy: 2
+  power: 1
+  tags: [Teemo]
+  rarity: Epic
+  text: "Return up to two cards with [Hidden] from your trash to your hand. You can hide ignoring costs this turn."
+- id: ogn-265-298
+  name: "Viktor, Herald of the Arcane"
+  type: Legend
+  domains: [Mind, Order]
+  tags: [Viktor]
+  rarity: Rare
+  text: ":rb_energy_1:, :rb_exhaust:: Play a 1 :rb_might: Recruit unit token."
+- id: ogn-266-298
+  name: Siphon Power
+  type: Spell
+  supertype: Signature
+  domains: [Mind, Order]
+  energy: 2
+  power: 1
+  tags: [Viktor]
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a battlefield. Give friendly units there +1 :rb_might: this turn and enemy units there -1 :rb_might: this turn, to a minimum of 1 :rb_might:."
+- id: ogn-267-298
+  name: "Miss Fortune, Bounty Hunter"
+  type: Legend
+  domains: [Body, Chaos]
+  tags: [Miss Fortune]
+  rarity: Rare
+  text: ":rb_exhaust:: Give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)"
+- id: ogn-268-298
+  name: Bullet Time
+  type: Spell
+  supertype: Signature
+  domains: [Body, Chaos]
+  energy: 1
+  tags: [Miss Fortune]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nPay any amount of :rb_rune_rainbow: to deal that much damage to all enemy units at a battlefield."
+- id: ogn-269-298
+  name: "Sett, The Boss"
+  type: Legend
+  domains: [Body, Order]
+  tags: [Sett]
+  rarity: Rare
+  text: "When a buffed unit you control would die, you may pay :rb_rune_rainbow: and exhaust me to spend its buff and recall it exhausted instead. (Send it to base. This isn't a move.)\nWhen you conquer, ready me."
+- id: ogn-270-298
+  name: Showstopper
+  type: Spell
+  supertype: Signature
+  domains: [Body, Order]
+  energy: 1
+  power: 1
+  tags: [Sett]
+  rarity: Epic
+  text: "Buff a friendly unit in your base, then move it to a battlefield. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)"
+- id: ogn-271-298
+  name: "Recruit (DE)"
+  type: Unit
+  supertype: Token
+  domains: [Colorless]
+  might: 1
+  tags: [Recruit]
+  rarity: Common
+  reprints: [ogn-272-298, ogn-273-298, ven-t04]
+- id: ogn-274-298
+  name: Sprite
+  type: Unit
+  supertype: Token
+  domains: [Colorless]
+  might: 3
+  tags: [Fae]
+  rarity: Common
+  text: "[Temporary] (Kill me at the start of your Beginning Phase, before scoring.)"
+  reprints: [unl-t07]
+- id: ogn-275-298
+  name: Altar to Unity
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, play a 1 :rb_might: Recruit unit token in your base."
+- id: ogn-276-298
+  name: Aspirant's Climb
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: Increase the points needed to win the game by 1.
+- id: ogn-277-298
+  name: Back-Alley Bar
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When a unit moves from here, give it +1 :rb_might: this turn."
+- id: ogn-278-298
+  name: Bandle Tree
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: You may hide an additional card here.
+- id: ogn-279-298
+  name: Fortified Position
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you defend here, choose a unit. It gains [Shield 2] this combat. (+2 :rb_might: while it's a defender.)"
+- id: ogn-280-298
+  name: Grove of the God-Willow
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, draw 1."
+- id: ogn-281-298
+  name: Hallowed Tomb
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, you may return your Chosen Champion from your trash to your Champion Zone if it is empty."
+- id: ogn-282-298
+  name: Monastery of Hirana
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, you may spend a buff to draw 1."
+- id: ogn-283-298
+  name: Navori Fighting Pit
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, buff a unit here. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)"
+- id: ogn-284-298
+  name: Obelisk of Power
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "At the start of each player's first Beginning Phase, that player channels 1 rune."
+- id: ogn-285-298
+  name: Reaver's Row
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you defend here, you may move a friendly unit here to base."
+- id: ogn-286-298
+  name: Reckoner's Arena
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, activate the conquer effects of units here."
+- id: ogn-287-298
+  name: Sigil of the Storm
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, recycle one of your runes."
+- id: ogn-288-298
+  name: Startipped Peak
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, you may channel 1 rune exhausted."
+- id: ogn-289-298
+  name: Targon's Peak
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, ready 2 runes at the end of this turn."
+- id: ogn-290-298
+  name: The Arena's Greatest
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "At the start of each player's first Beginning Phase, that player gains 1 point."
+- id: ogn-291-298
+  name: The Candlelit Sanctum
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, look at the top two cards of your Main Deck. You may recycle one or both of them. Put those you don't back in any order."
+- id: ogn-292-298
+  name: The Dreaming Tree
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1."
+- id: ogn-293-298
+  name: The Grand Plaza
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, if you have 7+ units here, you win the game."
+- id: ogn-294-298
+  name: Trifarian War Camp
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "Units here have +1 :rb_might:. (This includes attackers.)"
+- id: ogn-295-298
+  name: Vilemaw's Lair
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: Units can't move from here to base.
+- id: ogn-296-298
+  name: Void Gate
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "Spells and abilities affecting units here each deal 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)"
+- id: ogn-297-298
+  name: Windswept Hillock
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "Units here have [Ganking]. (They can move from battlefield to battlefield.)"
+- id: ogn-298-298
+  name: Zaun Warrens
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, discard 1, then draw 1."

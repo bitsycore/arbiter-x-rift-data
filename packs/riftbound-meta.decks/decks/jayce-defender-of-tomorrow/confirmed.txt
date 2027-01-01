@@ -1,0 +1,52 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# also: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-26/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 3
+# placement: Top 32
+# note: re-checked against the 2026-11-23 ban list
+
+Legend
+1 Jayce, Defender of Tomorrow (VEN-149/246)
+
+Champion
+1 Jayce, Brilliant Inventor (VEN-68/246)
+
+Main Deck
+3 Cloud Drake (VEN-48/246)
+3 Dune Drake (OGN-131/298)
+1 Elder Dragon (UNL-118/219)
+3 Gentle Gemdragon (UNL-104/219)
+3 Herald of Scales (OGN-140/298)
+3 The Empyrean (RAD-060/167)
+2 Acceleration Gate (VEN-150/246)
+3 Catalyst of Aeons (OGN-138/298)
+1 Clairvoyance (VEN-56/246)
+3 Dredge Up (VEN-49/246)
+1 Premonition (SFD-087/221)
+2 Retreat (OGN-104/298)
+1 Sabotage (OGN-156/298)
+1 Show of Strength (SFD-106/221)
+3 Temporal Breach (VEN-66/246)
+2 Energy Conduit (OGN-098/298)
+1 Garbage Grabber (OGN-099/298)
+3 Platewyrm Egg (VEN-75/246)
+
+Battlefields
+1 Forgotten Monument (SFD-209/221)
+1 Sigil of the Storm (OGN-287/298)
+1 The Papertree (SFD-219/221)
+
+Rune Pool
+6 Body Rune (OGN-126/298)
+6 Mind Rune (OGN-089/298)
+
+Sideboard
+1 Garbage Grabber (OGN-099/298)
+2 Otterpus (VEN-53/246)
+1 Progress Day (OGN-114/298)
+1 Renata Glasc, Mastermind (SFD-088/221)
+2 Sabotage (OGN-156/298)
+1 Time Warp (OGN-122/298)
+2 Unyielding Spirit (OGN-145/298)

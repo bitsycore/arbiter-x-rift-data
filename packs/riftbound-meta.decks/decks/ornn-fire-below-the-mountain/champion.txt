@@ -1,0 +1,45 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 4
+# placement: 1st
+Legend
+1 Ornn, Fire Below the Mountain (SFD-189/221)
+
+Champion
+1 Ornn, Blacksmith (SFD-058/221)
+
+Main Deck
+2 Aspiring Engineer (SFD-061/221)
+3 Clockwork Keeper (OGN-044/298)
+3 Patched Porobot (VEN-58/246)
+3 Pit Crew (OGN-091/298)
+3 Scuttle Crab (UNL-053/219)
+2 Charm (OGN-043/298)
+3 Defy (OGN-045/298)
+1 Twilight Shroud (VEN-31/246)
+3 Brutalizer (SFD-042/221)
+1 Cloth Armor (SFD-064/221)
+2 Guardian Angel (SFD-051/221)
+1 Mask of Foresight (OGN-060/298)
+3 Poro Snax (SFD-046/221)
+3 Seal of Focus (OGN-081/298)
+3 Sprite Fountain (UNL-078/219)
+3 Sterak's Gage (SFD-056/221)
+
+Battlefields
+1 Ornn's Forge (SFD-213/221)
+1 Seat of Power (SFD-217/221)
+1 Veiled Temple (SFD-221/221)
+
+Rune Pool
+9 Calm Rune (OGN-042/298)
+3 Mind Rune (OGN-089/298)
+
+Sideboard
+1 Charm (OGN-043/298)
+3 Decree of Focus (VEN-40/246)
+2 Decree of Insight (VEN-61/246)
+3 Disarming Rake (SFD-032/221)
+1 Twilight Shroud (VEN-31/246)

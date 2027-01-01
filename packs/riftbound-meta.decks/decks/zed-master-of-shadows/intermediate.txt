@@ -1,0 +1,49 @@
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-325/
+# event or product: Manila Showdown 2026 (513 players; data provided by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 325th (budget pick at an event)
+# note: legal under the 2026-11-23 ban list
+
+Legend
+1 Zed, Master of Shadows
+
+Champion
+1 Zed, From the Shadows
+
+Main Deck
+3 Traveling Merchant
+2 Vi, Destructive
+2 Bewitching Spirit
+1 Fizz, Trickster
+3 Noxus Hopeful
+3 Battering Ram
+1 Acceptable Losses
+3 Detonate
+2 Gust
+1 Bushwhack
+2 Falling Star
+2 Ride the Wind
+1 Star-Crossed
+1 Void Seeker
+3 Seal of Rage
+3 Runeblade Anvil
+3 Pack of Wonders
+3 Treasure Trove
+
+Battlefields
+1 Black Market
+1 Forgotten Monument
+1 Zaun Warrens
+
+Rune Pool
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard
+2 Hextech Ray
+2 The List
+1 Brittle Steel
+2 Bilgewater Tracker
+1 Star-Crossed
+2 Vex, Apathetic

@@ -1,0 +1,47 @@
+# source: https://riftwatch.gg/decks/bristol-3/
+# event or product: Bristol Showdown 2026 (503 players; via riftwatch.gg)
+# date: 2026-09-26/27
+# level: 4
+# placement: 3rd
+# note: legal under the 2026-11-23 ban list; most recent legal Rek'Sai Top 8 at a Showdown, RQ or RC found
+
+Legend
+1 Rek'Sai, Void Burrower
+
+Champion
+1 Rek'Sai, Breacher
+
+Main Deck
+3 Carrion Dredger
+3 Honest Broker
+3 Inferna
+3 Noxian Emissary
+2 Escaped Grayback
+3 Faithful Manufactor
+1 Vanguard Captain
+3 Noxus Hopeful
+3 Blood Rush
+2 Cleave
+3 Cull the Weak
+3 Falling Star
+1 Hidden Blade
+1 Salvage
+2 Void Rush
+3 Imperial Decree
+
+Battlefields
+1 Forbidding Waste
+1 Mystic Vortex
+1 The Candlelit Sanctum
+
+Rune Pool
+6 Fury Rune
+6 Order Rune
+
+Sideboard
+2 Hextech Ray
+1 Decree of Unity
+3 Forge of the Future
+1 Hidden Blade
+2 Salvage
+1 Ferrous Forerunner

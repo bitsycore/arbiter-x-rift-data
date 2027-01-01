@@ -1,0 +1,9 @@
+format: 3
+kind: decks
+id: riftbound-starter
+name: Riftbound starter decks
+version: 1.0.0
+ruleset: riftbound
+uses:
+- riftbound
+notes: One deck list per file, a folder per legend; its first lines say where it comes from. Card names are (c) Riot Games.

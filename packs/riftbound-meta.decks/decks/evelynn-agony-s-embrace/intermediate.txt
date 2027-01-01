@@ -1,0 +1,49 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/riftbound-showdown-manila-2026/#mazzo-58897dbf
+# event or product: Riftbound Showdown Manila 2026 (513 players, TopDeck.gg; tournament data courtesy of TopDeck.gg)
+# date: 2026-11-27/29
+# level: 2
+# placement: 43rd (Top 64)
+# note: budget pick at an event: the lowest-priced Evelynn list at the two post-ban Showdowns; legal under the 2026-11-23 Standard ban list
+
+Legend
+1 Evelynn, Agony's Embrace
+
+Champion
+1 Evelynn, Entrancing
+
+Main Deck
+3 Bedeviling Stranger
+3 Ember Monk
+3 Gutter Guardian
+3 K'Sante, Courageous
+3 Pyke, Returned
+3 Reckless Innovator
+2 Rengar, Trophy Hunter
+2 Vex, Apathetic
+2 Gust
+3 Hold 'Em
+1 Punch First
+2 Rampage
+1 Switcheroo
+3 Boots of Swiftness
+3 Edge of Night
+2 The Good Stuff
+
+Battlefields
+1 Bandle Scouts' Academy
+1 Fortified Position
+1 Packed Amphitheater
+
+Rune Pool
+4 Body Rune
+8 Chaos Rune
+
+Sideboard
+1 Abandon
+1 An Offer You Can't Refuse
+1 Graves, Blasting Through
+1 Onslaught
+1 Punch First
+2 Ruin Runner
+2 Stalwart Goatherd
+1 Star-Crossed

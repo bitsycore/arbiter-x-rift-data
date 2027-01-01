@@ -1,0 +1,45 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# also: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-20/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 3
+# placement: Top 32
+Legend
+1 Draven, Glorious Executioner (SFD-185/221)
+
+Champion
+1 Draven, Showboat (OGN-028/298)
+
+Main Deck
+3 Bedeviling Stranger (RAD-107/167)
+3 Evelynn, Entrancing (UNL-141/219)
+3 Kai'Sa, Survivor (OGN-039/298)
+2 Overzealous Fan (SFD-128/221)
+3 Pyke, Returned (UNL-145/219)
+2 Reckless Innovator (RAD-105/167)
+3 Sneaky Deckhand (OGN-176/298)
+3 Vex, Apathetic (UNL-150/219)
+1 Falling Star (OGN-029/298)
+3 Gust (OGN-169/298)
+3 Rebuke (OGN-172/298)
+2 Switcheroo (SFD-145/221)
+3 Boots of Swiftness (SFD-133/221)
+2 Edge of Night (SFD-139/221)
+3 Spinning Axe (SFD-186/221)
+
+Battlefields
+1 Bandle Scouts' Academy (RAD-157/167)
+1 Grove of the God-Willow (OGN-280/298)
+1 Hunters' Circle (RAD-163/167)
+
+Rune Pool
+8 Chaos Rune (OGN-166/298)
+4 Fury Rune (OGN-007/298)
+
+Sideboard
+3 Abandon (UNL-131/219)
+1 Falling Star (OGN-029/298)
+2 Ferrous Forerunner (SFD-021/221)
+1 Overzealous Fan (SFD-128/221)
+3 Star-Crossed (UNL-128/219)

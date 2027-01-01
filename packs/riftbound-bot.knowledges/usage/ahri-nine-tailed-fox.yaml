@@ -1,0 +1,70 @@
+legend: Ahri, Nine-Tailed Fox
+decks: 1
+cards:
+- card: Ahri, Confident
+  share: 100
+  copies: 1.0
+- card: Back Off
+  share: 100
+  copies: 2.0
+- card: Block
+  share: 100
+  copies: 1.0
+- card: Charm
+  share: 100
+  copies: 3.0
+- card: Defy
+  share: 100
+  copies: 2.0
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: Eager Apprentice
+  share: 100
+  copies: 2.0
+- card: En Garde
+  share: 100
+  copies: 1.0
+- card: Fox-Fire
+  share: 100
+  copies: 2.0
+- card: Frigid Touch
+  share: 100
+  copies: 2.0
+- card: Kai'Sa, Evolutionary
+  share: 100
+  copies: 2.0
+- card: Mournful Witness
+  share: 100
+  copies: 3.0
+- card: Not So Fast
+  share: 100
+  copies: 2.0
+- card: Ravenbloom Student
+  share: 100
+  copies: 3.0
+- card: Singularity
+  share: 100
+  copies: 1.0
+- card: Sprite Burst
+  share: 100
+  copies: 2.0
+- card: Stalwart Poro
+  share: 100
+  copies: 2.0
+- card: Stupefy
+  share: 100
+  copies: 3.0
+- card: Temporal Breach
+  share: 100
+  copies: 2.0
+- card: Thousand-Tailed Watcher
+  share: 100
+  copies: 1.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 6.0
+- card: Mind Rune
+  share: 100
+  copies: 6.0

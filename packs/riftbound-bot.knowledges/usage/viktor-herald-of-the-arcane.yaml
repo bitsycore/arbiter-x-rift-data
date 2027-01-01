@@ -1,0 +1,157 @@
+legend: Viktor, Herald of the Arcane
+decks: 4
+cards:
+- card: Hidden Blade
+  share: 100
+  copies: 2.5
+- card: Stupefy
+  share: 100
+  copies: 2.8
+- card: Bellows Breath
+  share: 75
+  copies: 2.3
+- card: Cull the Weak
+  share: 75
+  copies: 3.0
+- card: Thousand-Tailed Watcher
+  share: 75
+  copies: 2.0
+- card: Viktor, Leader
+  share: 75
+  copies: 1.0
+- card: B.F. Sword
+  share: 50
+  copies: 1.0
+- card: Carrion Dredger
+  share: 50
+  copies: 3.0
+- card: Escaped Grayback
+  share: 50
+  copies: 2.0
+- card: Facebreaker
+  share: 50
+  copies: 1.0
+- card: Imperial Decree
+  share: 50
+  copies: 3.0
+- card: Kennen, Keeper of Balance
+  share: 50
+  copies: 1.0
+- card: Salvage
+  share: 50
+  copies: 1.0
+- card: Shadow's Call
+  share: 50
+  copies: 2.5
+- card: Soaring Scout
+  share: 50
+  copies: 3.0
+- card: Sprite Burst
+  share: 50
+  copies: 3.0
+- card: Sprite Fountain
+  share: 50
+  copies: 3.0
+- card: Back to Back
+  share: 25
+  copies: 2.0
+- card: Black Rose Dignitary
+  share: 25
+  copies: 3.0
+- card: Blood Money
+  share: 25
+  copies: 1.0
+- card: Burn Away
+  share: 25
+  copies: 1.0
+- card: Concert Poster
+  share: 25
+  copies: 3.0
+- card: Consult the Past
+  share: 25
+  copies: 2.0
+- card: Cruel Patron
+  share: 25
+  copies: 3.0
+- card: Eager Apprentice
+  share: 25
+  copies: 3.0
+- card: Eclipse
+  share: 25
+  copies: 2.0
+- card: Grand Strategem
+  share: 25
+  copies: 1.0
+- card: Heimerdinger, Inventor
+  share: 25
+  copies: 1.0
+- card: Hunting Dog
+  share: 25
+  copies: 2.0
+- card: Jeweled Colossus
+  share: 25
+  copies: 2.0
+- card: Lacerate
+  share: 25
+  copies: 1.0
+- card: Mordekaiser, Dominating
+  share: 25
+  copies: 3.0
+- card: Mushroom Pouch
+  share: 25
+  copies: 2.0
+- card: Noxian Drummer
+  share: 25
+  copies: 3.0
+- card: Orb of Regret
+  share: 25
+  copies: 2.0
+- card: Plundering Poro
+  share: 25
+  copies: 2.0
+- card: Ravenbloom Student
+  share: 25
+  copies: 3.0
+- card: Rift Herald
+  share: 25
+  copies: 3.0
+- card: Sacrifice
+  share: 25
+  copies: 2.0
+- card: Shady Spectacles
+  share: 25
+  copies: 3.0
+- card: Singularity
+  share: 25
+  copies: 1.0
+- card: Smoke Screen
+  share: 25
+  copies: 2.0
+- card: Sprite Call
+  share: 25
+  copies: 2.0
+- card: Temporal Breach
+  share: 25
+  copies: 3.0
+- card: The Empyrean
+  share: 25
+  copies: 3.0
+- card: Vi, Peacekeeper
+  share: 25
+  copies: 1.0
+- card: Viktor, Innovator
+  share: 25
+  copies: 1.0
+- card: Wages of Pain
+  share: 25
+  copies: 3.0
+- card: Wraith of Echoes
+  share: 25
+  copies: 1.0
+runes:
+- card: Mind Rune
+  share: 100
+  copies: 5.3
+- card: Order Rune
+  share: 100
+  copies: 6.8

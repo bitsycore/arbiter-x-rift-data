@@ -1,0 +1,47 @@
+# source: https://riftwatch.gg/decks/convergence-v-2026-12-06-1/
+# event or product: Convergence V (online, 269 players, 6 Swiss rounds + Top 16; data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-12-06
+# level: 3
+# placement: 1st
+# note: post-2026-11-23 ban list; large online event, so level 3
+
+Legend
+1 Fiora, Grand Duelist
+
+Champion
+1 Fiora, Victorious
+
+Main Deck
+3 Pit Rookie
+3 Kayle, Justified
+2 Kinkou Initiate
+2 Poppy, Paragon
+3 Rengar, Trophy Hunter
+3 Rift Herald
+3 Mordekaiser, Dominating
+2 Elder Dragon
+3 Punch First
+3 Sacrifice
+3 Riposte
+2 Rampage
+2 Divining Shells
+2 Portable Portal
+3 Shepherd's Heirloom
+
+Battlefields
+1 Packed Amphitheater
+1 Risen Altar
+1 Sunken Temple
+
+Rune Pool
+7 Body Rune
+5 Order Rune
+
+Sideboard
+2 Decree of Strength
+2 Repulse
+1 Sabotage
+1 Rampage
+2 Stalwart Goatherd
+1 Poppy, Paragon
+1 The Ruination

@@ -1,0 +1,54 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 3
+# placement: Top 16
+# note: legal under the 2026-11-23 Standard ban list (checked)
+
+Legend
+1 Diana, Scorn of the Moon (UNL-197/219)
+
+Champion
+1 Diana, Lunari (UNL-079/219)
+
+Main Deck
+1 Fizz, Trickster (SFD-140/221)
+3 Hwei, Brooding Painter (UNL-080/219)
+3 Ravenbloom Student (OGN-103/298)
+2 The Empyrean (RAD-060/167)
+3 Tideturner (OGN-199/298)
+2 Traveling Merchant (OGN-185/298)
+3 Vex, Apathetic (UNL-150/219)
+1 Abandon (UNL-131/219)
+1 An Offer You Can't Refuse (RAD-101/167)
+2 Eclipse (UNL-063/219)
+1 Flash (OGS-011/024)
+2 Gust (OGN-169/298)
+1 Hard Bargain (SFD-136/221)
+3 Moonfall (UNL-198/219)
+3 Ride The Wind (OGN-173/298)
+1 Smoke Screen (OGN-093/298)
+1 Star-Crossed (UNL-128/219)
+3 Stupefy (OGN-095/298)
+3 Sprite Fountain (UNL-078/219)
+
+Battlefields
+1 Abandoned Hall (UNL-205/219)
+1 Seat of Power (SFD-217/221)
+1 Targon's Peak (OGN-289/298)
+
+Rune Pool
+6 Chaos Rune (OGN-166/298)
+6 Mind Rune (OGN-089/298)
+
+Sideboard
+1 Abandon (UNL-131/219)
+2 An Offer You Can't Refuse (RAD-101/167)
+1 Baron Nashor (UNL-147/219)
+1 Fizz, Trickster (SFD-140/221)
+1 Gust (OGN-169/298)
+1 Rebuke (OGN-172/298)
+1 Retreat (OGN-104/298)
+1 Star-Crossed (UNL-128/219)
+1 The Empyrean (RAD-060/167)

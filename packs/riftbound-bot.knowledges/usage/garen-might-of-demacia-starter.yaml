@@ -1,0 +1,55 @@
+legend: Garen, Might of Demacia (Starter)
+decks: 1
+cards:
+- card: Back to Back
+  share: 100
+  copies: 3.0
+- card: Confront
+  share: 100
+  copies: 3.0
+- card: Crackshot Corsair
+  share: 100
+  copies: 3.0
+- card: Daring Poro
+  share: 100
+  copies: 3.0
+- card: Decisive Strike
+  share: 100
+  copies: 2.0
+- card: Dune Drake
+  share: 100
+  copies: 2.0
+- card: Faithful Manufactor
+  share: 100
+  copies: 3.0
+- card: First Mate
+  share: 100
+  copies: 3.0
+- card: Garen, Commander
+  share: 100
+  copies: 2.0
+- card: Garen, Rugged
+  share: 100
+  copies: 2.0
+- card: Noxian Drummer
+  share: 100
+  copies: 3.0
+- card: Petty Officer
+  share: 100
+  copies: 2.0
+- card: Recruit the Vanguard
+  share: 100
+  copies: 3.0
+- card: Vanguard Attendant
+  share: 100
+  copies: 3.0
+- card: Vanguard Sergeant
+  share: 100
+  copies: 3.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.0
+- card: Order Rune
+  share: 100
+  copies: 6.0

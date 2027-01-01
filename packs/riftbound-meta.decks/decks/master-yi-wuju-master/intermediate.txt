@@ -1,0 +1,49 @@
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-120/
+# event or product: Budapest Showdown 2026 (545 players; placement data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 120th (lower-placing budget pick)
+# note: legal under the 2026-11-23 Standard ban list (checked); best legal Wuju Master list found (every earlier one has a banned card)
+
+Legend
+1 Master Yi, Wuju Master
+
+Champion
+1 Master Yi, Tempered
+
+Main Deck
+3 Gemhand Hunter
+3 Scuttle Crab
+3 Wuju Apprentice
+2 First Mate
+1 Master Yi, Tempered
+2 Voracious Gromp
+2 Elnuk Herd
+2 Master Yi, Unstoppable
+3 Defy
+3 Punch First
+1 Sabotage
+3 Discipline
+2 Grim Resolve
+2 Not So Fast
+2 Alpha Strike
+1 Back Off
+2 Rampage
+2 Concentrate
+
+Battlefields
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Targon's Peak
+
+Rune Pool
+6 Body Rune
+6 Calm Rune
+
+Sideboard
+3 Decree of Focus
+1 Decree of Strength
+1 Hush
+2 Twilight Shroud
+1 Back Off
+2 Tomb-Raider Barbara

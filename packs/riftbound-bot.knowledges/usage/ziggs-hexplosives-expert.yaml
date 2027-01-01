@@ -1,0 +1,61 @@
+legend: Ziggs, Hexplosives Expert
+decks: 1
+cards:
+- card: Bewitching Spirit
+  share: 100
+  copies: 3.0
+- card: Bilgewater Tracker
+  share: 100
+  copies: 2.0
+- card: Detonate
+  share: 100
+  copies: 3.0
+- card: Falling Star
+  share: 100
+  copies: 3.0
+- card: Fizz, Trickster
+  share: 100
+  copies: 2.0
+- card: Pack of Wonders
+  share: 100
+  copies: 3.0
+- card: Piercing Light
+  share: 100
+  copies: 2.0
+- card: Runeblade Anvil
+  share: 100
+  copies: 3.0
+- card: Seal of Rage
+  share: 100
+  copies: 3.0
+- card: Shimmering Swimmer
+  share: 100
+  copies: 3.0
+- card: Star-Crossed
+  share: 100
+  copies: 2.0
+- card: The List
+  share: 100
+  copies: 2.0
+- card: Treasure Trove
+  share: 100
+  copies: 3.0
+- card: Vex, Apathetic
+  share: 100
+  copies: 2.0
+- card: Void Seeker
+  share: 100
+  copies: 2.0
+- card: Wind and Ghosts
+  share: 100
+  copies: 1.0
+- card: Ziggs, Explosive
+  share: 100
+  copies: 1.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 5.0
+- card: Fury Rune
+  share: 100
+  copies: 7.0

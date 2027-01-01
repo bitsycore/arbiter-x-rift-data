@@ -1,0 +1,9 @@
+format: 3
+kind: knowledges
+id: riftbound-bot
+name: Riftbound bot knowledge
+version: 0.3.0
+ruleset: riftbound
+uses:
+- riftbound
+notes: 'What bots know beyond the rules. usage/: by legend, how often its decks play each card (share: out of 100 decks; copies: the average in those decks). Written by `arbiter-x-kernel-rift-cli pack usage` over the deck lists of the packs beside it.'

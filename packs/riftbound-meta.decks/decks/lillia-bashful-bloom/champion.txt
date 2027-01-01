@@ -1,0 +1,51 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# also: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-5/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 4
+# placement: Top 8
+# note: legal under the 2026-11-23 Standard ban list (checked)
+
+Legend
+1 Lillia, Bashful Bloom (UNL-189/219)
+
+Champion
+1 Lillia, Fae Fawn (UNL-082/219)
+
+Main Deck
+3 Irelia, Fervent (SFD-057/221)
+3 Ravenbloom Student (OGN-103/298)
+2 Scuttle Crab (UNL-053/219)
+2 Battle Preparations (RAD-032/167)
+2 Charm (OGN-043/298)
+2 Consult the Past (OGN-083/298)
+3 Defy (OGN-045/298)
+3 Discipline (OGN-058/298)
+3 Hunker Down (RAD-034/167)
+3 Life from Stone (RAD-029/167)
+3 Smoke and Mirrors (UNL-083/219)
+3 Stupefy (OGN-095/298)
+1 Twilight Shroud (VEN-31/246)
+3 Frigid Jewel (UNL-074/219)
+1 Invigorating Bloom (RAD-035/167)
+2 Sprite Fountain (UNL-078/219)
+
+Battlefields
+1 Abandoned Hall (UNL-205/219)
+1 Dusk Rose Lab (UNL-209/219)
+1 Seat of Power (SFD-217/221)
+
+Rune Pool
+7 Calm Rune (OGN-042/298)
+5 Mind Rune (OGN-089/298)
+
+Sideboard
+2 Decree of Focus (VEN-40/246)
+1 Decree of Insight (VEN-61/246)
+1 Janna, Savior (SFD-053/221)
+1 Lilting Lullaby (UNL-190/219)
+1 Not So Fast (SFD-045/221)
+2 Tomb-Raider Barbara (VEN-37/246)
+1 Twilight Shroud (VEN-31/246)
+1 Unchecked Power (OGN-123/298)

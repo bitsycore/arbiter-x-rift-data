@@ -1,0 +1,70 @@
+legend: Azir, Emperor of the Sands
+decks: 3
+cards:
+- card: Arise!
+  share: 100
+  copies: 3.0
+- card: Azir, Sovereign
+  share: 100
+  copies: 1.0
+- card: B.F. Sword
+  share: 100
+  copies: 3.0
+- card: Back Off
+  share: 100
+  copies: 2.0
+- card: Brutalizer
+  share: 100
+  copies: 3.0
+- card: Deathgrip
+  share: 100
+  copies: 1.7
+- card: Defy
+  share: 100
+  copies: 3.0
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: Doran's Shield
+  share: 100
+  copies: 3.0
+- card: Eye of the Herald
+  share: 100
+  copies: 3.0
+- card: Guards!
+  share: 100
+  copies: 3.0
+- card: Hand Hammer
+  share: 100
+  copies: 2.0
+- card: Hidden Blade
+  share: 100
+  copies: 3.0
+- card: Soul Sword
+  share: 100
+  copies: 3.0
+- card: Battle Preparations
+  share: 67
+  copies: 1.5
+- card: En Garde
+  share: 67
+  copies: 1.0
+- card: Vi, Peacekeeper
+  share: 67
+  copies: 1.0
+- card: Charm
+  share: 33
+  copies: 1.0
+- card: Kennen, Keeper of Balance
+  share: 33
+  copies: 1.0
+- card: Orianna, Exquisite
+  share: 33
+  copies: 1.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 6.7
+- card: Order Rune
+  share: 100
+  copies: 5.3

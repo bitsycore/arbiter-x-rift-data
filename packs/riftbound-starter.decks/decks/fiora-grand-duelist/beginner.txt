@@ -1,0 +1,43 @@
+# source: https://riftwatch.gg/sets/starter-decks/fiora-champion-deck/
+# event or product: Spiritforged Champion Deck: Fiora (official Riot preconstructed deck)
+# date: 2026-02-13 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# cross-checked against https://github.com/joeyshi12/rift-showdown/tree/main/data/precons (spiritforged-precons-fiora-rumble.txt)
+
+Legend
+1 Fiora, Grand Duelist
+
+Champion
+1 Fiora, Peerless
+
+Main Deck
+1 Fiora, Peerless
+2 Pit Rookie
+2 Unsung Hero
+2 Veteran Poro
+1 Fiora, Worthy
+2 Lucian, Merciless
+2 Dauntless Vanguard
+2 Laurent Duelist
+2 Royal Guard
+1 Yone, Blademaster
+2 Jaull-Fish
+2 Punch First
+1 Riposte
+2 Show of Strength
+3 Strike Down
+2 Vengeance
+3 Warmog's Armor
+3 Doran's Blade
+1 Sacred Shears
+3 B.F. Sword
+
+Battlefields
+1 Ornn's Forge
+1 Sunken Temple
+1 Veiled Temple
+
+Rune Pool
+6 Body Rune
+6 Order Rune

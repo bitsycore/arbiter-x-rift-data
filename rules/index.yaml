@@ -1,0 +1,1439 @@
+# Stable semantic rule keys → official Core Rules numbers per version.
+# Official numbers change with every update (hundreds renumbered); keys never do.
+# Numbers for core-2026-10-09 come from docs/core-rules-summary.md; verify against
+# the Core Rules text online when implementing (docs/RULES.md).
+
+deck.construction:
+  summary: Champion Legend, Main Deck ≥ 40 incl. Chosen Champion, ≤ 3 copies per name, 12 runes, 3 battlefields.
+  official: { core-2026-10-09: ["103"] }
+deck.champion-tag:
+  summary: The Chosen Champion is a champion unit (not a Signature card) with the legend's champion tag (the legend's name before the comma, or its champion-tag keyword).
+  official: { core-2026-10-09: ["103.3.a"] }
+deck.signature:
+  summary: At most 3 Signature cards in a deck, whatever their names, each with the legend's champion tag; a Unique Signature card still counts.
+  official: { core-2026-10-09: ["103.3.d", "825.3"] }
+deck.ban-list:
+  summary: Format legality; no card whose name the format's ban list names, in any part of the deck (the host passes the list).
+  official: { core-2026-10-09: ["103.3.e"] }
+setup.opening-hand:
+  summary: Each player draws 4.
+  official: { core-2026-10-09: ["116"] }
+setup.mulligan:
+  summary: In turn order, set aside up to 2, draw that many, recycle the set-aside cards.
+  official: { core-2026-10-09: ["117"] }
+zones.consistency:
+  summary: Every game object is in exactly one zone and listed there once (engine invariant).
+  official: { core-2026-10-09: ["106", "124"] }
+zones.card-types:
+  summary: Each zone only holds the card types it may (runes and permanents in bases, units at battlefields).
+  official: { core-2026-10-09: ["107.1.c", "107.2"] }
+zones.champion-zone:
+  summary: Each player has a Champion Zone holding their Chosen Champion; public.
+  official: { core-2026-10-09: ["108.3.a", "108.3.e", "112"] }
+control.battlefield:
+  summary: Control of a battlefield; a player controls it only with units there (outside fights).
+  official: { core-2026-10-09: ["190.6", "107.3.d"] }
+turn.order:
+  summary: Turn order is a repeating queue starting with the First Player.
+  official: { core-2026-10-09: ["115.1", "115.1.c"] }
+zones.hand.privacy:
+  summary: Hand contents private to the owner; count public.
+  official: { core-2026-10-09: ["108.7.c", "108.7.e"] }
+zones.main-deck.privacy:
+  summary: Main Deck order and contents secret; count public.
+  official: { core-2026-10-09: ["108.4.d", "108.4.e"] }
+zones.base.public:
+  summary: All game objects on the board and their state are public.
+  official: { core-2026-10-09: ["107.1.d", "109"] }
+turn.awaken:
+  summary: Turn player readies everything they control.
+  official: { core-2026-10-09: ["315.1"] }
+turn.beginning:
+  summary: Beginning Phase; start-of-turn abilities go on the chain and resolve before Scoring.
+  official: { core-2026-10-09: ["315"] }
+turn.beginning.scoring:
+  summary: Turn player Holds every battlefield they control (1 point each, once per turn).
+  official: { core-2026-10-09: ["315.2.b"] }
+scoring.hold:
+  summary: Hold scoring; no final-point restriction.
+  official: { core-2026-10-09: ["469", "470", "471", "472", "473", "474"] }
+turn.channel:
+  summary: Channel 2 runes from the top of the Rune Deck, ready.
+  official: { core-2026-10-09: ["315.3", "431"] }
+turn.draw:
+  summary: Draw 1; Burn Out first if the Main Deck is empty, then still draw.
+  official: { core-2026-10-09: ["315.4"] }
+turn.main:
+  summary: Rune pools empty; turn player acts in Neutral Open; declares end of turn.
+  official: { core-2026-10-09: ["316"] }
+turn.priority:
+  summary: Only the player with priority may take discretionary actions.
+  official: { core-2026-10-09: ["312"] }
+turn.ending:
+  summary: Ending Phase; end-of-turn abilities go on the chain and resolve before Expiration.
+  official: { core-2026-10-09: ["317"] }
+turn.ending.expiration:
+  summary: Ending special cleanup (heal, expire "this turn", empty pools), done again after anything it put on the chain has resolved (rule 317.2.f; at most 8 times in a turn).
+  official: { core-2026-10-09: ["317.2"] }
+mode.duel.first-turn:
+  summary: Second player channels one extra rune on their first Channel Phase.
+  official: { core-2026-10-09: ["487"] }
+burn-out:
+  summary: Recycle trash into the Main Deck, an opponent gains 1 point, complete the action. If the Main Deck is still empty, burn out again, until someone wins; a point after the first of such a sequence wins at once, the first one in a cleanup.
+  official: { core-2026-10-09: ["432"] }
+win.effect:
+  summary: '"You win the game." (The Grand Plaza): the controller of the effect wins at once, whatever the points.'
+  official: { core-2026-10-09: ["195", "196"] }
+win.victory-score-check:
+  summary: Points ≥ Victory Score and strictly more than every other player, checked in cleanups.
+  official: { core-2026-10-09: ["194", "323.1"] }
+concession:
+  summary: A player may concede at any time.
+  official: { core-2026-10-09: ["649", "650", "651", "652"] }
+
+# --- Timing kernel ---
+play.card:
+  summary: 'Playing a card (timing by speed: Normal on your own Neutral Open turn, Action also in showdowns, Reaction also in Closed states), paying costs, units enter exhausted.'
+  official: { core-2026-10-09: ["349", "355", "356"] }
+play.steps:
+  summary: 'A card is played in steps, each asked once it is needed: where a unit or gear goes, each target in turn ("up to" ones may be left out), a move''s destination, then each optional cost (Accelerate, Repeat and its target, the additional cost); a step with one possible answer is not asked, only answers that leave a way to finish and pay are offered, and the play can be cancelled before it is paid.'
+  official: { core-2026-10-09: ["353", "355", "356"] }
+play.by-effect:
+  summary: '"Play a unit from your trash, ignoring its Energy cost.", "Banish a friendly unit, then play it to base, ignoring its cost.": an effect plays a card as it resolves, from where the card is (trash, banishment, hand) and at any speed; its choices are asked as for any play, its cost is its own, none ("ignoring its cost") or its Power only ("ignoring its Energy cost"), it is not a Flow play, and it can''t be taken back. "Can''t play" effects still apply. A card that can''t be played, or paid for, is not offered as the effect resolves, and is not played (the instruction is Ignored); the rest of the effect waits for the play.'
+  official: { core-2026-10-09: ["353", "357"] }
+chain.finalize:
+  summary: Pending items finalize oldest first; units and gear resolve on finalize; the newest item's controller gets priority.
+  official: { core-2026-10-09: ["325", "326", "327"] }
+chain.priority:
+  summary: Closed state, the priority holder may play a Reaction or pass; when all pass in sequence the newest item resolves.
+  official: { core-2026-10-09: ["311", "312"] }
+chain.resolve:
+  summary: Resolve the newest chain item; do as much as possible, illegal targets make that part ignored; spells go to the owner's trash.
+  official: { core-2026-10-09: ["158", "359.3.e", "055.1"] }
+showdown.focus:
+  summary: Showdown Open state, the Focus holder may play Action/Reaction or pass; Focus passes when a played chain empties; the showdown ends when all pass Focus in sequence.
+  official: { core-2026-10-09: ["313", "341", "346", "347"] }
+move.standard:
+  summary: Exhaust ready units to move them base → battlefield, battlefield → base, or battlefield → battlefield with Ganking; one destination; not on the chain.
+  official: { core-2026-10-09: ["144", "421.3"] }
+move.tax:
+  summary: '"Opponents must pay [Rainbow] for each unit beyond the first to move multiple units to my battlefield at the same time.": a Standard Move of several units there costs [A] per unit beyond the first, for each such enemy unit there; a unit is selectable only while the tax stays payable.'
+  official: { core-2026-10-09: ["144", "421.3"] }
+cleanup.lethal:
+  summary: Cleanup step 3a, kill units with lethal damage (non-zero damage ≥ Might).
+  official: { core-2026-10-09: ["323.3", "142.4.b"] }
+cleanup.control:
+  summary: Cleanup step 4, lose control of a battlefield with none of your units there (Open state, no fight there).
+  official: { core-2026-10-09: ["323.4", "190.4.c"] }
+cleanup.recall-gear:
+  summary: Cleanup step 5, unattached non-unit gear at a battlefield (a gear that stopped being a unit there) is recalled to its controller's base; gear with Deploy stays.
+  official: { core-2026-10-09: ["323.5", "149.3"] }
+cleanup.contested:
+  summary: Cleanup steps 8/8a, remove Contested if the applier has no units there; apply it when a non-controller has units there.
+  official: { core-2026-10-09: ["323.8", "190.3"] }
+cleanup.staging:
+  summary: Cleanup steps 6, 7, 12, stage showdowns/combats at Contested battlefields; with several, the turn player chooses which begins.
+  official: { core-2026-10-09: ["323.6", "323.7", "323.12", "463"] }
+combat.damage:
+  summary: Combat damage step, both sides sum current Might and deal it simultaneously.
+  official: { core-2026-10-09: ["467"] }
+combat.damage.assignment:
+  summary: 'Attacker assigns first, then defender; lethal in full before moving on; Tank first, Backline last (a unit with both: the assigner applies one of them); damage that will be prevented is added to the lethal amount; overkill only once all are lethal.'
+  official: { core-2026-10-09: ["467.2", "467.2.c.5", "467.2.c.8"] }
+combat.resolution:
+  summary: 'The Resolution Step, one task at a time, each once the chain of the one before is empty: the Combat Cleanup (kill, heal, recall), then the result ("When I win a combat"), then control and conquest, then the combat ends ("when a combat I was in ends", "this combat" effects).'
+  official: { core-2026-10-09: ["468"] }
+showdown.becomes-combat:
+  summary: A showdown with no combat becomes a combat when another player's units arrive there, the contester attacks, the Focus holder keeps Focus, attackers and defenders are designated then.
+  official: { core-2026-10-09: ["316.8.b.1.a", "323.13", "466.2.c.1.b"] }
+showdown.staged-order:
+  summary: With several staged fights, the turn player chooses among the showdowns with no combat first; staged combats come after them.
+  official: { core-2026-10-09: ["323.11", "323.12"] }
+combat.excess:
+  summary: '"If you assigned 3 or more excess damage" (as a conquest triggers): the combat damage that player assigned beyond lethal (rule 142.4) to each unit of the combat just fought; none for a conquest with no combat.'
+  official: { core-2026-10-09: ["467.2", "142.4"] }
+combat.cleanup:
+  summary: Kill lethal, heal all units, recall attackers if defenders remain, then the combat result decides control.
+  official: { core-2026-10-09: ["468"] }
+combat.no-result:
+  summary: 'Attackers recalled in the Combat Cleanup because defenders remain: the combat has No Result, so nobody wins it ("When I win a combat" does not trigger).'
+  official: { core-2026-10-09: ["468.3.d"] }
+hidden.here-exempt:
+  summary: 'A card played from facedown chooses its targets at that battlefield, except a target its own words put elsewhere ("a unit you control at another location", "at a different location"): judged per target.'
+  official: { core-2026-10-09: ["811.1.d.3", "811.1.d.4"] }
+scoring.conquer:
+  summary: Gaining control of a battlefield you haven't scored this turn scores it (Conquer).
+  official: { core-2026-10-09: ["471", "473"] }
+scoring.final-point:
+  summary: At Victory Score − 1, a Conquer gives the final point only if you scored every battlefield this turn; otherwise draw a card.
+  official: { core-2026-10-09: ["473.1.b"] }
+keyword.assault:
+  summary: Assault X, +X Might while an attacker (summed).
+  official: { core-2026-10-09: ["807"] }
+keyword.shield:
+  summary: Shield X, +X Might while a defender (summed).
+  official: { core-2026-10-09: ["814"] }
+keyword.value:
+  summary: '"deal damage equal to its [Shield]", "equal to my [Assault]", "I have [Assault] equal to my [Shield]": the keyword''s value on the unit as the effect resolves (or as its Might is read), every instance summed, this turn''s grants included.'
+  official: { core-2026-10-09: ["814"] }
+aura.hand:
+  summary: '"Your gear with [Deploy] have [Action]": an aura on the cards in its controller''s hand; what it gives counts as the card is played (its speed).'
+  official: { core-2026-10-09: ["130"] }
+combat.join:
+  summary: 'A unit that comes to the battlefield of an ongoing combat (played with [Ambush], moved there) becomes an attacker or defender, by its controller''s side in that combat, in the cleanup after it arrives; its "When I attack" or "When I defend" then triggers. Checked once per unit per combat: one that leaves and comes back is designated again without triggering.'
+  official: { core-2026-10-09: ["383"] }
+keyword.ganking:
+  summary: Ganking, may Standard Move from a battlefield to another battlefield.
+  official: { core-2026-10-09: ["810"] }
+ability.activated:
+  summary: 'Activated abilities, pay the cost (energy, exhaust) and the ability goes on the chain; only in your Main Phase in an Open state unless it has Action or Reaction speed. "Use this ability only while I''m at a battlefield": offered only while the condition holds.'
+  official: { core-2026-10-09: ["377.3", "378", "381"] }
+ability.granted:
+  summary: '"Units here have "Exhaust: Gain 1 XP."": a static ability gives the units it applies to an activated ability, used like their own while the aura applies.'
+  official: { core-2026-10-09: ["377.3", "378"] }
+stun:
+  summary: A stunned unit adds no might to combat damage (it still needs full lethal damage to die); stun ends in the Expiration step.
+  official: { core-2026-10-09: ["424"] }
+trigger.queue:
+  summary: Triggered abilities wait until the next time a player would get priority, then go on the chain as pending items.
+  official: { core-2026-10-09: ["382", "383"] }
+trigger.order:
+  summary: Turn player's triggers first, then the others in turn order; a player orders their own simultaneous triggers, two abilities of one card included (two that are the same are one answer).
+  official: { core-2026-10-09: ["383.3.d"] }
+trigger.target:
+  summary: Targets are chosen as the ability goes on the chain; with no legal target it is removed.
+  official: { core-2026-10-09: ["386"] }
+trigger.conquer:
+  summary: Conquer abilities of units at the battlefield trigger even if the point was negated or replaced.
+  official: { core-2026-10-09: ["383.4.c"] }
+trigger.optional:
+  summary: An optional ("may") trigger asks its controller as it is finalized, before targets; declined, it is removed and considered not triggered.
+  official: { core-2026-10-09: ["383.3.a", "383.3.b", "740.4.a.2"] }
+trigger.cost:
+  summary: 'A cost at the beginning of a triggered ability''s instructions ("you may pay {1} to …", "exhaust me to …", "discard 1 to …", "kill me to …") is the ability''s cost: paid as it is put on the chain, and unpaid, the ability is removed. "You may kill a gear. If you do, …" is no cost: it happens as the ability resolves.'
+  official: { core-2026-10-09: ["383.3.b", "740.4.a.2"] }
+trigger.showdown-start:
+  summary: Start-of-showdown and start-of-combat effects happen as the showdown or combat opens, before attackers and defenders are designated.
+  official: { core-2026-10-09: ["466.2.b"] }
+keyword.ambush:
+  summary: Ambush lets a unit be played to a battlefield where you control units, with Reaction speed when played there. "I can be played to a battlefield where there are enemy units (even if you don't have units there)" adds the battlefields with an enemy unit, at either speed the unit may be played at.
+  official: { core-2026-10-09: ["822"] }
+keyword.legion:
+  summary: A Legion ability is active only if its controller has played another card this turn.
+  official: { core-2026-10-09: ["812"] }
+keyword.hunt:
+  summary: Hunt X is a conquer and hold trigger; its controller gains X XP (1 if omitted). XP is public.
+  official: { core-2026-10-09: ["823", "729"] }
+keyword.level:
+  summary: 'A Level N ability is active only while its controller has N or more XP. A spell''s "[Level 6] — Stun an enemy unit." chooses its target as it is played, only with that much XP then; the unit an earlier instruction chose may be chosen again (it does not say "another").'
+  official: { core-2026-10-09: ["824"] }
+keyword.predict:
+  summary: '"[Predict N]": look at the top N cards of your Main Deck and recycle any of them, deciding one card at a time from the top; the others stay on top (their order: keyword.predict-order). An empty deck means nothing to look at (no Burn Out).'
+  official: { core-2026-10-09: ["437"] }
+keyword.predict-order:
+  summary: '"Put the rest back in any order": when a Predict kept two or more cards that are not all the same card, its player chooses which goes on top, then which goes next, until one is left (a Dig decision whose card goes on top, `take: top`). One card kept, or copies of one card: nothing is asked.'
+  official: { core-2026-10-09: ["437"] }
+keyword.vision:
+  summary: Vision is "when this is played, Predict"; Predict looks at your top card and you may recycle it (no Burn Out on an empty deck).
+  official: { core-2026-10-09: ["817", "437"] }
+keyword.unique:
+  summary: A deck can contain only one card of a given name if the card has Unique.
+  official: { core-2026-10-09: ["825"] }
+keyword.temporary:
+  summary: Temporary kills its permanent at the start of its controller's Beginning Phase, before scoring; it triggers once.
+  official: { core-2026-10-09: ["816"] }
+trigger.battlefield:
+  summary: A battlefield's abilities are controlled by its controller; "hold/conquer here" abilities belong to the player who scores it.
+  official: { core-2026-10-09: ["190.6"] }
+trigger.conquer-effects:
+  summary: '"When you hold here, activate the conquer effects of units here.": each unit of that player at the battlefield triggers its "When I conquer" abilities.'
+  official: { core-2026-10-09: ["383.1"] }
+trigger.hold:
+  summary: Hold abilities of the turn player's units at a held battlefield trigger in the Scoring step, after the point.
+  official: { core-2026-10-09: ["315.2.b", "383"] }
+trigger.turn:
+  summary: Start-of-turn abilities resolve in the Beginning Phase before Scoring; end-of-turn abilities in the Ending Phase before Expiration. Both open a chain window.
+  official: { core-2026-10-09: ["315", "317", "383"] }
+effect.kill:
+  summary: Kill a unit — it goes from the board to its owner's trash (not damage); its "when I die" abilities trigger.
+  official: { core-2026-10-09: ["429", "429.1"] }
+effect.ready:
+  summary: Ready a non-spell object on the board; readying a ready unit does nothing more.
+  official: { core-2026-10-09: ["416", "416.1.c"] }
+effect.might-this-turn:
+  summary: '"+N Might this turn" (the engine''s `buff` block, not a Buff counter, rule 427/701) lasts until the end of the turn.'
+  official: { core-2026-10-09: ["135.2.b.5.a"] }
+effect.enters-ready:
+  summary: '"I enter ready" replaces entering exhausted.'
+  official: { core-2026-10-09: ["369.3"] }
+play.unit.enters-exhausted:
+  summary: Units enter the board exhausted by default.
+  official: { core-2026-10-09: ["143.4", "359.2.c"] }
+trigger.move:
+  summary: '"When I move" abilities trigger once the move is complete (then a cleanup); "When I move to a battlefield" only when the destination is a battlefield.'
+  official: { core-2026-10-09: ["421", "455"] }
+buff:
+  summary: A buff is a +1 Might counter on a unit; a unit holds one at most (buffing it again does nothing), and it is removed when the unit leaves the board.
+  official: { core-2026-10-09: ["427", "702", "703", "705"] }
+channel:
+  summary: Channeling moves runes from the top of the Rune Deck to the base, ready unless the effect says exhausted; as many as possible if the deck is short.
+  official: { core-2026-10-09: ["431"] }
+target.other:
+  summary: '"Another unit" is any unit but the ability''s own source.'
+  official: { core-2026-10-09: ["135.2.b.5.a"] }
+target.at-battlefield:
+  summary: '"a unit at a battlefield" is part of the instruction''s complement: units in a base are not valid choices.'
+  official: { core-2026-10-09: ["135.2.b.5.a"] }
+target.me:
+  summary: '"me" / "I" is the card itself; nothing is chosen, and it does nothing if the card left the board.'
+  official: { core-2026-10-09: ["135.2.b.5.a"] }
+
+# --- Power costs ---
+cost.power:
+  summary: A card's Power cost is its [C] symbols, each paid with Power of one of the card's domains; abilities may cost Power of a named domain or [A] (any).
+  official: { core-2026-10-09: ["131.3", "135.2.e.4", "135.2.e.5", "135.2.e.6", "163"] }
+cost.pay:
+  summary: Pay the combined Energy and Power cost from the Rune Pool, adding resources first (exhaust runes for Energy, recycle them for Power).
+  official: { core-2026-10-09: ["357.1", "445.1", "445.2"] }
+cost.pay-with-abilities:
+  summary: 'While paying a cost a player may use abilities that add resources (a Seal, a Gold token, "Exhaust: [Add] {1}"): they resolve at once, so a cost the runes alone cannot pay may still be paid. The engine offers, during a payment, the abilities that only Add and cost nothing but their own card.'
+  official: { core-2026-10-09: ["357.1", "430.2", "445.1"] }
+rune.recycle:
+  summary: '"Recycle this: Add [C]": a rune in base goes to the bottom of its owner''s Rune Deck and adds one Power of its domain; it can be exhausted for Energy first.'
+  official: { core-2026-10-09: ["164.2", "417.1.b", "417.1.c"] }
+rune.gives-both:
+  summary: 'A ready rune recycled for Power is exhausted for its Energy first: {1} stays in the pool of the player who pays with it.'
+  official: { core-2026-10-09: ["164.2", "417.1.b"] }
+combat.triggers:
+  summary: When combat starts, the attacking player puts its triggers on the chain first (even when it is not the turn player), then the players not in the combat in turn order, then the defending player; this chain does not pass Focus.
+  official: { core-2026-10-09: ["466.2.d", "346.1"] }
+keyword.accelerate:
+  summary: 'Accelerate: as you play the unit you may pay [1][C] more (Power of one of its domains); if you do, it enters ready. "Friendly units played from anywhere other than a player''s hand have [Accelerate]." gives it to a unit played from the trash, the Champion Zone or face down.'
+  official: { core-2026-10-09: ["805.1", "805.2", "805.6"] }
+keyword.deflect:
+  summary: 'Deflect N: an opponent''s spell or ability that chooses this costs N more Power of any domain, each time it chooses it. A spell that says "Ignore [Deflect] while paying this spell''s cost" pays none of it. It is an additional cost, added before the discounts: a discount may take it away.'
+  official: { core-2026-10-09: ["809.1", "809.2", "356.2", "356.4"] }
+keyword.repeat:
+  summary: 'Repeat [cost]: an optional additional cost; if paid, the effect runs once more, with its own choices (targets, and where a move sends them). "[Repeat] — {1} / [Rainbow] / {1}[Rainbow]": each cost is paid on its own, each one paid is one more repeat; a spell with modes asks each repeat''s mode (only a mode not taken before for "Choose one you haven''t already chosen").'
+  official: { core-2026-10-09: ["820.1", "820.2", "820.3"] }
+keyword.flow:
+  summary: 'Flow [cost]: the spell may be played from your trash for this cost instead of its own, then it is banished. "Give a spell in your trash [Flow] equal to its cost this turn.": until the turn ends, that spell may be played from the trash for its own cost, then it is banished.'
+  official: { core-2026-10-09: ["829.1"] }
+keyword.empower:
+  summary: 'Empower [cost]: "[cost]: Empower this", only if not Empowered. Empowered is a state of the object on the board.'
+  official: { core-2026-10-09: ["827.1", "827.2", "442.1"] }
+keyword.empowered:
+  summary: '[Empowered] > text: the card has that text while it is Empowered.'
+  official: { core-2026-10-09: ["828.1"] }
+keyword.equip:
+  summary: 'Equip [cost]: "[cost]: Attach this gear to a unit you control." The unit is Equipped while it is attached.'
+  official: { core-2026-10-09: ["818.1", "818.2", "818.3"] }
+keyword.quick-draw:
+  summary: 'Quick-Draw: the gear has Reaction, and "When you play this, attach it to a unit you control."'
+  official: { core-2026-10-09: ["819"] }
+keyword.weaponmaster:
+  summary: 'Weaponmaster: "When you play me, you may choose an Equipment you control and pay its Equip cost, reduced by [A], to attach it to me." The rest of the Equip cost is paid whole ("Spend 1 XP", "Kill a friendly unit"); what cannot be paid attaches nothing.'
+  official: { core-2026-10-09: ["821", "821.1.c"] }
+keyword.play-to-open:
+  summary: '"You may play me to an open battlefield.": the unit may also be played to a battlefield that no player controls and no unit is at (a battlefield without units has no controller). "You may play me to an occupied enemy battlefield.": to one an opponent controls with units there; it is contested and a combat follows.'
+  official: { core-2026-10-09: ["355.2.a", "355.2.b"] }
+keyword.deploy:
+  summary: 'Deploy: the gear is played (or created) only to a battlefield, any of them, enemy-occupied or open; it is not recalled in cleanups, and "When an opponent holds here, kill this." Its "here" abilities and auras work at that battlefield.'
+  official: { core-2026-10-09: ["830", "830.1.b", "459.1"] }
+effect.counter.to-hand:
+  summary: '"Counter a spell. Return it to its owner''s hand instead of putting it in their trash.": the countered spell does nothing and goes back to its owner''s hand.'
+  official: { core-2026-10-09: ["426"] }
+effect.do-times:
+  summary: '"Do this 2 times: Deal 3 to a unit. (You can choose different units)": the instruction runs once per time, each on its own target chosen as the spell is played; the same unit may be chosen again. Each target is checked on its own as it resolves.'
+  official: { core-2026-10-09: ["355", "426"] }
+effect.swap-might:
+  summary: '"Swap the Mights of two units at the same battlefield this turn.": two different units at one battlefield; each gets, this turn, the Might the other had as the spell resolves. Ignored unless both are still there together.'
+  official: { core-2026-10-09: ["426"] }
+effect.counter.ability:
+  summary: '"Counter an enemy spell or ability that chooses a friendly unit or gear.": the counter may choose an opponent''s spell or ability on the chain whose target is one of your units or gear on the board; a countered ability leaves the chain and does nothing. It is checked again on resolution.'
+  official: { core-2026-10-09: ["426", "355.9.a.2"] }
+keyword.uncounterable:
+  summary: '"This can''t be countered.": no counter may choose that spell on the chain.'
+  official: { core-2026-10-09: ["355.9.b", "426"] }
+unit.enters-ready:
+  summary: '"I enter ready if you control no other units", "If an opponent controls a battlefield, I enter ready": a self-aura granting enters-ready while the condition holds; it matters as the unit enters.'
+  official: { core-2026-10-09: ["363"] }
+unit.no-combat-damage:
+  summary: '"I don''t deal combat damage.": the unit''s Might adds nothing to its side''s combat damage (it still has Might and can be assigned damage).'
+  official: { core-2026-10-09: ["424.1.b"] }
+gear.enters-exhausted:
+  summary: '"This enters exhausted.": the gear is exhausted as it is played.'
+  official: { core-2026-10-09: ["363"] }
+trigger.you-play:
+  summary: '"When you play a spell", "When you play a card with Energy cost {7} or more", "… from face down", "… on an opponent''s turn": the player''s units, gear and legend trigger when that player plays another card that passes the filter (printed costs). A permanent is played as it enters the board, a spell once it has resolved (rules 350.1, 420.4.a): a countered spell triggers nothing. "When you play your second card in a turn" and "When you play a card" also see the permanent that has them as it is played (it is on the board when the trigger is checked); "When you play another unit" does not.'
+  official: { core-2026-10-09: ["383"] }
+trigger.opponent-plays:
+  summary: '"When an opponent plays a unit while I''m at a battlefield, [Stun] it.": the units, gear and legends of the other players trigger when a player plays a card that passes the filter; "it" is the played card (no target is chosen, so Deflect costs nothing).'
+  official: { core-2026-10-09: ["383"] }
+trigger.played-facedown:
+  summary: '"When you play me from face down (on your turn)": fires with "When you play me" when the card is played from [Hidden]; "on your turn" is checked as it triggers. A target "at a different location" is anywhere but the card''s location, over Hidden''s "here" limit (the card says where).'
+  official: { core-2026-10-09: ["383", "811"] }
+trigger.paid:
+  summary: '"You may pay {1} to …", "you may exhaust me to …": an optional trigger whose cost (Energy, Power, exhausting its source) is paid as it is put on the chain (trigger.cost); it is asked only when the cost can be paid. Legends trigger on "When you conquer" and "When you (or an ally) hold".'
+  official: { core-2026-10-09: ["383"] }
+effect.deal-might:
+  summary: '"Deal damage equal to my Might to …", "It deals damage equal to its Might to …": the unit''s Might is read as the instruction resolves; nothing happens if that unit has left the board or the target is no longer legal.'
+  official: { core-2026-10-09: ["418.1.d"] }
+cost.discount:
+  summary: '"I cost {1} less for each …", "This costs {2} less if …", "[Legion] — I cost {2} less", "[Level 6] … less instead": reductions of a card''s own total cost as it is played; Energy never goes below 0 (or the written minimum), each Power symbol taken off removes one of the cost.'
+  official: { core-2026-10-09: ["355"] }
+target.trash:
+  summary: '"Return a unit from your trash to your hand": the target is a card of that type in its controller''s own trash; it must still be there as the effect resolves.'
+  official: { core-2026-10-09: ["355"] }
+effect.score:
+  summary: '"You score 1 point": the controller gains points from an effect; the win is checked at the next cleanup.'
+  official: { core-2026-10-09: ["445"] }
+effect.burn:
+  summary: '"[Burn N]": the top N cards of the controller''s Main Deck go to their trash, one at a time; an empty Main Deck burns out first, as for a draw.'
+  official: { core-2026-10-09: ["445"] }
+trigger.combat-end:
+  summary: '"When a combat that I was in ends": after the combat''s cleanup (deaths, healing, recalls), each unit that was an attacker or a defender there and is still on the board triggers.'
+  official: { core-2026-10-09: ["383"] }
+trigger.defend-here:
+  summary: '"When you defend here" (battlefields): when a combat starts there, after its attackers'' and defenders'' own triggers, the defending player controls the battlefield''s trigger. "It gains [Shield 2] this combat" lasts the turn (Shield only counts while defending).'
+  official: { core-2026-10-09: ["383"] }
+condition.discarded:
+  summary: '"If you''ve discarded a card this turn": the player discarded at least one card this turn (counted as each turn starts from zero).'
+  official: { core-2026-10-09: ["363"] }
+add.spells-only:
+  summary: '"[Add] {2}. Use only to play spells.": the Energy goes to the rune pool apart; it pays only the Energy cost of a spell being played (spent before the rest), and empties with the pool.'
+  official: { core-2026-10-09: ["430"] }
+effect.at-battlefield:
+  summary: '"Deal 3 to all enemy units at a battlefield.": the battlefield is chosen as the spell is played (a play step, any battlefield); its group is the units there as it resolves. It is not a target.'
+  official: { core-2026-10-09: ["355"] }
+trigger.if-kills:
+  summary: '"Deal 3 to a unit at a battlefield. If this kills it, do this: draw 1.": a reflexive ability; if the unit dealt damage dies in the cleanup right after (the kill is attributed to the spell), it triggers and goes on the chain; otherwise nothing happens.'
+  official: { core-2026-10-09: ["429.5.c"] }
+trigger.reflexive:
+  summary: '"Then if you revealed a Poro, do this: [Buff] a friendly unit.", "Then you may do this: Empower it.", "When you burn a unit this way, do this: …": a new ability is made as the instruction is reached and goes on the chain once the resolving one is done; its targets are chosen then, "you may" is decided then, and players may answer it. "It" is still the unit chosen or played before.'
+  official: { core-2026-10-09: ["388", "389"] }
+trigger.win-combat:
+  summary: '"When I win a combat", "When you win a combat" (legends), "When you win a combat here" (gear with Deploy): after combat damage and deaths, a side wins if only its units remain at the battlefield (not after a recall: combat.no-result); its units there, its gear there and its legend trigger, before Conquer.'
+  official: { core-2026-10-09: ["383"] }
+effect.times:
+  summary: '"Draw 1 for each of your [Mighty] units", "Gain 1 XP for each friendly unit": an instruction without a target runs once per counted thing, counted as it resolves.'
+  official: { core-2026-10-09: ["383"] }
+aura.counted:
+  summary: '"I have +1 Might for each friendly gear", "My Might is increased by your points": a self-aura whose grant counts once per counted thing, counted all the time (never a count that reads Might).'
+  official: { core-2026-10-09: ["363"] }
+cost.xp:
+  summary: '"Spend 2 XP, Exhaust: …": XP spent as part of an ability''s cost; the ability can be activated only while its controller has that much XP, and the XP is removed as the cost is paid.'
+  official: { core-2026-10-09: ["202", "203.1"] }
+effect.double-might:
+  summary: '"Double a unit''s Might this turn", "Double my Might this turn": the unit gets + its current Might this turn (taken as the effect resolves).'
+  official: { core-2026-10-09: ["363"] }
+effect.if-you-do:
+  summary: '"You may kill a gear. If you do, buff me.", "you may pay [Fury]. If you do, give me +2 Might this turn": what follows "If you do" happens only if the first instruction was carried out (not Ignored) or its cost paid.'
+  official: { core-2026-10-09: ["203"] }
+trigger.once:
+  summary: '"The first time I move each turn, …", "Once each turn, when …, …": the trigger triggers at most once per turn for each source; it can trigger again on the next turn.'
+  official: { core-2026-10-09: ["383"] }
+trigger.nth-move:
+  summary: '"The third time I move in a turn, …": a move trigger checked as it triggers; it triggers only on the move that makes the count this turn reach that number (every move counts, standard or by an effect).'
+  official: { core-2026-10-09: ["383"] }
+trigger.unit-dies:
+  summary: '"When a friendly unit dies", "When another friendly unit dies", "When an enemy unit here dies": what is on the board (and legends) as a unit dies sees it, the dying unit included; the trigger goes on the chain with that unit''s own deathknells. "When one or more enemy units die" triggers once for units dying together.'
+  official: { core-2026-10-09: ["383.2.c"] }
+trigger.watch:
+  summary: '"When a friendly unit attacks", "When another friendly unit moves", "When a stunned enemy unit here dies", "When one or more friendly units attack here": a trigger that watches other objects. Its opening is an event (attack, defend, die, move, move to a battlefield, become exhausted), a target seen from the source (whose, where, "another") and a filter; "one or more" triggers once for objects it happens to together. Otherwise "it" is the object seen: its condition is checked with it ("When a friendly unit attacks or defends alone") and the ability may act on it ("give it +1 Might this turn").'
+  official: { core-2026-10-09: ["383.2.c"] }
+condition.died-this-turn:
+  summary: '"If a unit died this turn", "if a friendly unit or gear died this turn", "If an enemy unit has died this turn": each player counts the units and gear they controlled that died this turn; the counts start over as a turn begins.'
+  official: { core-2026-10-09: ["135.2.b.5"] }
+effect.units-enter-ready:
+  summary: '"Units you play this turn enter ready.", "Friendly units enter ready this turn.": until the turn ends, the units (tokens included) its controller plays enter ready.'
+  official: { core-2026-10-09: ["184.1"] }
+effect.cant-play:
+  summary: '"Opponents can''t play spells this turn.", "opponents can''t play cards this turn", "Its controller can''t play spells this turn.": until the turn ends, each such player has no way to play such cards (from hand, the Champion Zone, the trash or face down).'
+  official: { core-2026-10-09: ["135"] }
+move.cant-move-to-base:
+  summary: '"I can''t move to base.", "Units can''t move from here to base." (a battlefield): such a unit, or any unit at that battlefield, has no move to its base.'
+  official: { core-2026-10-09: ["447"] }
+effect.disempower:
+  summary: '"Choose an enemy gear. If it''s [Empowered], disempower it. Otherwise, kill it.": disempower ends the Empowered status of the target (its Empowered abilities turn off); the choice between the two instructions is made as it resolves, on the chosen target.'
+  official: { core-2026-10-09: ["827", "828"] }
+move.swap:
+  summary: '"Move me to its location and it to my original location.": the source and the chosen unit trade places (two moves, not Standard Moves: no exhaust); together already, nothing happens; a unit that can''t move stays.'
+  official: { core-2026-10-09: ["421", "451"] }
+move.cant-move:
+  summary: '"They can''t move it this turn.", "It can''t move this turn.": until the turn ends, the unit has no Standard Move and moves by effects do nothing to it (keyword cant-move, given this turn).'
+  official: { core-2026-10-09: ["447"] }
+victory.raise:
+  summary: '"Increase the points needed to win the game by 1." (a battlefield): while that battlefield is in the game, from setup on, the Victory Score is one higher.'
+  official: { core-2026-10-09: ["194.3.a"] }
+keyword.disarm:
+  summary: 'Disarm X: "When I attack, give an enemy unit here -X Might this turn." Instances add up into one trigger.'
+  official: { core-2026-10-09: ["831"] }
+attachment:
+  summary: An attached card adds its Might bonus and effect text to its top-most unit; it detaches when that unit leaves the board.
+  official: { core-2026-10-09: ["716", "718", "719"] }
+keyword.hidden:
+  summary: 'Hidden: on your turn in an Open state, pay [A] to hide it facedown at a battlefield you control; from the next turn play it there with Reaction, ignoring its base cost, targets at that battlefield.'
+  official: { core-2026-10-09: ["811.1", "811.3", "811.6"] }
+hidden.plays-there:
+  summary: 'What a card played from facedown chooses is at the battlefield it was hidden at, except what its words put elsewhere ("at a different location"); a unit or a token it plays is played there.'
+  official: { core-2026-10-09: ["811.1.d"] }
+facedown.zone:
+  summary: Each battlefield has a Facedown Zone for one card, only while its owner controls the battlefield; the card is private.
+  official: { core-2026-10-09: ["107.3"] }
+
+# Engine keys (not Riftbound rules): policies, undo, tabletop mode. No official numbers.
+engine.policy:
+  summary: Enforcement policy (solo, casual, competitive) decides what proposals are allowed.
+  official: {}
+engine.undo:
+  summary: Undo goes back through the journal; it needs consent outside solo play and is refused in competitive.
+  official: {}
+engine.tabletop:
+  summary: Tabletop mode lets players move cards by hand; strict play resumes only from a valid state.
+  official: {}
+effect.group:
+  summary: An effect on units "based on criteria" (all enemy units here, friendly units) affects each of them without choosing them, so it targets nothing.
+  official: { core-2026-10-09: ["355.5.a"] }
+effect.up-to:
+  summary: '"Buff up to four friendly units", "Move up to 2 friendly units to base": the instruction on each of up to N different targets, chosen as the spell is played or as the trigger goes on the chain, one at a time; any may be left out, and once one is, so are the rest. One left out does nothing (it is not Ignored).'
+  official: { core-2026-10-09: ["355.13"] }
+effect.chosen-player:
+  summary: '"Choose an opponent. They score 1 point.", "Choose a player. They discard 1.": the player is chosen as the spell is played (its first step) or as the ability goes on the chain, before any target; only one possible player is not asked. "They" then do the instruction as its controller; a player who left the game does nothing (Ignored).'
+  official: { core-2026-10-09: ["355.3"] }
+buff.spend:
+  summary: '"Spend my buff:" (an ability''s cost: its source must be buffed) and "you may spend a buff to draw 1" (the cost of a triggered ability, paid as it is put on the chain: trigger.cost; not a target): one buff is removed from a unit its player controls, chosen then when several have one; with none, it can''t be paid (an optional trigger is not asked). "Choose one you''ve not chosen this turn": each mode once a turn.'
+  official: { core-2026-10-09: ["355.10.c.1", "383.3.b", "702.2.b"] }
+trigger.mighty:
+  summary: '"When a unit you control becomes [Mighty]", "When one of your units becomes [Mighty]": a unit on the board whose Might goes from less than 5 to 5 or more (a buff, an Equipment, a Might bonus, Assault in combat). Checked at each cleanup against the last one; a unit that enters the board with 5 or more Might does not become Mighty, and one already Mighty does not again. "It" is that unit.'
+  official: { core-2026-10-09: ["709"] }
+trigger.conquer-open:
+  summary: '"When I conquer a battlefield that was uncontrolled" (errata; printed "an open battlefield"): the unit conquers a battlefield that no player controlled before, with or without a combat.'
+  official: { core-2026-10-09: ["170.11.c"] }
+combat.one-on-one:
+  summary: '"When I attack or defend one on one": in the combat, it is the only unit on its side and there is exactly one unit on the other side.'
+effect.this-combat:
+  summary: '"Double my Might this combat", "It gains [Shield 2] this combat": the Might and the keywords the instruction gives end with the combat instead of the turn.'
+  official: { core-2026-10-09: ["433.1.a"] }
+attachment.detach:
+  summary: '"Detach an Equipment from it", "If it''s an Equipment, you may detach it": the Equipment is no longer attached and stays in its base; its unit loses what it gave. With several Equipment, the player chooses one as it resolves; "you may" is asked then (or none).'
+  official: { core-2026-10-09: ["436"] }
+trigger.discarded:
+  summary: '"When you discard me", "When this is played, discarded, or killed": its owner discards it, by an effect or as a cost; it triggers from the trash it went to ("you may pay [Fury] to play me" plays it from there). "Discard 1. Deal its Energy cost as damage …" reads the card just discarded (nothing discarded, no damage).'
+  official: { core-2026-10-09: ["423.1.b", "423.3"] }
+cost.recycle:
+  summary: '"Recycle 1 from your trash:", "Recycle a unit from your trash" (an ability''s cost): its controller chooses that many cards (of that kind) of their trash, after its targets, and puts them at the bottom of their Main Deck; with too few, the ability can''t be used.'
+  official: { core-2026-10-09: ["417"] }
+effect.recycle:
+  summary: '"Recycle another friendly unit", "Recycle a unit from your trash": the card goes to the bottom of its owner''s Main Deck; "the unit you recycled" is read as it last was on the board ("Reduce its Energy cost by the Might of the unit you recycled").'
+  official: { core-2026-10-09: ["417", "417.1.a"] }
+tag:
+  summary: 'Tags ("Mech", "Sand Soldier") are printed categories with no rules meaning of their own; "your Mechs", "another friendly Mech" and "play a Mech from your trash" read the printed tags.'
+  official: { core-2026-10-09: ["133.8", "133.8.a"] }
+trigger.buffed:
+  summary: '"When you buff me", "When you buff a friendly unit": an effect of its controller puts a buff on the unit; a unit that already has a buff gets none, and nothing triggers.'
+  official: { core-2026-10-09: ["427.1.c"] }
+effect.each-player:
+  summary: '"Each player kills one of their units.", "Each player draws 1.": each player in turn, from the turn player and in Turn Order, does the instruction as its controller. A target ("one of their units") is chosen by that player as it resolves, not as it is played; one possible target is not asked, and a player with none does nothing.'
+  official: { core-2026-10-09: ["303.2.a"] }
+ability.borrowed:
+  summary: '"I have all [Exhaust] abilities of all friendly legends, units, and gear.": the unit has the printed Exhaust abilities of its controller''s other legends, units and gear on the board, as its own (it pays them, exhausting itself).'
+  official: { core-2026-10-09: ["377.3"] }
+effect.dig:
+  summary: '"Look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest.": the controller looks at the top N cards (every player sees them when they are revealed) and takes one that fits (of a kind, a filter), into the hand (a draw; the card is revealed when only a kind may be taken) or to play it (paying its cost); "you may": or none; a single possible card is taken without asking when it is not optional. The rest go to the bottom of the Main Deck ("recycle") or to the trash.'
+  official: { core-2026-10-09: ["437"] }
+keyword.show-off:
+  summary: '"[Show Off] a unit": as the card is played (a step after its targets), its controller may reveal a card of that kind from their hand or pick another friendly unit or gear of that kind on the board. "If you showed off" then holds for its instructions and its play triggers ("I enter ready if you showed off" too), and "equal to that unit''s Might" or "equal to its Power cost" read the card shown off (its printed Might when it is in the hand).'
+  official: { core-2026-10-09: ["355"] }
+effect.ready-runes:
+  summary: '"Ready 2 runes", "ready up to 2 runes": that many of the controller''s exhausted runes become ready (fewer if fewer are exhausted); "up to": the player chooses how many, down to none; which ones is asked when their domains differ; "ready your runes": all of them. None exhausted: Ignored.'
+  official: { core-2026-10-09: ["437"] }
+effect.end-of-turn:
+  summary: '"Ready 2 runes at the end of this turn", "Disempower it at end of turn": the instruction waits and triggers at the start of this turn''s Ending Phase, controlled by the same player, with "it" still the object chosen before (gone: Ignored).'
+  official: { core-2026-10-09: ["383"] }
+effect.later:
+  summary: '"At the start of your next Main Phase, …", "the next time you play a unit this turn, …": the instruction waits for that moment and then triggers for the same controller ("it": the unit played); it lapses at the end of the turn.'
+  official: { core-2026-10-09: ["383"] }
+target.less-might:
+  summary: '"Kill an enemy unit with less Might than it": the second target has less Might than the first as it is chosen, and still as it resolves.'
+  official: { core-2026-10-09: ["355.1"] }
+control.spell:
+  summary: '"Gain control of a spell. You may make new choices for it.": the spell stays on the chain with a new controller, who may choose again the mode of a "Choose one —" and its targets ("when chosen" triggers for them); it still goes to its owner''s trash.'
+  official: { core-2026-10-09: ["355.1", "426", "752.1"] }
+cost.pay-or:
+  summary: '"You may pay [Rainbow]. If you do, … Otherwise, …": asked as the instruction resolves; the other instruction if the player declines or can''t pay.'
+  official: { core-2026-10-09: ["355.1"] }
+replacement.weaker:
+  summary: '"If another unit you control here would die, if it has less Might than me, instead …": the replacement applies only to a unit with less Might than its source, at its battlefield.'
+  official: { core-2026-10-09: ["383"] }
+effect.might-to:
+  summary: '"Choose a friendly unit. This turn, increase its Might to the Might of another friendly unit.": the first unit gets the difference this turn, read as it resolves; nothing if it is not lower.'
+  official: { core-2026-10-09: ["355"] }
+effect.might-more:
+  summary: '"If a spell or ability you control would give -Might to a unit it chooses, it gives an additional -1 Might.": once for each chosen unit, not for units of a group.'
+  official: { core-2026-10-09: ["355.1"] }
+effect.might-of:
+  summary: '"Kill a friendly unit to give +Might equal to its Might to another friendly unit this turn": the unit whose Might is given is chosen first, the one given it second (a different unit); a unit killed by the same spell gives its last Might (its own bonuses, without auras).'
+  official: { core-2026-10-09: ["383"] }
+trigger.combat-start-here:
+  summary: '"When combat starts here" (battlefields): it triggers as a combat starts at that battlefield, after the triggers of the units there, controlled by the attacker. "The attacker and defender each …": the instruction is done for the attacker, then for the defender (no combat there any more: Ignored).'
+  official: { core-2026-10-09: ["383"] }
+condition.played-to-battlefield:
+  summary: '"If you''ve played a unit or gear to a battlefield this turn": the player played a unit or gear to a battlefield this turn (a card played there, not a token, not a move).'
+  official: { core-2026-10-09: ["383"] }
+replacement.die:
+  summary: '"If I would die, … instead", "The next time a friendly unit would die, kill this instead", "The next time it would die this turn, heal it, exhaust it, and recall it instead": the unit does not die (no Deathknell, no "when … dies"); the replacement happens at once, off the chain, "it" being that unit. With several replacements of one death, the unit''s controller chooses the one applied (replacement.order); where no question can be asked, a shield on the unit comes first, then its own replacement, its Equipment''s, then those of the objects watching it. A death is replaced once: a unit still lethal after its replacement dies.'
+  official: { core-2026-10-09: ["383"] }
+damage.bonus:
+  summary: '"Spells and abilities affecting units here each deal 1 Bonus Damage" (battlefields): each instance of damage a spell or ability deals to a unit at that battlefield is increased by 1 (not combat damage).'
+  official: { core-2026-10-09: ["383"] }
+damage.marked:
+  summary: '"Deal damage to a unit equal to the damage marked on it": the damage the unit has as the instruction resolves.'
+  official: { core-2026-10-09: ["142.3"] }
+damage.prevent:
+  summary: '"Prevent the next 7 damage that would be dealt to it this turn": damage dealt to it is reduced by what is left to prevent, which goes down by what it stops; gone at the end of the turn. Lethal combat damage is still counted without it.'
+  official: { core-2026-10-09: ["383"] }
+condition.might:
+  summary: '"If it has 3 Might or less": the unit''s Might (as it is now) within bounds.'
+  official: { core-2026-10-09: ["383"] }
+cost.action:
+  summary: '"As an additional cost to play this, kill a friendly unit", "You may return a friendly gear to its owner''s hand as an additional cost to play me": as the card is played, its controller chooses the object (a play step after the targets; none if optional), and the instruction is done as the card is paid for. Paying it counts as paying the additional cost ("If you do, I cost {2} less", "if you paid the additional cost").'
+  official: { core-2026-10-09: ["383"] }
+trigger.chosen:
+  summary: '"When you choose me": a spell or ability of its controller chooses it (as it goes on the chain, once per spell or ability). "When you ready me": an effect of its controller readies it (not the Awaken Phase).'
+  official: { core-2026-10-09: ["383"] }
+turn.extra:
+  summary: '"Take a turn after this one": once this turn ends, the controller takes the next turn, then play goes on from them as usual; several extra turns are taken the latest first. A player who left the game takes none.'
+  official: { core-2026-10-09: ["436"] }
+effect.reveal-hand:
+  summary: '"Choose an opponent. They reveal their hand. Choose a non-unit card from it, and recycle that card.": the chosen player reveals every card in their hand (every player sees them while they stay there); the controller of the source then chooses one that fits (a kind, a filter; "you may": or none), and its owner recycles or discards it. A single possible card is taken without asking. A later instruction may choose from the hand revealed (`again`), which is not revealed twice. An empty hand does nothing (Ignored).'
+  official: { core-2026-10-09: ["437"] }
+effect.look-facedown:
+  summary: '"You can look at their facedown cards this turn": the controller of the source learns the facedown cards the chosen player controls now (the engine keeps that knowledge while they stay facedown).'
+  official: { core-2026-10-09: ["437"] }
+effect.modes:
+  summary: '"Choose one — • … • …": the controller chooses one mode as the ability is finalized to the chain, before its targets; that mode is the ability.'
+  official: { core-2026-10-09: ["355.3", "403.2"] }
+trigger.exhausted:
+  summary: '"When I become exhausted": a ready unit or gear becomes exhausted (a move, an exhaust cost, "exhaust me"); entering the board exhausted does not count. "Exhaust all friendly units" exhausts them at the same time.'
+  official: { core-2026-10-09: ["383"] }
+trigger.played-here:
+  summary: '"When a player plays a unit here" (battlefields): a unit (a token too) is played to that battlefield; the player who played it controls the trigger ("they") and "it" is the unit. "Another unit they control here" is not that unit.'
+  official: { core-2026-10-09: ["383"] }
+trigger.returned-here:
+  summary: '"When a unit here is returned to a player''s hand" (battlefields): a unit at that battlefield goes to its owner''s hand; the owner ("that player") controls the trigger.'
+  official: { core-2026-10-09: ["383"] }
+trigger.by-you:
+  summary: '"When you [Stun] an enemy unit", "When you move an enemy unit": a spell or ability of the watcher''s controller stuns or moves it; "it" is that unit, and "that battlefield" is where it is.'
+  official: { core-2026-10-09: ["383"] }
+trigger.empowered:
+  summary: '"When I become [Empowered]": the card was not Empowered and becomes so (the Empower game action); already Empowered, nothing triggers.'
+  official: { core-2026-10-09: ["383", "442.2.a"] }
+trigger.you-banish:
+  summary: '"When you banish a card you own": a spell, ability or cost of its controller banishes one of their own cards (a Flow spell banished as it resolves too).'
+  official: { core-2026-10-09: ["383", "108.6.b"] }
+trigger.you-empower:
+  summary: '"When you empower something else": a spell or ability of its controller empowers another object (a legend, a unit); not the source being empowered itself.'
+  official: { core-2026-10-09: ["383"] }
+trigger.hide-here:
+  summary: '"When you hide a card here" (battlefields): triggers for the player who hid the card, who controls it.'
+  official: { core-2026-10-09: ["383", "811.1.b"] }
+effect.sequence:
+  summary: A spell or ability with several instructions carries them out in the order written; an instruction with no legal target is Ignored, the others still happen.
+  official: { core-2026-10-09: ["158.1", "359.3.f.2.a"] }
+effect.bounce:
+  summary: '"Return a unit to its owner''s hand": it leaves the board for its owner''s hand and becomes a new object there; its Equipment detaches.'
+  official: { core-2026-10-09: ["106"] }
+zone.put:
+  summary: '"Banish a unit", "Banish this", "Recycle it", "Return a unit to its owner''s hand", "Recall a unit": one effect puts a card in a zone (its owner''s hand, trash, banishment, or the top or bottom of its Main Deck; its controller''s base). It is neither a move nor a death: no move or death abilities apply. Tokens leaving the board cease to exist. A spell that puts itself somewhere as it resolves stays there instead of going to the trash.'
+  official: { core-2026-10-09: ["106", "186.1"] }
+zone.new-object:
+  summary: 'A card that changes zones becomes a new object; "Banish it, then play it" follows that card to the object it became (through every later move), never another copy of the same card.'
+  official: { core-2026-10-09: ["106"] }
+recall:
+  summary: A recall relocates a permanent to its base without moving it, so no move abilities apply.
+  official: { core-2026-10-09: ["456", "457", "458"] }
+token:
+  summary: Tokens are game objects created by effects (not cards); they are played where the effect says, units exhausted and gear ready unless it says otherwise; they have no cost and no domain.
+  official: { core-2026-10-09: ["179", "184", "185", "187"] }
+token.ceases:
+  summary: A token put into a non-board zone other than the chain ceases to exist.
+  official: { core-2026-10-09: ["186.1"] }
+add:
+  summary: '"Add" puts Energy or Power in the rune pool; abilities that Add (activated or triggered, for one player or for each of several: "the attacker and defender each [Add] {1}") finalize and resolve at once, without the chain, so nothing reacts to them; [A] pays Power of any domain.'
+  official: { core-2026-10-09: ["430", "430.2", "135.2.e.5.b"] }
+discard:
+  summary: Discarding moves a card from its owner's hand to their trash without executing it; the player chooses which cards ("Discard X").
+  official: { core-2026-10-09: ["423.1", "423.5"] }
+aura:
+  summary: Passive abilities of permanents ("Your Mechs have [Shield]", "Other friendly units here have +1 Might", "[Level 6] I have +2 Might") apply to the units they name while their source is on the board, and can be conditional.
+  official: { core-2026-10-09: ["363", "364.3", "365.1"] }
+aura.battlefield:
+  summary: '"Units here have +1 Might", "Champion units here …", "Units here with [Tank] …": a battlefield''s static ability applies to every player''s units at it (attackers too, as they arrive), whoever controls it.'
+  official: { core-2026-10-09: ["190.6", "363"] }
+aura.condition:
+  summary: '"While I''m attacking or defending alone", "While I''m buffed", "While there''s a stunned enemy unit here", "While you have 8+ runes": a conditional aura applies only while its condition holds, checked continuously. A condition on "it" is checked for each unit the aura may apply to ("While a friendly unit defends alone, it gets +2 Might").'
+  official: { core-2026-10-09: ["363", "365.1"] }
+effect.weaken.minimum:
+  summary: '"-N Might this turn, to a minimum of M Might": the unit loses no more than what leaves it M Might.'
+  official: { core-2026-10-09: ["135.2.b.5.a"] }
+effect.give-keywords:
+  summary: '"Give a unit [Keyword] this turn": the unit has the keyword (Assault, Shield, Tank, Backline, Ganking) until the Expiration step.'
+  official: { core-2026-10-09: ["317.2"] }
+target.parts:
+  summary: 'A target is its parts: what (unit, gear, unit_or_gear, equipment, spell, ...), whose (any, friendly, enemy), where (board, base, battlefield, here, chain, trash) and "another" (never the source). Packs write a name for the common ones (enemy_unit_here) or the parts ({ what: unit, at: battlefield, other: true }: "another unit at a battlefield").'
+  official: { core-2026-10-09: ["355"] }
+target.filter:
+  summary: '"A unit with 3 Might or less", "an enemy Calm unit": the condition limits what can be chosen, and the target must still meet it on resolution.'
+  official: { core-2026-10-09: ["135.2.b.5.a"] }
+target.threatened:
+  summary: '"a friendly unit that''s in combat with an enemy Fury unit or that''s being chosen by an enemy Fury spell": an enemy unit of that domain is in the same combat, or an enemy spell of that domain on the chain chose it (checked when chosen and on resolution).'
+  official: { core-2026-10-09: ["355"] }
+target.crowded:
+  summary: '"Choose a battlefield. If there are 4 or more units there, you may return an enemy unit there to its owner''s hand.": the target must be at a location with at least that many units, of any player (filter min_units_there, checked when chosen and on resolution).'
+  official: { core-2026-10-09: ["355"] }
+target.gear:
+  summary: '"Kill a gear", "an enemy unit or gear": gear on the board can be chosen like units.'
+  official: { core-2026-10-09: ["355.7"] }
+effect.may:
+  summary: '"You may kill (up to one) gear. Draw 1.": the chosen part may be left out; the spell can be played with no target and the rest still happens.'
+  official: { core-2026-10-09: ["355.13"] }
+effect.its-controller:
+  summary: '"Kill a gear. Its controller draws 2.": the controller of the object chosen earlier does it, even after the object left the board; the controller is not a target.'
+  official: { core-2026-10-09: ["355.10.d"] }
+target.unchoosable:
+  summary: '"I can''t be chosen by enemy spells and abilities": no enemy spell or ability can choose the unit; one already on the chain finds its target illegal.'
+  official: { core-2026-10-09: ["355.9.b"] }
+target.unchoosable.unless-in-combat:
+  summary: '"… unless I''m in combat": the protection holds only while the unit is not in combat (at the battlefield where combat is ongoing).'
+  official: { core-2026-10-09: ["355.9.b", "740.2.c"] }
+target.it:
+  summary: '"It …" after an instruction that chose a unit: the same unit, not chosen again.'
+  official: { core-2026-10-09: ["355.10.d"] }
+target.two:
+  summary: '"A friendly unit and an enemy unit", "two units", "each of up to two units": a spell chooses two different units as it is played; an instruction whose unit became illegal is Ignored, the other still happens.'
+  official: { core-2026-10-09: ["355.9", "355.13", "359.3.e.8"] }
+effect.trade:
+  summary: '"They deal damage equal to their Mights to each other": both Mights are read first, then each unit deals that much to the other at the same time; if either is no longer a legal target, nothing happens.'
+  official: { core-2026-10-09: ["418.1.d"] }
+effect.counter:
+  summary: '"Counter a spell": the spell does nothing and leaves the chain for its owner''s trash; no cost is refunded.'
+  official: { core-2026-10-09: ["426"] }
+target.spell:
+  summary: '"A spell", "an enemy spell": a spell on the chain can be chosen; a spell never chooses itself.'
+  official: { core-2026-10-09: ["355.9.a.2", "355.9.c"] }
+target.filter.cost:
+  summary: '"A spell that costs no more than {4} and no more than [A]", "with Power cost [A][A] or more": the printed cost is checked.'
+  official: { core-2026-10-09: ["206"] }
+effect.move:
+  summary: '"Move a unit": a move caused by an effect, not a Standard Move: the unit is not exhausted, needs no Ganking, and its move triggers happen; the destination may become contested.'
+  official: { core-2026-10-09: ["421", "451", "452"] }
+might.floor:
+  summary: A unit's Might is its increases added, then its decreases taken; it is never below 0, and that floor is the total's, not a step's.
+  official: { core-2026-10-09: ["479.4.e"] }
+
+effect.base-might:
+  summary: '"Its base Might becomes 5 this turn": its printed Might is replaced until the end of the turn; bonuses, buffs and auras still add to it.'
+  official: { core-2026-10-09: ["383"] }
+pair:
+  summary: '"While I''m at a battlefield with exactly one other unit you control", "if you control a battlefield with exactly two units there": a unit at a battlefield with exactly one other unit of its controller; a battlefield its player controls with exactly two units.'
+  official: { core-2026-10-09: ["383"] }
+effect.move.destination:
+  summary: '"Move an enemy unit." with no place: the destination is chosen as the spell is played (or as a triggered or activated ability goes on the chain), any location other than the unit''s own (its base or a battlefield). "Move a friendly unit, then move an enemy unit.": one destination per move, each chosen for the unit it moves.'
+  official: { core-2026-10-09: ["355.4"] }
+effect.move.fixed:
+  summary: '"… to its base", "… to that battlefield": the destination is written on the card; a move that can''t happen is Negated.'
+  official: { core-2026-10-09: ["451.1", "359.3.e.6"] }
+effect.if:
+  summary: '"If …, X": the condition is checked as the instruction resolves; "X. If …, Y instead." runs Y in place of X. A condition before several clauses of a sentence applies to all of them.'
+  official: { core-2026-10-09: ["135.2.b.5"] }
+trigger.condition:
+  summary: 'An "if" right after the trigger condition ("When you play me, if you control …") is part of it: checked as it triggers, and the ability does not go on the chain otherwise; not checked again as it resolves.'
+  official: { core-2026-10-09: ["383.2.a.1"] }
+trigger.deathknell-timing:
+  summary: 'A "when I die" ability is processed just before the unit leaves the board; units dying at the same time are all still there when each one is checked.'
+  official: { core-2026-10-09: ["383.2.c.3"] }
+condition.played-from-hand:
+  summary: '"If you played this from your hand": not when it was played from facedown or from the trash.'
+  official: { core-2026-10-09: ["135.2.b.5"] }
+condition.alone:
+  summary: '"Alone", "the only unit you control there": no other unit of its controller at its location.'
+  official: { core-2026-10-09: ["740.2.a"] }
+condition.control:
+  summary: '"if you control 3 or more other gear", "if you control a Poro", "if your other units have total Might 5 or more", "if you control a facedown card": counted on the board as it is checked. "Something you control" also counts a legend ("if you control something that''s [Empowered]").'
+  official: { core-2026-10-09: ["383.2.a.1"] }
+cost.additional.optional:
+  summary: '"You may pay [Calm] as an additional cost to play me": chosen as it is played and paid with its cost; "If you paid the additional cost" / "If you do" then apply.'
+  official: { core-2026-10-09: ["355.1.a", "356.2.b"] }
+cost.alternative:
+  summary: '"If you''ve spent {4} or more to play a spell this turn, you may play me for [Rainbow].": a cost paid instead of the printed one, chosen as the card is played from the hand, after its additional costs.'
+  official: { core-2026-10-09: ["355.1"] }
+count.spent:
+  summary: '"if you spent {4} or more on it", "if you''ve spent {4} or more to play a spell this turn": the Energy paid to play a card, counted even if the spell is countered.'
+  official: { core-2026-10-09: ["355.1"] }
+play.mode:
+  summary: '"Choose one — • … • …" on a spell: the mode is chosen first as it is played, and that mode''s targets after it; the spell runs only that mode.'
+  official: { core-2026-10-09: ["355.3"] }
+battlefield.open:
+  summary: 'An open battlefield has no unit and no controller: "Move it to an open battlefield", "if there are no open battlefields".'
+  official: { core-2026-10-09: ["170.11.c"] }
+hide.extra:
+  summary: '"You may hide an additional card here." (a battlefield, or a gear there whose controller controls it): its Facedown Zone holds one more card; once the slot is gone, the last cards hidden beyond it are trashed.'
+  official: { core-2026-10-09: ["107.3.b", "107.3.b.1", "107.3.b.2"] }
+hidden.played:
+  summary: '"If I was played from face down", "if you played this from face down": the card was played from a Facedown Zone (Hidden), not from hand.'
+  official: { core-2026-10-09: ["811.3"] }
+effect.play-anywhere:
+  summary: '"The next unit you play this turn can be played to any battlefield": that unit may go to any battlefield (open, held or an enemy''s); used once, lapses at the end of the turn.'
+  official: { core-2026-10-09: ["355.2.a"] }
+unit.moved:
+  summary: '"an enemy unit that moved this turn": a unit moved this turn by a Standard Move or an effect; the mark clears at the end of the turn.'
+  official: { core-2026-10-09: ["144"] }
+keyword.reaction:
+  summary: 'Reaction: a card that can be played any time it has priority or Focus, even before spells and abilities resolve (an opponent''s turn, a showdown).'
+  official: { core-2026-10-09: ["813"] }
+trigger.dies-here:
+  summary: '"the first time each turn a non-token unit they control dies here" (a battlefield): fires as the unit dies there, for the unit''s controller, who controls the trigger.'
+  official: { core-2026-10-09: ["383"] }
+trigger.from-trash:
+  summary: '"When you play a card with Energy cost {7} or more, you may play me from your trash for [Order].": a trigger that works while the card is in its owner''s trash; "for [Order]" replaces its whole cost.'
+  official: { core-2026-10-09: ["385.1", "385.2", "356.1.a"] }
+token.instead:
+  summary: '"If you would play a unit token to a location while I''m at a battlefield, you may play a 3 Might Mech unit token to that same location instead.": asked as an instruction plays unit tokens, once for all of them: that token, or the ones named.'
+  official: { core-2026-10-09: ["367", "369"] }
+cost.exhaust-units:
+  summary: '"As an additional cost to play a spell, you may exhaust me and three friendly units to reduce the cost of that spell by {2}." (a legend): chosen as the spell is played, the legend and three ready friendly units exhausted at the same time as it is paid.'
+  official: { core-2026-10-09: ["355.1.a", "356"] }
+trigger.ready:
+  summary: '"When I become ready": fires when the unit goes from exhausted to ready, in its controller''s Awaken Phase or by an effect.'
+  official: { core-2026-10-09: ["383", "315.1"] }
+trigger.move-from-here:
+  summary: '"When a unit moves from here, give it +1 Might this turn." (a battlefield): fires for each unit that moves away from it; the unit''s controller controls the trigger.'
+  official: { core-2026-10-09: ["383", "421"] }
+damage.prevent-spells:
+  summary: '"Prevent all spell and ability damage this turn.": until the end of the turn, damage that spells and abilities would deal to units is prevented, for every player; combat damage is still dealt.'
+  official: { core-2026-10-09: ["383"] }
+cost.optional-cheaper:
+  summary: '"Optional additional costs you pay cost {1} or [Rainbow] less.": Accelerate, Repeat and optional additional costs cost {1} less, or one Power less when they have no Energy, while its controller has the unit on the board.'
+  official: { core-2026-10-09: ["355.1.a", "356.2.b"] }
+target.cost:
+  summary: '"a gear with Energy cost {4} or less", "… no more than my Might": a filter on the printed Energy cost of the chosen card; "my Might" is the source''s Might as the target is chosen.'
+  official: { core-2026-10-09: ["135.2.b.5.a"] }
+target.in-showdown:
+  summary: '"a friendly unit in a showdown": a unit at the battlefield where a showdown is under way.'
+  official: { core-2026-10-09: ["135.2.b.5.a"] }
+effect.recycle-rune:
+  summary: '"Recycle one of your runes.": its controller chooses one of their runes as it resolves and puts it at the bottom of their Rune Deck; no Power is added.'
+  official: { core-2026-10-09: ["417"] }
+cost.next:
+  summary: '"Your next card costs {2}[Rainbow][Rainbow] less.", "the next spell you play this turn costs {5} less": the reduction waits for the next card of that kind its player plays, then is used up ("this turn": it lapses at the end of the turn).'
+  official: { core-2026-10-09: ["356"] }
+play.forbidden-here:
+  summary: '"Units can''t be played here." (a battlefield): no unit may be played to it, from the hand or from face down, and no unit token is: one an effect plays "here" is not played.'
+  official: { core-2026-10-09: ["355.4"] }
+score.from-third-turn:
+  summary: '"Players can''t score here until their third turn." (a battlefield): before a player''s third turn, they neither conquer nor hold it for a point; control still changes.'
+  official: { core-2026-10-09: ["469", "471"] }
+combat.weaker-no-damage:
+  summary: '"Enemy units here with less Might than me don''t deal combat damage.": as combat damage is counted, an enemy unit there with less Might than the source adds nothing.'
+  official: { core-2026-10-09: ["467"] }
+trigger.player-plays:
+  summary: '"When a player plays a spell, they may give a unit they control here +1 Might this turn." (a battlefield): fires when any player plays such a card; that player controls the trigger ("they").'
+  official: { core-2026-10-09: ["383"] }
+trigger.each-turn:
+  summary: 'A battlefield''s "At the start of your Beginning Phase" fires on its controller''s turn only (none while no player controls it); "At the start of each player''s Beginning Phase" fires every turn, the turn player controlling it ("that player"); "each player''s first Beginning Phase" only on that player''s first turn.'
+  official: { core-2026-10-09: ["190.6", "383"] }
+counter.unless:
+  summary: '"Counter a spell unless its controller pays {2}.": as the counter resolves, the spell''s controller may pay that much Energy to keep the spell; if they decline (or can''t pay, then not asked), it is countered.'
+  official: { core-2026-10-09: ["426"] }
+target.moved:
+  summary: '"Deal 1 to a unit at a battlefield I moved to or from": a unit at the place the source left or the place it is now, after its move.'
+  official: { core-2026-10-09: ["421"] }
+add.gear-only:
+  summary: '"[Add] [Rainbow]. Use only to play gear or use gear abilities.": the Power waits in the rune pool apart and pays only the Power cost of gear played or of a gear''s ability (spent before the rest); "Use only to play spells" does the same for spells.'
+  official: { core-2026-10-09: ["430"] }
+play.adds-battlefield:
+  summary: '"As you play me, add the Baron Pit battlefield token to the board if it''s not there already. If you do, I enter there.": the token battlefield joins the board with no controller (event battlefield_added) and the unit enters it, whatever location was asked; while it is there, the unit is played as usual. A token battlefield can''t start the game (not a card of a deck).'
+  official: { core-2026-10-09: ["185"] }
+move.from-anywhere:
+  summary: '"Units can move here from anywhere." (a battlefield): a Standard Move may come to it from another battlefield without Ganking.'
+  official: { core-2026-10-09: ["421", "455"] }
+play.ready-at-held:
+  summary: '"Units you play to battlefields you control enter ready.": a unit its player plays to a battlefield that player controls is not exhausted as it enters.'
+  official: { core-2026-10-09: ["355"] }
+keyword.hidden-blocked:
+  summary: '"Your opponents'' [Hidden] cards can''t be revealed here.": while the unit is at a battlefield, its controller''s opponents can''t play the cards they hid there.'
+  official: { core-2026-10-09: ["818"] }
+cost.exhaust-unit:
+  summary: '"Exhaust a friendly unit: Ready a unit.", "[Equip] — [Rainbow] or exhaust a friendly unit": a ready friendly unit chosen as the ability is activated is exhausted as it is paid (it may become exhausted triggers); written as two abilities when it is one way among two to pay.'
+  official: { core-2026-10-09: ["405"] }
+trigger.second-draw:
+  summary: '"When you draw your second card each turn": counted for each player every turn (the Draw Phase draw included); it triggers once, on the second.'
+  official: { core-2026-10-09: ["383"] }
+damage.split:
+  summary: '"It deals damage equal to its Might split among enemy units at battlefields": the units are targets, chosen as it is played or put on the chain (Deflect is paid, "when chosen" triggers); as it resolves its controller gives each point to one of those still legal, each getting 1 at least while points are left, then it is dealt all at once; "for each unit this kills" waits for each damaged unit to die in the next cleanup. "Among any number of": none may be chosen.'
+  official: { core-2026-10-09: ["355.14", "412"] }
+ability.granted-attach:
+  summary: '"While you control this battlefield, friendly legends have "[Exhaust]: Attach an Equipment you control to a unit you control."": each friendly legend has that activated ability while its player controls the battlefield; the chosen Equipment is attached to the chosen unit as for Equip, without paying an Equip cost.'
+  official: { core-2026-10-09: ["405", "820"] }
+play.to-attacked:
+  summary: '"I can be played to a battlefield you''re attacking.": while its player is the attacker of a combat at a battlefield, the unit may be played there (with [Reaction], in that showdown), though the player does not control it.'
+  official: { core-2026-10-09: ["355"] }
+trigger.leaves-board:
+  summary: '"When this leaves the board": it goes from the board to any other zone (it dies, is returned to hand, banished, recycled); it triggers as it leaves.'
+  official: { core-2026-10-09: ["383"] }
+token.place:
+  summary: '"Play a 1 Might Recruit unit token." with no place named: its player chooses where each token enters, their base or a battlefield they control (one where a combat is going on too: the token joins it; not one where units can''t be played), as the instruction is carried out. "… to your base", "here" and "there" name the place.'
+  official: { core-2026-10-09: ["185.2.a", "355.2"] }
+token.there:
+  summary: '"When I move from a location, play a … token … there": the token is played where the source was before it moved (a battlefield, or its controller''s base).'
+  official: { core-2026-10-09: ["184", "187"] }
+cost.tax:
+  summary: '"Opponents'' spells cost {1} more. If this is [Empowered], they cost {1}[Rainbow] more instead.": each such permanent an opponent controls adds {1} to a spell''s total cost, and [A] too while it is Empowered.'
+  official: { core-2026-10-09: ["357"] }
+target.any-number:
+  summary: '"Move any number of friendly units at a battlefield to their base": as many targets as the player wants (none left out before the last one chosen), each chosen as it is played; "at a battlefield": all at the first one''s location.'
+  official: { core-2026-10-09: ["355"] }
+target.total-might:
+  summary: '"Kill any number of units at a battlefield with total Might 4 or less": the units are chosen one at a time as it is played, all at the first one''s battlefield, and each only if the Might of all chosen so far stays at most the number. As it resolves, if those still legal no longer fit, its controller chooses the ones kept among them.'
+  official: { core-2026-10-09: ["355", "355.11.b"] }
+token.bomb:
+  summary: '"Play a Bomb gear token to a battlefield": the battlefield is chosen as the ability goes on the chain. A Bomb has [Deploy] and "When it dies, deal 2 to an enemy there and kill your other Bombs there."'
+  official: { core-2026-10-09: ["184", "187", "830"] }
+add.showdown-only:
+  summary: '"[Add] {1}. Spend this Energy only during showdowns.": the Energy goes to the rune pool apart; it counts and pays only while a showdown is going on (spent first then), and empties with the pool.'
+  official: { core-2026-10-09: ["430"] }
+token.it:
+  summary: '"Play a 2 Might Sand Soldier unit token. You may pay [Order] to ready it.": in a sequence of instructions, "it" after a token is played is the token played last.'
+  official: { core-2026-10-09: ["184", "187"] }
+condition.played-this-turn:
+  summary: '"Use only if you''ve played an Equipment this turn": its controller has played a card of that kind this turn (from any zone).'
+  official: { core-2026-10-09: ["135"] }
+token.per:
+  summary: '"Play a 2 Might Sand Soldier unit token for each Equipment you control. Then ready two of them.": one token per thing counted as it resolves; the first ones played enter ready.'
+  official: { core-2026-10-09: ["184", "187"] }
+effect.ready-legend:
+  summary: '"Ready your legend.": its controller''s legend becomes ready (nothing happens if it is already ready).'
+  official: { core-2026-10-09: ["135"] }
+effect.banish-until-hold:
+  summary: '"Choose a card revealed this way and banish it. When they hold, return it to their hand (even if I''m no longer on the board).": the card waits in its owner''s banishment and goes back to their hand the next time they hold a battlefield.'
+  official: { core-2026-10-09: ["135"] }
+effect.banish-with-me:
+  summary: '"When you play a spell, if you spent {4} or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1." (Jhin, Virtuoso; no official ruling, community reading): the spell still resolves, then goes to its owner''s banishment, banished with the source, instead of the trash. A spell countered, or one that put itself elsewhere as it resolved, is not. As the fourth is banished with it, the four go to their owners'' trashes and the rest of the ability follows.'
+  official: { core-2026-10-09: ["135"] }
+counter.chooses-only:
+  summary: '"Choose a friendly unit at a battlefield. Counter an enemy spell or ability that chooses it and no other friendly unit.": the unit is chosen first; the spell or ability must choose it and no other unit of that player (a gear of theirs chosen too is fine).'
+  official: { core-2026-10-09: ["426"] }
+cost.banish:
+  summary: '"Banish a unit or gear from your trash, Exhaust: …": the cards of the trash the cost names are chosen as it is activated and banished as it is paid.'
+  official: { core-2026-10-09: ["357"] }
+add.revealed:
+  summary: '"As I''m revealed from your deck, [Add] {2}.": when a spell or ability reveals the card from its owner''s Main Deck, its owner adds that Energy at once (not a trigger).'
+  official: { core-2026-10-09: ["430"] }
+effect.choose-on-resolve:
+  summary: '"Then you may do this: Choose a unit in their trash and play it, ignoring its cost.": the target is chosen as the instruction resolves, after what came before it. Over "for each …, you may": one at a time, each may be refused. Nothing is chosen as it is played: "when chosen" triggers and Deflect do not see it.'
+  official: { core-2026-10-09: ["357"] }
+add.units-only:
+  summary: '"[Add] {2}. Spend this Energy only to play units or activated abilities of units.": the Energy goes to the rune pool apart and pays only for playing a unit or using a unit''s ability (spent first there).'
+  official: { core-2026-10-09: ["430"] }
+ability.any-player:
+  summary: '"Each player may use this ability once on their turn (even if they don''t control this battlefield).": every player may use it, once on each of their turns.'
+  official: { core-2026-10-09: ["377.3", "378"] }
+keyword.deflect-here:
+  summary: '"Players ignore [Deflect] while paying for spells and abilities choosing something here.": no Deflect cost for targets at that battlefield.'
+  official: { core-2026-10-09: ["809.1", "809.2"] }
+trigger.you-hide:
+  summary: '"When you hide a card": triggers when its controller hides a card at any battlefield.'
+  official: { core-2026-10-09: ["383", "811.1.b"] }
+target.same-battlefield:
+  summary: '"Stun a friendly unit and an enemy unit at the same battlefield.": every target after the first is at the first one''s battlefield.'
+  official: { core-2026-10-09: ["357"] }
+add.units-or-gear:
+  summary: '"[Add] [Rainbow]. Spend this Power only to play units or gear.": the Power goes to the rune pool apart and pays only for playing a unit or a gear (spent after Power only for gear).'
+  official: { core-2026-10-09: ["430"] }
+play.from-trash:
+  summary: '"[Legion] You may play me from your trash for {3}[Fury].": the unit may be played from its owner''s trash for that cost while the condition holds.'
+  official: { core-2026-10-09: ["357"] }
+replacement.paid:
+  summary: '"When a buffed unit you control would die, you may pay [Rainbow] and exhaust me to spend its buff and recall it exhausted instead.": a replacement with a cost applies only while its source can pay it (ready, if it exhausts); it is paid at once when its controller uses it (replacement.optional); with several ways to pay its Power, the answer names the runes recycled.'
+  official: { core-2026-10-09: ["383"] }
+replacement.order:
+  summary: 'Several replacement effects apply to one unit''s death: the dying unit''s controller chooses the one applied first, whoever controls them. A "you may" one chosen is then asked to its controller; declined, the choice is made again among the others.'
+  official: { core-2026-10-09: ["372", "373"] }
+replacement.which:
+  summary: '"If a friendly unit would die, kill this instead." with several units dying at once: the replacement saves one, and its controller chooses which (asked unit by unit; the last it could save gets it).'
+  official: { core-2026-10-09: ["373"] }
+replacement.optional:
+  summary: '"… you may pay [Rainbow] … instead", "you may kill a friendly unit to … instead", "its controller may pay … to … instead": the deaths wait while the replacement''s controller (the dying unit''s, for "its controller") is asked to use it or not (choosing the friendly unit to kill); then every unit left dies at once, and the combat or effect that killed them goes on. With another question already open, the replacement is taken whenever it can be paid.'
+  official: { core-2026-10-09: ["383"] }
+keyword.empower-thrice:
+  summary: '"I can be [Empowered] up to three times.": an Empowered unit with this may be Empowered twice more; "for each time I''m [Empowered]" counts them, and Disempowering removes one (rule 443.1.b).'
+  official: { core-2026-10-09: ["818"] }
+cost.empower-here:
+  summary: '"[Empower] costs of your units here cost {1} or [Rainbow] less." (battlefields): an Empower ability of a unit at this battlefield, while its player controls it, costs {1} less, or [Rainbow] less when it costs no Energy.'
+  official: { core-2026-10-09: ["818"] }
+effect.copy:
+  summary: '"It becomes a copy of that unit.", "The equipped unit becomes a copy of that unit for as long as this is attached to it.": the unit takes the printed characteristics of the other (what that one copies, if it is a copy), keeps its own state (damage, buffs, exhausted) and what it is given; a token copy stays a token. An Equipment''s copy ends once it is no longer attached.'
+  official: { core-2026-10-09: ["135"] }
+damage.any-kills:
+  summary: '"Any amount of your damage is enough to kill enemy units.": damage its controller deals to an enemy unit (spells, abilities, combat) is lethal; damage is kept per player, so only that player''s damage is, whenever it was dealt this turn; in combat, 1 is lethal to assign to an enemy unit.'
+  official: { core-2026-10-09: ["142.3", "142.4.c"] }
+target.each-location:
+  summary: '"Choose up to one enemy unit at each location.": any number of targets, each at a location (a base or a battlefield) none of the others is at.'
+  official: { core-2026-10-09: ["357"] }
+control.until-leaves:
+  summary: '"Move an enemy gear to your base. You control it until I leave the board. If it''s an Equipment, attach it to me.": the gear goes to its new controller''s base (detached, then attached to the source if it is Equipment); once the source leaves the board it goes back, detached, to the base of the player who controlled it.'
+  official: { core-2026-10-09: ["135"] }
+keyword.deathknell-twice:
+  summary: '"Your [Deathknell] effects trigger an additional time.": each Deathknell of its controller''s cards triggers once more for each such unit they have on the board as it triggers.'
+  official: { core-2026-10-09: ["808"] }
+keyword.temporary-held:
+  summary: '"Your [Temporary] effects at my battlefield don''t trigger.": Temporary does not kill its controller''s units and gear at that unit''s battlefield.'
+  official: { core-2026-10-09: ["816"] }
+condition.beginning-phase:
+  summary: '"If it''s your Beginning Phase": the turn is its controller''s and in the Beginning Phase.'
+  official: { core-2026-10-09: ["315"] }
+effect.dig-keep:
+  summary: '"Each player looks at the top 5 cards of their Main Deck, banishes one, then recycles the rest. Then each player plays the card they banished, ignoring its Energy cost." (errata): every player banishes first, then each plays the card they banished in turn, its Power still paid. A card that moved in between, or that can''t be played, is not played and stays banished.'
+  official: { core-2026-10-09: ["437"] }
+effect.dig-banish:
+  summary: '"Banish the top card of your Main Deck. You may play it, ignoring its Energy cost.": the card is revealed and may be played (its Power still paid); otherwise it stays banished.'
+  official: { core-2026-10-09: ["437"] }
+aura.less-might:
+  summary: '"While a unit here is defending alone, it has -2 Might.": a static ability that takes Might off, after every bonus is added, never below 0.'
+  official: { core-2026-10-09: ["135"] }
+trigger.legend-there:
+  summary: '"When you conquer or hold, … play a … token there. It becomes a copy of another unit there.": a legend''s conquer or hold ability sees that battlefield ("there") for its targets and tokens.'
+  official: { core-2026-10-09: ["383"] }
+target.here-base:
+  summary: '"Other friendly units have +1 Might here.", "While you have another unit here": for auras, counts and conditions, "here" on a permanent in a base is that base (a unit''s location is its base or its battlefield). "At my battlefield" needs a battlefield. A target chosen "here" by a permanent in a base is in that base too.'
+  official: { core-2026-10-09: ["146.1", "359.3.f", "464.2.b"] }
+target.rune:
+  summary: '"Ready up to 2 runes", "Ready up to 4 units, gear, and/or runes", "ready something": runes on the board are targets too; "something" is a unit, gear, rune or legend.'
+  official: { core-2026-10-09: ["357"] }
+condition.enemy:
+  summary: '"If it was an enemy unit, … If it was a friendly unit, …": the unit the effect just acted on (even dead) is checked against its last controller.'
+  official: { core-2026-10-09: ["383"] }
+condition.passes:
+  summary: '"When you play me or another Dragon", "the first time you play a non-token gear": the object the ability looks at ("it", the card played) passes a filter, checked as it triggers.'
+  official: { core-2026-10-09: ["383"] }
+scoring.early-draw:
+  summary: '"If a player would score 1 point from conquering or holding during their first or second turn, they draw 1 instead.": on that player''s own first or second turn, while such a unit is on the board.'
+  official: { core-2026-10-09: ["471", "473"] }
+play.name-tag:
+  summary: '"As you play this, name a tag.": a play step names one of the tags that exist on cards or tokens (rule 763.1); the permanent keeps it, and "a unit with the named tag" means that tag.'
+  official: { core-2026-10-09: ["759", "760", "763"] }
+play.permit:
+  summary: '"Banish the top card of your Main Deck. Until your next Ending Phase, you may play that card. (You still pay its costs.)": its player may play the banished card, paying its costs, until their next Ending Phase begins (Radiance FAQ).'
+  official: { core-2026-10-09: ["135"] }
+count.chose-enemies:
+  summary: '"Use only if you''ve chosen enemy units and/or gear twice this turn with spells or unit abilities.": counts the spells and unit abilities of a player''s that chose one or more enemy units or gear this turn (on play, activation or trigger), once each.'
+  official: { core-2026-10-09: ["355"] }
+count.chose-enemy-units:
+  summary: '"Use only if you''ve chosen an enemy unit this turn": counts the spells and abilities of a player''s, whatever their source (a unit, a legend, a gear, a battlefield), that chose one or more enemy units this turn (on play, activation or trigger), once each.'
+  official: { core-2026-10-09: ["355"] }
+effect.unit-gear:
+  summary: '"It becomes a unit gear with Might equal to its Energy cost until you choose another gear with me.": the gear is also a unit (rules 177-178), detaching if attached; the one chosen before stops being a unit as the trigger chooses another (Radiance FAQ).'
+  official: { core-2026-10-09: ["178", "137.3.b"] }
+card.unit-gear:
+  summary: 'A card printed "Unit Gear" is both (rule 178: it has the properties of each type). It is played, moves and fights as a unit; what reads gear sees it (a target, a count, a cost, an aura, "when you play a gear", Power only for gear), and when it dies a unit and a gear died. It is not Equipment.'
+  official: { core-2026-10-09: ["178"] }
+trigger.main-phase:
+  summary: '"At the start of your Main Phase": a trigger of its controller''s, as their Main Phase begins.'
+  official: { core-2026-10-09: ["316.4"] }
+damage.this-turn:
+  summary: '"if I haven''t been dealt damage this turn": any damage dealt to it this turn counts, even after the combat removed it; the record clears at the end of the turn.'
+  official: { core-2026-10-09: ["142"] }
+effect.double-keyword:
+  summary: '"double the [Shield] of a unit you control here this turn": the unit gets as much of the keyword again this turn as it has now (printed, granted and given this turn together).'
+  official: { core-2026-10-09: ["814"] }
+conquer.this-turn:
+  summary: '"if I didn''t conquer this turn": a unit was at a battlefield as its controller conquered it this turn; the record clears at the end of the turn.'
+  official: { core-2026-10-09: ["471.1", "383.4.c"] }
+cost.change:
+  summary: '"Your spells cost {1}[Rainbow] less, to a minimum of {1}", "Opponents'' spells cost {1} more", "Opponents must pay [Rainbow] for each unit beyond the first to move …", "Players ignore [Deflect] while paying for spells and abilities choosing something here": a static change to costs while its source is on the board (printed, granted while Empowered, by an aura or an Equipment, or given by an effect). It says which cost (playing a card, an optional cost, [Empower], a move, [Deflect]), whose (its controller''s, opponents'', every player''s; a battlefield''s are its controller''s), what is paid for and when; increases are added first, then reductions, never below the written minimum.'
+  official: { core-2026-10-09: ["355", "357"] }
+condition.your-battlefield:
+  summary: '"When an enemy unit attacks a battlefield you control": the unit is at a battlefield whose controller is the player whose card checks it (Ahri, Nine-Tailed Fox).'
+  official: { core-2026-10-09: ["383"] }
+filter.keyword:
+  summary: '"a friendly unit with [Temporary]", "a unit without [Temporary]", "Units here with [Tank]": the keywords the object has as it is checked, given ones included (this turn, by Equipment, by an aura). An aura does not count what it gives itself while it finds whom it reaches.'
+  official: { core-2026-10-09: ["359.3.f.2"] }
+filter.below-points:
+  summary: '"a spell from your trash with Energy cost less than your points": its printed Energy cost is below the score of the player whose card chooses it (Kai''Sa, Evolutionary).'
+  official: { core-2026-10-09: ["355"] }
+prohibition.named:
+  summary: '"When you play me, name a spell. While I''m at a battlefield, opponents can''t play spells with that name." (Fallen Feline): the name is chosen as the unit is played, among the spells of the loaded cards; while the unit is at a battlefield, its controller''s opponents cannot play a spell of that name.'
+  official: { core-2026-10-09: ["763"] }
+count.pet-tags:
+  summary: '"for each of the following tags among your units — Bird, Cat, Dog, and Poro": how many of the four tags the player''s units on the board have between them (0 to 4).'
+  official: { core-2026-10-09: ["763"] }
+condition.dug:
+  summary: '"Then if you revealed a Bird, Cat, Dog, or Poro": the card the dig just drew has one of these tags (with none named: it drew a card).'
+  official: { core-2026-10-09: ["355"] }
+battlefield.replace:
+  summary: '"Replace that battlefield with a Brush battlefield token" (Ivern, Green Father) and the Brush''s "When you score here, you may replace this with the battlefield it replaced": the token takes the battlefield''s place, which keeps its controller, units, facedown card and scores; the token inherits the effects on the battlefield, which goes to banishment; swapped back, the original returns with the token''s effects and the token ceases to exist.'
+  official: { core-2026-10-09: ["439"] }
+effect.banish-kept:
+  summary: '"When you play this, banish a unit here. When you hold here, kill this to play the banished card, ignoring its cost." (Dockside Lock-Up): the banished card is marked as kept by the source; the later instruction plays that card (any player''s), wherever it was banished from, by the source''s controller.'
+  official: { core-2026-10-09: ["355"] }
+channel.extra:
+  summary: '"If you would channel runes, channel that many runes plus 1 exhausted rune instead." (Seraphic Wyvern): each time its controller channels one or more runes, one more is channeled exhausted, for each such unit.'
+  official: { core-2026-10-09: ["439"] }
+move.no-base:
+  summary: '"Units can''t move to base." (Minotaur Reckoner): no unit takes a Standard Move to its base, nor is moved there by an effect (a recall is not a move).'
+  official: { core-2026-10-09: ["439"] }
+play.opened-here:
+  summary: '"Any player may pay [Rainbow][Rainbow] as an additional cost to play a Dragon. If they do, they play it to this battlefield." (Dragon Roost): a Dragon unit may also be played to this battlefield, at its normal speed, paying [Rainbow][Rainbow] more; elsewhere it costs nothing more.'
+  official: { core-2026-10-09: ["355"] }
+condition.showdown-here:
+  summary: '"During showdowns here": a showdown is going on at the source''s battlefield.'
+  official: { core-2026-10-09: ["340"] }
+prohibition:
+  summary: '"I can''t be chosen by enemy spells and abilities unless I''m in combat", "This can''t be countered.", "Your spells and abilities can''t be countered.", "Units can''t be played here.", "Enemy units here with less Might than me don''t deal combat damage.", "Players can''t score here until their third turn.": a static "can''t" while its source is on the board (a spell''s own on the chain), printed, granted while Empowered, by an aura or an Equipment, or given by an effect this turn. With no side it binds its source; with one, the objects, plays or players of that side (seen from its controller; a battlefield''s from the player who controls it), at its battlefield if it says "here", weaker than it if it says so, before a turn number if it says so.'
+  official: { core-2026-10-09: ["108", "109"] }
+trigger.hold-conquer:
+  summary: '"My hold effects are also conquer effects, and vice versa." (an Equipment''s attached text): the unit''s "When I hold" abilities also trigger as its controller conquers its battlefield, and its "When I conquer" abilities as they hold it.'
+  official: { core-2026-10-09: ["383"] }
+zone.put-top-or-bottom:
+  summary: '"Its owner places it on the top or bottom of their Main Deck.": the card goes on top of its owner''s Main Deck, then its owner chooses to keep it there or put it on the bottom (a recycle).'
+  official: { core-2026-10-09: ["105"] }
+trigger.you-spend-buff:
+  summary: '"When you spend a buff": triggers when its controller spends the buff of one of their units, as a cost or by an effect.'
+  official: { core-2026-10-09: ["383"] }
+trigger.you-discard:
+  summary: '"When you discard one or more cards": triggers once for the cards its controller discards for one cost or effect.'
+  official: { core-2026-10-09: ["383"] }
+trigger.you-recycle:
+  summary: '"When you recycle one or more cards": triggers once for the cards its controller recycles for one cost or effect; runes are not cards.'
+  official: { core-2026-10-09: ["383"] }
+trigger.opponent-scores:
+  summary: '"When an opponent scores": triggers when another player gains one or more points.'
+  official: { core-2026-10-09: ["383"] }
+condition.left-battlefield:
+  summary: '"When I move from a battlefield": a move trigger that only fires when the place the unit left was a battlefield.'
+  official: { core-2026-10-09: ["383.2.a.1"] }
+count.conquered:
+  summary: '"for each battlefield you''ve conquered this turn": the conquests of the player this turn.'
+  official: { core-2026-10-09: ["357"] }
+count.hold-points:
+  summary: '"for each point you scored from holding this turn": the points the player gained from holding this turn.'
+  official: { core-2026-10-09: ["357"] }
+filter.less-might:
+  summary: '"an enemy unit here with less Might than me": the target has less Might than the source of the ability, as it is chosen.'
+  official: { core-2026-10-09: ["355"] }
+condition.fewer-runes:
+  summary: '"If you control fewer runes than an opponent": some opponent controls more runes than the player.'
+  official: { core-2026-10-09: ["357"] }
+prohibition.be-played:
+  summary: '"I can''t be played on your first, second, or third turns.": the card is not a legal play before its controller''s turn of that number.'
+  official: { core-2026-10-09: ["357"] }
+prohibition.channel:
+  summary: '"While I''m at a battlefield, players only channel 1 rune at the start of their Channel Phase.": every player channels one rune, not two, while it holds.'
+  official: { core-2026-10-09: ["315.3"] }
+prohibition.awaken:
+  summary: '"Units don''t ready during the Awaken Phase.": no unit readies there, whoever controls it; runes, gear and legends still do.'
+  official: { core-2026-10-09: ["315.1"] }
+trigger.you-defend:
+  summary: '"When you defend at a battlefield": once for each combat in which the player is the defender, wherever the source is; a unit that joins the combat later does not make it trigger again.'
+  official: { core-2026-10-09: ["383"] }
+cost.either:
+  summary: '"Your spells that choose me cost {1} or [Rainbow] less.": the player chooses which as they pay; when only one of the two can be taken off, that one is.'
+  official: { core-2026-10-09: ["356.4"] }
+trigger.you-play-token:
+  summary: '"When you play a token unit": triggers each time its controller plays a unit token.'
+  official: { core-2026-10-09: ["383"] }
+trigger.you-recycle-rune:
+  summary: '"When you recycle a rune": triggers for each rune its controller recycles to pay Power; units, gear and the legend watch.'
+  official: { core-2026-10-09: ["383"] }
+trigger.equipped:
+  summary: '"When you attach an Equipment to me": triggers when an Equipment becomes attached to the unit, by an Equip ability or an effect.'
+  official: { core-2026-10-09: ["383"] }
+trigger.attached:
+  summary: '"As this is attached to a unit, choose another friendly unit.": chosen with the unit when its own Equip attaches it; an ability of the Equipment when another card''s effect attaches it.'
+  official: { core-2026-10-09: ["383"] }
+count.power-spent:
+  summary: '"If you''ve spent at least [A][A] this turn": the Power its controller paid this turn, from the pool or by recycling runes.'
+  official: { core-2026-10-09: ["357"] }
+count.xp-gained:
+  summary: '"If you''ve gained XP this turn": the XP its controller gained this turn.'
+  official: { core-2026-10-09: ["357"] }
+battlefield.enemy:
+  summary: '"an occupied enemy battlefield": a battlefield an opponent controls; a move or tokens sent there by an effect start a combat as any other arrival.'
+  official: { core-2026-10-09: ["355.4"] }
+trigger.again-here:
+  summary: '"Friendly [Deathknell] effects here trigger an additional time.", "Your conquer (hold) effects for conquering (holding) here trigger an additional time.": each such card where it happens adds one trigger.'
+  official: { core-2026-10-09: ["383"] }
+effect.modes.fresh:
+  summary: '"Choose one that hasn''t been chosen this turn": the modes its source took this turn are not offered again; with none left, nothing happens.'
+  official: { core-2026-10-09: ["403.2"] }
+damage.prevent-next:
+  summary: '"The next time that unit would be dealt damage this turn, prevent it.": the whole next damage, once.'
+  official: { core-2026-10-09: ["413"] }
+damage.double:
+  summary: '"Double all damage that would be dealt to it this turn.": each damage dealt to it this turn is doubled.'
+  official: { core-2026-10-09: ["413"] }
+prohibition.ready:
+  summary: '"I can''t be readied.": nothing readies it, the Awaken Phase too. "Spells and abilities can''t ready enemy units and gear.": effects do not ready them (runes and legends are readied all the same); the Awaken Phase does.'
+  official: { core-2026-10-09: ["315.1"] }
+prohibition.play-to-battlefield:
+  summary: '"Opponents can only play units to their base.": no battlefield is a legal place for their units, their unit tokens too.'
+  official: { core-2026-10-09: ["357"] }
+prohibition.moved-by-enemy:
+  summary: '"I can''t be moved by enemy spells and abilities.": a move effect an opponent controls does not move it.'
+  official: { core-2026-10-09: ["355.4"] }
+move.first-target:
+  summary: '"You may move a friendly unit to that enemy unit''s battlefield.": the destination is where the first chosen target is.'
+  official: { core-2026-10-09: ["355.4"] }
+move.outmatched:
+  summary: '"Move me to an occupied enemy battlefield if my Might is greater than the total Might of enemy units there.": only such battlefields are destinations.'
+  official: { core-2026-10-09: ["355.4"] }
+count.my-equipment:
+  summary: '"for each Equipment attached to me": the Equipment attached to the source. "Deal 2 to it for each …" is one instance of damage.'
+  official: { core-2026-10-09: ["357"] }
+count.same-name:
+  summary: '"for each other unit you control here with my name": the other units of its controller at its location with its name.'
+  official: { core-2026-10-09: ["357"] }
+effect.recycle-runes:
+  summary: '"Recycle all your runes": every rune the player controls goes to the bottom of their Rune Deck.'
+  official: { core-2026-10-09: ["403"] }
+combat.ignore-tank:
+  summary: '"You ignore [Tank] while assigning combat damage here.": the assigner need not assign lethal damage to Tank units first.'
+  official: { core-2026-10-09: ["467.2"] }
+equipment.double:
+  summary: '"Each Equipment attached to me gives double its base Might bonus.": the Might each gives counts twice.'
+  official: { core-2026-10-09: ["357"] }
+deck.any-number:
+  summary: '"Your deck can have any number of cards named …": the three-copy limit does not apply to it.'
+  official: { core-2026-10-09: ["825"] }
+play.to-lone-enemy:
+  summary: '"I can be played to an occupied battlefield if an enemy unit is alone there.", "Friendly units can be played …": a battlefield where an opponent has exactly one unit is a legal place.'
+  official: { core-2026-10-09: ["357"] }
+play.only-conquered:
+  summary: '"Play me only to a battlefield you conquered this turn.": no other place is legal.'
+  official: { core-2026-10-09: ["357"] }
+ability.legend-gains:
+  summary: '"Friendly legends have "[Exhaust]: Give a unit +3 Might this turn."": while the card is on the board, its controller''s legend has the ability.'
+  official: { core-2026-10-09: ["374"] }
+cost.additional-if:
+  summary: '"If you''ve played a spell this turn, you may pay … as an additional cost to play me.": the optional cost is offered only while the condition holds.'
+  official: { core-2026-10-09: ["355.1.a"] }
+cost.first-gear:
+  summary: '"The first friendly gear activated ability played each turn costs {1} less."'
+  official: { core-2026-10-09: ["356"] }
+cost.repeat-less:
+  summary: '"Friendly [Repeat] costs cost {1} less.": each Repeat cost paid, not the other optional costs.'
+  official: { core-2026-10-09: ["356"] }
+cost.flow-less:
+  summary: '"Spells with [Flow] you play from your trash cost {2} less, to a minimum of {1}."'
+  official: { core-2026-10-09: ["356"] }
+trigger.chosen-by-spell:
+  summary: '"When you choose me with a spell": a spell its controller plays chooses it; an ability does not.'
+  official: { core-2026-10-09: ["383"] }
+trigger.you-use-gear:
+  summary: '"When you use an activated ability of a gear": an ability of a gear its controller activated has resolved (one that adds resources too).'
+  official: { core-2026-10-09: ["377.2.a"] }
+trigger.move-together:
+  summary: '"When an opponent moves to a battlefield other than mine": once for the units that moved together.'
+  official: { core-2026-10-09: ["383"] }
+condition.mightiest:
+  summary: '"a unit with Might greater than each other unit on the board".'
+  official: { core-2026-10-09: ["357"] }
+equipment.aura-here:
+  summary: 'An Equipment''s "Your units here": at the location of the unit it is attached to; none while unattached.'
+  official: { core-2026-10-09: ["357"] }
+effect.next-has:
+  summary: '"The next unit you play this turn has [Accelerate].", "The next spell you play this turn deals 1 Bonus Damage.": the next card of that kind its controller plays has the keyword as it is played and for the turn; unused, it lapses with the turn.'
+  official: { core-2026-10-09: ["356"] }
+effect.kill-rest:
+  summary: '"Each player chooses a unit they control. Kill the rest.": each player in turn order keeps one unit, chosen as it resolves; every other unit on the board is killed.'
+  official: { core-2026-10-09: ["359"] }
+keyword.repeat.given:
+  summary: '"While I''m in a showdown, your spells have [Repeat] {2}[Chaos].", "Give the next spell you play this turn [Repeat] equal to its cost.": a spell has the [Repeat] costs given to it as it is played, after its printed ones; each is paid on its own.'
+  official: { core-2026-10-09: ["356"] }
+cost.change.chooses-me:
+  summary: '"Your spells that choose me cost {1} or [Rainbow] less.": the change applies while one of the targets chosen so far is its source.'
+  official: { core-2026-10-09: ["356"] }
+trigger.might-reached:
+  summary: '"When my Might becomes 10 or more": the unit''s Might goes from less than that to that much or more between two cleanups (one entering the board with it does not trigger).'
+  official: { core-2026-10-09: ["383"] }
+trigger.scored:
+  summary: '"When I score": its controller scores a point by conquering or holding the battlefield where the unit is (a replaced or forbidden point does not trigger).'
+  official: { core-2026-10-09: ["383"] }
+trigger.you-draw:
+  summary: '"When you draw 1 or more cards": its controller draws; once for all that one cost or effect draws.'
+  official: { core-2026-10-09: ["383"] }
+trigger.chosen-here:
+  summary: '"When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1.": the battlefield''s ability, controlled by that player; once a turn for each player.'
+  official: { core-2026-10-09: ["383"] }
+keyword.gold-adds-more:
+  summary: '"While your score is within 3 points of the Victory Score, your Gold [Add] an additional {1}."'
+  official: { core-2026-10-09: ["359"] }
+combat.tie-recalls-all:
+  summary: '"If a combat where you are the attacker ends in a tie, recall ALL units instead.": when attackers are recalled because defenders remain, the defenders go to their base too.'
+  official: { core-2026-10-09: ["468"] }
+damage.ward-effects:
+  summary: '"Prevent all damage that enemy spells and abilities would deal to me.": combat damage is dealt as usual.'
+  official: { core-2026-10-09: ["410"] }
+control.take:
+  summary: '"Take control of it and recall it.": the unit goes to the base of the player who takes it, who controls it from then on; its Equipment stays attached to it, under its own controller.'
+  official: { core-2026-10-09: ["359", "718.5.f"] }
+condition.enemy-alone-there:
+  summary: '"Then, if there''s an enemy unit alone at that battlefield": exactly one unit of an opponent''s at the battlefield the moved unit left.'
+  official: { core-2026-10-09: ["359"] }
+effect.reveal-until:
+  summary: '"Reveal cards from the top of your Main Deck until you reveal a unit. Play it, ignoring its cost, and recycle the rest."'
+  official: { core-2026-10-09: ["359"] }
+play.gains-tag:
+  summary: '"As you play me, choose Bird, Cat, Dog, or Poro. I gain that tag.": a play step, among those tags; the permanent has the chosen one.'
+  official: { core-2026-10-09: ["356"] }
+cost.change.chooses-tag:
+  summary: '"This costs {2} less if you choose a Bird, Cat, Dog, or Poro.": the change applies while one of the targets chosen so far has one of the tags; a play it alone makes payable is offered.'
+  official: { core-2026-10-09: ["356"] }
+effect.free-hides:
+  summary: '"You can hide ignoring costs this turn.": hiding costs its controller nothing until the turn ends.'
+  official: { core-2026-10-09: ["359"] }
+effect.return-champion:
+  summary: '"Return your Chosen Champion from your trash to your Champion Zone if it is empty."'
+  official: { core-2026-10-09: ["359"] }
+move.with-it:
+  summary: '"I may be moved with it": the unit goes to the location of the unit the trigger is about, a base too.'
+  official: { core-2026-10-09: ["359"] }
+condition.left-my-place:
+  summary: '"When a friendly unit moves from my location": the place that unit left last is where the source is.'
+  official: { core-2026-10-09: ["383"] }
+effect.picks:
+  summary: '"Deal 6 to it unless its controller has you draw 2.", "Each other player chooses Cards or Runes.", "They guess a card type.": as the instruction resolves, a player (an opponent, or its controller) chooses one of its effects, and that one is done for its controller.'
+  official: { core-2026-10-09: ["359"] }
+cost.any-amount:
+  summary: '"Pay any amount of [Rainbow] to deal that much damage …", "Pay any amount of Energy to [Add] that much [Rainbow].": as it resolves, its controller chooses an amount they can pay, pays it, and the effect reads it. "As an additional cost to play this, pay any amount of Power.": the amount is a play step, paid with the cost.'
+  official: { core-2026-10-09: ["356"] }
+effect.guess:
+  summary: '"Reveal the top card of your Main Deck. If it has that type, recycle it. Otherwise, draw it."'
+  official: { core-2026-10-09: ["359"] }
+effect.reveal-top:
+  summary: '"Reveal the top 5 cards of your Main Deck. Deal 1 … for each card with [Hidden], then recycle them.": the cards that fit are counted, then all go to the bottom of the deck.'
+  official: { core-2026-10-09: ["359"] }
+effect.reveal-contest:
+  summary: '"Each player reveals the top card of their Main Deck. If you revealed a card with the lowest Energy cost, draw it. Recycle the rest.": a tie for the lowest counts.'
+  official: { core-2026-10-09: ["359"] }
+effect.reveal-rune:
+  summary: '"Reveal the top rune of your rune deck, then recycle it. Do one of the following based on its domain": the case of that domain, if there is one; its targets are chosen as it resolves.'
+  official: { core-2026-10-09: ["359"] }
+effect.might-by:
+  summary: '"Give a friendly unit +Might equal to the burned card''s Might this turn.", "+Might this turn equal to the Energy cost of the gear you returned": an amount read as it resolves.'
+  official: { core-2026-10-09: ["359"] }
+burn.unit:
+  summary: '"[Burn 1]. When you burn a unit this way, do this: …": done for each unit card burned, its target chosen as it resolves.'
+  official: { core-2026-10-09: ["359"] }
+effect.replay:
+  summary: '"Then, if it had 3 Might or less, you may play this from your trash for [Rainbow].": once the spell has resolved and is in the trash, its controller may play it again for that cost. Not offered when it has nothing left to choose.'
+  official: { core-2026-10-09: ["359"] }
+effect.dig-opponent:
+  summary: '"Each opponent reveals the top card of their Main Deck. Choose one and banish it, then play it, ignoring its cost.": the card comes from an opponent''s Main Deck; the player of the effect plays and controls it.'
+  official: { core-2026-10-09: ["359"] }
+effect.returned-might:
+  summary: '"Return a friendly unit to its owner''s hand. You may play a unit with less Might than that unit had": the Might the unit had as it left the board.'
+  official: { core-2026-10-09: ["359"] }
+play.to-cost-place:
+  summary: '"As an additional cost to play me, kill a Bird, Cat, Dog, or Poro you control. You may play me to its battlefield (even if you don''t have other units there).": the battlefield where the killed unit is.'
+  official: { core-2026-10-09: ["356"] }
+filter.within-cost:
+  summary: '"a unit … that costs no more Energy and no more Power than the killed unit": compared with the object of the play''s cost action as the target is chosen.'
+  official: { core-2026-10-09: ["356"] }
+attachment.attach-or-detach:
+  summary: '"Choose a unit and an Equipment with the same controller. Attach that Equipment to that unit or detach that Equipment from that unit.": attached to that unit, it is detached; otherwise it is attached to it. The second one chosen has the first one''s controller.'
+  official: { core-2026-10-09: ["359"] }
+attachment.take:
+  summary: '"If it''s equipped, you may attach one of its Equipment to me.": an Equipment of that unit goes to the source.'
+  official: { core-2026-10-09: ["359"] }
+keyword.quick-draw.given:
+  summary: '"Each Equipment in your hand has [Quick-Draw].": an aura on the cards in the hand; the Equipment keeps it as it is played.'
+  official: { core-2026-10-09: ["359"] }
+cost.by-cost-object:
+  summary: '"You may kill a friendly unit as an additional cost to play me. If you do, I cost {1} less for each Energy it costs and [Order] less for each Power it costs.": a discount counted on the object the cost acts on, as the play is paid.'
+  official: { core-2026-10-09: ["359"] }
+effect.dig-it:
+  summary: '"… banish a unit or gear from among them and play it …. Then you may do this: Empower it.": the card a dig took is "it" for the rest of the effect.'
+  official: { core-2026-10-09: ["359"] }
+trigger.you-kill:
+  summary: '"When you kill a stunned enemy unit", "When you kill a unit with a spell": a kill belongs to the player whose spell or ability is resolving as the unit dies; in a combat, to the other side of that combat.'
+  official: { core-2026-10-09: ["359"] }
+buff.many:
+  summary: '"I can have any number of buffs.": each further buff counts for its Might; a spent buff takes one away.'
+  official: { core-2026-10-09: ["359"] }
+filter.or-paid:
+  summary: '"… with 3 Might or less. If you paid the additional cost, choose any enemy unit at a battlefield instead.": the filter is lifted for a play that paid its additional cost, which is asked first.'
+  official: { core-2026-10-09: ["359"] }
+token.double:
+  summary: '"Once each turn, if you would play a token unit while I''m at a battlefield, you may play that token and an additional copy of it instead.": the first token unit of the turn comes with a copy.'
+  official: { core-2026-10-09: ["359"] }
+cost.any-number:
+  summary: '"As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by [Order] for each killed this way.": the cost action is asked again until the player says none; discounts count the objects chosen.'
+  official: { core-2026-10-09: ["359"] }
+trigger.seen:
+  summary: '"As you look at or reveal me from the top of your deck, you may banish me. If you do, you may play me for [Rainbow]." (as errata''d): a look, a Predict or a reveal that leaves the card in the deck or the trash; asked once the look is over, the card is banished as the ability resolves, then played if its Power is paid.'
+  official: { core-2026-10-09: ["359"] }
+keyword.hidden.for-energy:
+  summary: '"You may pay {1} to hide a card with [Hidden] instead of [Rainbow].": hiding costs {1} while it can be paid.'
+  official: { core-2026-10-09: ["359"] }
+effect.pick-up:
+  summary: '"Put a Teemo unit you own into your hand from your Champion Zone or the board.": chosen as it resolves when there are several.'
+  official: { core-2026-10-09: ["359"] }
+control.take-here:
+  summary: '"Take control of an enemy unit at a battlefield. Ready it. (Start a combat if other enemies are there. Otherwise, conquer.)", "Lose control of that unit and recall it at end of turn.": the unit stays where it is under its new controller, its Equipment detached; the battlefield becomes contested by them. At end of turn its owner takes it back, in their base.'
+  official: { core-2026-10-09: ["359"] }
+target.legend-unit-gear:
+  summary: '"You may disempower something you control to empower a legend, unit, or gear.": the units and gear on the board, and the legends.'
+  official: { core-2026-10-09: ["359"] }
+replacement.chosen-to-might:
+  summary: '"If a spell or ability that chooses me would stun me, give me -Might, or return me to hand, give me +3 Might instead.": for a target the spell or ability chose, not for its own source.'
+  official: { core-2026-10-09: ["359"] }
+effect.killed-count:
+  summary: '"Kill any number of friendly Bomb tokens. At end of turn, play that many Bomb tokens to a single battlefield.": the objects the effect killed are counted as it resolves; the battlefield is chosen at end of turn.'
+  official: { core-2026-10-09: ["359"] }
+cost.banish-self:
+  summary: '"{3}[Mind], Banish this: Play all units banished with this, ignoring their costs. (Use only if unattached.)": the source is banished as the cost is paid; not offered while it is attached.'
+  official: { core-2026-10-09: ["359"] }
+replacement.peek-before-reveal:
+  summary: '"If you would reveal cards from a deck, look at the top card first. You may recycle it. Then reveal those cards.": asked once before each reveal of deck cards by its controller, and the card looked at is the top one of the deck revealed ("each opponent reveals the top card of their Main Deck": they reveal, not the caster).'
+  official: { core-2026-10-09: ["359"] }
+effect.owner-plays:
+  summary: '"You may choose a unit from it. They play that unit to that battlefield, ignoring any and all costs. When they do, [Stun] it.": the card chosen is played by its owner, at the battlefield chosen.'
+  official: { core-2026-10-09: ["359"] }
+effect.recycle-rest:
+  summary: '"Each player chooses 2 units, 2 gear, 2 runes, and 2 cards in their hands. Recycle the rest.": every unit, gear and rune on the board and every card in a hand that was not chosen goes to the bottom of its owner''s deck.'
+  official: { core-2026-10-09: ["359"] }
+effect.spell-hits:
+  summary: '"This deals 1 additional Bonus Damage for each time this spell has dealt damage this turn.": counted by card name, for every time a spell of that name dealt damage this turn.'
+  official: { core-2026-10-09: ["359"] }
+turn.skip-draw:
+  summary: '"Skip your Draw Phase.": no card is drawn in it (and no Burn Out from it).'
+  official: { core-2026-10-09: ["359"] }
+play.from-trash-any:
+  summary: '"You may play cards from your trash.": for their own costs, at their own speed. A card with [Flow] there is played for its Flow cost or for its own, as the player chooses.'
+  official: { core-2026-10-09: ["359"] }
+replacement.trash-to-banish:
+  summary: '"If a card would go to your trash from anywhere other than your Main Deck, banish it instead."'
+  official: { core-2026-10-09: ["359"] }
+equipment.copies-text:
+  summary: '"As this is attached to a unit, copy that unit''s text to this Equipment''s effect text for as long as this is attached to it.": the unit has its printed keywords, triggers, abilities and auras once more.'
+  official: { core-2026-10-09: ["359"] }
+effect.add-legend:
+  summary: '"When you play me, choose one of those legends and add it to your Legend Zone while I''m on the board.": a legend of the deck''s extra legends, ready, until the source leaves the board.'
+  official: { core-2026-10-09: ["359"] }
+deck.extra-legends:
+  summary: '"If Neeko is in your deck, choose 3 different legends in addition to your starting legend. (Different means none match names.)"'
+  official: { core-2026-10-09: ["103"] }
+deck.sideboard:
+  summary: 'Tournament Rules 601.1.c and 403: a Constructed sideboard holds 10 or fewer cards the Main Deck could hold; the copies of a name are counted over the Main Deck and the sideboard. Between two games of a match, cards are swapped one for one, and the Chosen Champion may become any legal champion of the Main Deck; not after a drawn game; the registered deck is back before a new match.'
+  official: {}
+combat.designations:
+  summary: 'The attacker and defender designations last until the combat ends: "while attacking", "an attacking unit", [Assault] and [Shield] are still read while the combat result and its triggers resolve.'
+  official: { core-2026-10-09: ["468.7.a"] }
+effect.linked:
+  summary: An instruction whose target is no longer legal is ignored, and so is a later instruction that refers to that target ("Kill a unit at a battlefield. Its controller draws 2."); instructions that refer to nothing of it still happen.
+  official: { core-2026-10-09: ["359.3.e.5", "359.3.e.14"] }
+recycle.order:
+  summary: Cards recycled together go to the bottom of the deck in a random order.
+  official: { core-2026-10-09: ["417.5"] }

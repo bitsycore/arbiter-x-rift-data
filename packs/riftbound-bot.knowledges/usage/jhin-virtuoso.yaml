@@ -1,0 +1,91 @@
+legend: Jhin, Virtuoso
+decks: 2
+cards:
+- card: Curtain Call
+  share: 100
+  copies: 3.0
+- card: Deadly Flourish
+  share: 100
+  copies: 3.0
+- card: Ferrous Forerunner
+  share: 100
+  copies: 2.0
+- card: Forecaster
+  share: 100
+  copies: 3.0
+- card: Jhin, Meticulous Killer
+  share: 100
+  copies: 1.0
+- card: Noxus Hopeful
+  share: 100
+  copies: 3.0
+- card: Rocket Barrage
+  share: 100
+  copies: 2.0
+- card: Sprite Burst
+  share: 100
+  copies: 2.0
+- card: Stupefy
+  share: 100
+  copies: 3.0
+- card: Thousand-Tailed Watcher
+  share: 100
+  copies: 2.0
+- card: Bilgewater Tracker
+  share: 50
+  copies: 2.0
+- card: Clocktower Guardian
+  share: 50
+  copies: 1.0
+- card: Consult the Past
+  share: 50
+  copies: 3.0
+- card: Falling Comet
+  share: 50
+  copies: 1.0
+- card: Falling Star
+  share: 50
+  copies: 1.0
+- card: Inferna
+  share: 50
+  copies: 2.0
+- card: Kai'Sa, Survivor
+  share: 50
+  copies: 1.0
+- card: Mischievous Marai
+  share: 50
+  copies: 3.0
+- card: Orb of Regret
+  share: 50
+  copies: 1.0
+- card: Plundering Poro
+  share: 50
+  copies: 3.0
+- card: Progress Day
+  share: 50
+  copies: 1.0
+- card: Promising Future
+  share: 50
+  copies: 3.0
+- card: Singularity
+  share: 50
+  copies: 2.0
+- card: Temporal Breach
+  share: 50
+  copies: 3.0
+- card: The Empyrean
+  share: 50
+  copies: 2.0
+- card: Time Warp
+  share: 50
+  copies: 2.0
+- card: Unchecked Power
+  share: 50
+  copies: 1.0
+runes:
+- card: Fury Rune
+  share: 100
+  copies: 4.5
+- card: Mind Rune
+  share: 100
+  copies: 7.5

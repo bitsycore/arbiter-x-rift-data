@@ -1,0 +1,472 @@
+- id: rb:ogs-001-024
+  name: Annie, Fiery
+  card_type: unit
+  domains:
+  - fury
+  energy_cost: 5
+  power_cost: 1
+  might: 4
+  champion: true
+  keywords:
+  - bonus-damage
+  text: Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)
+  tags:
+  - Annie
+  - Noxus
+  status: implemented
+- id: rb:ogs-002-024
+  name: Firestorm
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 6
+  power_cost: 1
+  effect:
+    do: at_battlefield
+    effect:
+      do: each
+      group: enemy_unit_here
+      effect:
+        do: deal
+        amount: 3
+        target: any_unit
+  text: Deal 3 to all enemy units at a battlefield.
+  status: implemented
+- id: rb:ogs-003-024
+  name: Incinerate
+  card_type: spell
+  domains:
+  - fury
+  energy_cost: 2
+  keywords:
+  - action
+  effect:
+    do: deal
+    amount: 2
+    target: any_unit_at_battlefield
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Deal 2 to a unit at a battlefield.
+  status: implemented
+- id: rb:ogs-004-024
+  name: Master Yi, Meditative
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 5
+  power_cost: 1
+  might: 4
+  champion: true
+  text: While you have 8+ runes, I have +4 Might.
+  tags:
+  - Master Yi
+  - Ionia
+  auras:
+  - to: me
+    grant:
+      might: 4
+    conditions:
+    - is: count
+      count: runes
+      min: 8
+  status: implemented
+- id: rb:ogs-005-024
+  name: Zephyr Sage
+  card_type: unit
+  domains:
+  - calm
+  energy_cost: 6
+  power_cost: 1
+  might: 6
+  keywords:
+  - shield
+  text: '[Shield] (+1 Might while I''m a defender.)'
+  tags:
+  - Ionia
+  - Bird
+  status: implemented
+- id: rb:ogs-006-024
+  name: Lux, Illuminated
+  card_type: unit
+  domains:
+  - mind
+  energy_cost: 6
+  power_cost: 1
+  might: 5
+  champion: true
+  triggers:
+  - when:
+      you_play:
+        card_type: spell
+        min_energy: 5
+    effect:
+      do: might
+      amount: 3
+      target: me
+  text: When you play a spell that costs {5} or more, give me +3 Might this turn.
+  tags:
+  - Lux
+  - Demacia
+  status: implemented
+- id: rb:ogs-007-024
+  name: Garen, Rugged
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 6
+  power_cost: 1
+  might: 5
+  champion: true
+  keywords:
+  - assault:2
+  - shield:2
+  text: '[Assault 2], [Shield 2] (+2 Might while I''m an attacker or defender.)'
+  tags:
+  - Elite
+  - Garen
+  - Demacia
+  status: implemented
+- id: rb:ogs-008-024
+  name: Gentlemen's Duel
+  card_type: spell
+  domains:
+  - body
+  energy_cost: 6
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: then
+    steps:
+    - do: might
+      amount: 3
+      target: friendly_unit
+    - do: trade
+      target: it
+      other: enemy_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Give a friendly unit +3 Might this turn. Then choose an enemy unit. They deal damage equal to their Mights to each other.
+  status: implemented
+- id: rb:ogs-009-024
+  name: Master Yi, Honed
+  card_type: unit
+  domains:
+  - body
+  energy_cost: 7
+  power_cost: 1
+  might: 6
+  champion: true
+  keywords:
+  - ganking
+  - enters-ready
+  text: |-
+    [Ganking] (I can move from battlefield to battlefield.)
+    I enter ready.
+  tags:
+  - Master Yi
+  - Ionia
+  status: implemented
+- id: rb:ogs-010-024
+  name: Annie, Stubborn
+  card_type: unit
+  domains:
+  - chaos
+  energy_cost: 4
+  power_cost: 1
+  might: 3
+  champion: true
+  triggers:
+  - when: played
+    effect:
+      do: put
+      target: trash_spell
+      to: hand
+  text: When you play me, return a spell from your trash to your hand.
+  tags:
+  - Annie
+  - Noxus
+  status: implemented
+- id: rb:ogs-011-024
+  name: Flash
+  card_type: spell
+  domains:
+  - chaos
+  energy_cost: 2
+  keywords:
+  - reaction
+  effect:
+    do: up_to
+    count: 2
+    effect:
+      do: move
+      target: friendly_unit
+      to: base
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Move up to 2 friendly units to base.
+  status: implemented
+- id: rb:ogs-012-024
+  name: Blast of Power
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 1
+  keywords:
+  - action
+  effect:
+    do: kill
+    target: any_unit_at_battlefield
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Kill a unit at a battlefield.
+  status: implemented
+- id: rb:ogs-013-024
+  name: Garen, Commander
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 1
+  might: 5
+  champion: true
+  text: Other friendly units have +1 Might here.
+  tags:
+  - Elite
+  - Garen
+  - Demacia
+  auras:
+  - to:
+      what: unit
+      whose: friendly
+      at: here
+      other: true
+    grant:
+      might: 1
+  status: implemented
+- id: rb:ogs-014-024
+  name: Lux, Crownguard
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 4
+  might: 2
+  champion: true
+  activated:
+  - energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 2
+      only: spells
+    reaction: true
+  text: 'Exhaust: [Reaction] — [Add] {2}. Use only to play spells. (Abilities that add resources can''t be reacted to.)'
+  tags:
+  - Lux
+  - Demacia
+  status: implemented
+- id: rb:ogs-015-024
+  name: Recruit the Vanguard
+  card_type: spell
+  domains:
+  - order
+  energy_cost: 6
+  keywords:
+  - action
+  effect:
+    do: token
+    token:
+      name: Recruit
+      card_type: unit
+      might: 1
+    count: 4
+    choose: true
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Play four 1 Might Recruit unit tokens. (They can be played to your base or to battlefields you control.)
+  status: implemented
+- id: rb:ogs-016-024
+  name: Vanguard Attendant
+  card_type: unit
+  domains:
+  - order
+  energy_cost: 6
+  power_cost: 1
+  might: 5
+  keywords:
+  - enters-ready
+  text: I enter ready.
+  tags:
+  - Elite
+  - Demacia
+  status: implemented
+- id: rb:ogs-017-024
+  name: Annie, Dark Child (Starter)
+  card_type: legend
+  domains:
+  - fury
+  - chaos
+  triggers:
+  - when: end_of_turn
+    effect:
+      do: ready_runes
+      count: 2
+      up_to: true
+  text: At the end of your turn, ready up to 2 runes.
+  tags:
+  - Annie
+  status: implemented
+- id: rb:ogs-018-024
+  name: Tibbers
+  card_type: unit
+  domains:
+  - fury
+  - chaos
+  energy_cost: 8
+  power_cost: 2
+  might: 7
+  signature: true
+  triggers:
+  - when: played
+    effect:
+      do: each
+      group: any_unit_at_battlefield
+      effect:
+        do: deal
+        amount: 3
+        target: any_unit
+  text: When you play me, deal 3 to all units at battlefields.
+  tags:
+  - Annie
+  status: implemented
+- id: rb:ogs-019-024
+  name: Master Yi, Wuju Bladesman (Starter)
+  card_type: legend
+  domains:
+  - calm
+  - body
+  text: While a friendly unit defends alone, it gets +2 Might.
+  tags:
+  - Master Yi
+  auras:
+  - to: friendly_unit
+    grant:
+      might: 2
+    conditions:
+    - is: defending
+      who: it
+    - is: alone
+      who: it
+  status: implemented
+- id: rb:ogs-020-024
+  name: Highlander
+  card_type: spell
+  domains:
+  - calm
+  - body
+  energy_cost: 4
+  signature: true
+  keywords:
+  - reaction
+  effect:
+    do: instead_of_dying
+    target: friendly_unit
+    effect:
+      do: then
+      steps:
+      - do: heal
+        target: it
+      - do: exhaust
+        target: it
+      - do: put
+        target: it
+        to: base
+  text: |-
+    [Reaction] (Play any time, even before spells and abilities resolve.)
+    Choose a friendly unit. The next time it would die this turn, heal it, exhaust it, and recall it instead. (Send it to base. This isn't a move.)
+  tags:
+  - Master Yi
+  status: implemented
+- id: rb:ogs-021-024
+  name: Lux, Lady of Luminosity (Starter)
+  card_type: legend
+  domains:
+  - mind
+  - order
+  triggers:
+  - when:
+      you_play:
+        card_type: spell
+        min_energy: 5
+    effect:
+      do: draw
+      count: 1
+  text: When you play a spell that costs {5} or more, draw 1.
+  tags:
+  - Lux
+  status: implemented
+- id: rb:ogs-022-024
+  name: Final Spark
+  card_type: spell
+  domains:
+  - mind
+  - order
+  energy_cost: 8
+  signature: true
+  keywords:
+  - action
+  effect:
+    do: deal
+    amount: 8
+    target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Deal 8 to a unit.
+  tags:
+  - Lux
+  status: implemented
+- id: rb:ogs-023-024
+  name: Garen, Might of Demacia (Starter)
+  card_type: legend
+  domains:
+  - body
+  - order
+  triggers:
+  - when: conquer
+    effect:
+      do: draw
+      count: 2
+    condition:
+      is: count
+      count:
+        objects: friendly_unit_here
+      min: 4
+  text: When you conquer, if you have 4+ units at that battlefield, draw 2.
+  tags:
+  - Garen
+  status: implemented
+- id: rb:ogs-024-024
+  name: Decisive Strike
+  card_type: spell
+  domains:
+  - body
+  - order
+  energy_cost: 5
+  power_cost: 1
+  signature: true
+  keywords:
+  - action
+  effect:
+    do: each
+    group: friendly_unit
+    effect:
+      do: might
+      amount: 2
+      target: any_unit
+  text: |-
+    [Action] (Play on your turn or in showdowns.)
+    Give friendly units +2 Might this turn.
+  tags:
+  - Garen
+  status: implemented

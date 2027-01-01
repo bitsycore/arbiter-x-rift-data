@@ -1,0 +1,109 @@
+legend: Mordekaiser, Iron Revenant
+decks: 2
+cards:
+- card: Ferrous Forerunner
+  share: 100
+  copies: 2.0
+- card: Honest Broker
+  share: 100
+  copies: 3.0
+- card: Long Sword
+  share: 100
+  copies: 2.0
+- card: Realm of Death
+  share: 100
+  copies: 3.0
+- card: Rengar, Unseen
+  share: 100
+  copies: 1.5
+- card: Sacrifice
+  share: 100
+  copies: 2.0
+- card: Trifarian Captain
+  share: 100
+  copies: 2.5
+- card: Vi, Peacekeeper
+  share: 100
+  copies: 2.0
+- card: Antagonistic Apparatus
+  share: 50
+  copies: 1.0
+- card: Bilgewater Tracker
+  share: 50
+  copies: 2.0
+- card: Carrion Dredger
+  share: 50
+  copies: 3.0
+- card: Deathgrip
+  share: 50
+  copies: 1.0
+- card: Divining Shells
+  share: 50
+  copies: 1.0
+- card: Faithful Manufactor
+  share: 50
+  copies: 2.0
+- card: Falling Star
+  share: 50
+  copies: 2.0
+- card: Forbidden Technique
+  share: 50
+  copies: 1.0
+- card: Harnessed Dragon
+  share: 50
+  copies: 2.0
+- card: Hidden Blade
+  share: 50
+  copies: 2.0
+- card: Hunting Dog
+  share: 50
+  copies: 3.0
+- card: Imperial Decree
+  share: 50
+  copies: 1.0
+- card: Jarvan IV, Royal Heir
+  share: 50
+  copies: 2.0
+- card: Kai'Sa, Survivor
+  share: 50
+  copies: 3.0
+- card: Meticulous Restorationist
+  share: 50
+  copies: 2.0
+- card: Mordekaiser, Dominating
+  share: 50
+  copies: 1.0
+- card: Mordekaiser, Twice Slain
+  share: 50
+  copies: 1.0
+- card: Noxus Hopeful
+  share: 50
+  copies: 3.0
+- card: Rek'Sai, Breacher
+  share: 50
+  copies: 2.0
+- card: Rift Herald
+  share: 50
+  copies: 2.0
+- card: Shady Spectacles
+  share: 50
+  copies: 1.0
+- card: Shen, Kinkou
+  share: 50
+  copies: 1.0
+- card: Spectral Matron
+  share: 50
+  copies: 2.0
+- card: Undying Legion
+  share: 50
+  copies: 1.0
+- card: Vanguard Captain
+  share: 50
+  copies: 2.0
+runes:
+- card: Fury Rune
+  share: 100
+  copies: 6.0
+- card: Order Rune
+  share: 100
+  copies: 6.0

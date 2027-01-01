@@ -1,0 +1,127 @@
+legend: Pyke, Bloodharbor Ripper
+decks: 2
+cards:
+- card: Falling Star
+  share: 100
+  copies: 2.5
+- card: Fizz, Trickster
+  share: 100
+  copies: 1.5
+- card: Noxus Hopeful
+  share: 100
+  copies: 2.0
+- card: Pyke, Dockside Butcher
+  share: 100
+  copies: 1.0
+- card: Star-Crossed
+  share: 100
+  copies: 2.0
+- card: Amateur Demolitionist
+  share: 50
+  copies: 1.0
+- card: An Offer You Can't Refuse
+  share: 50
+  copies: 1.0
+- card: Bedeviling Stranger
+  share: 50
+  copies: 2.0
+- card: Bewitching Spirit
+  share: 50
+  copies: 3.0
+- card: Bilgewater Tracker
+  share: 50
+  copies: 3.0
+- card: Cleave
+  share: 50
+  copies: 2.0
+- card: Detonate
+  share: 50
+  copies: 1.0
+- card: Downwell
+  share: 50
+  copies: 1.0
+- card: Existential Dread
+  share: 50
+  copies: 1.0
+- card: Ezreal, Prodigy
+  share: 50
+  copies: 3.0
+- card: Ferrous Forerunner
+  share: 50
+  copies: 1.0
+- card: Gust
+  share: 50
+  copies: 1.0
+- card: Hard Bargain
+  share: 50
+  copies: 1.0
+- card: Inferna
+  share: 50
+  copies: 2.0
+- card: Kai'Sa, Survivor
+  share: 50
+  copies: 2.0
+- card: Kharox
+  share: 50
+  copies: 2.0
+- card: Lingering Animus
+  share: 50
+  copies: 1.0
+- card: Lost to the Sands
+  share: 50
+  copies: 2.0
+- card: Mindsplitter
+  share: 50
+  copies: 1.0
+- card: Pack of Wonders
+  share: 50
+  copies: 3.0
+- card: Perfect Execution
+  share: 50
+  copies: 1.0
+- card: Pyke, Returned
+  share: 50
+  copies: 1.0
+- card: Rengar, Pouncing
+  share: 50
+  copies: 2.0
+- card: Runeblade Anvil
+  share: 50
+  copies: 2.0
+- card: Shimmering Swimmer
+  share: 50
+  copies: 2.0
+- card: Switcheroo
+  share: 50
+  copies: 2.0
+- card: Tail-Cloaked Matriarch
+  share: 50
+  copies: 3.0
+- card: The List
+  share: 50
+  copies: 3.0
+- card: Tideturner
+  share: 50
+  copies: 1.0
+- card: Tornado Warrior
+  share: 50
+  copies: 3.0
+- card: Traveling Merchant
+  share: 50
+  copies: 3.0
+- card: Treasure Hunter
+  share: 50
+  copies: 2.0
+- card: Treasure Trove
+  share: 50
+  copies: 2.0
+- card: Vex, Apathetic
+  share: 50
+  copies: 1.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 6.0
+- card: Fury Rune
+  share: 100
+  copies: 6.0

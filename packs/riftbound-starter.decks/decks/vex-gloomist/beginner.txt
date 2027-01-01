@@ -1,0 +1,46 @@
+# source: https://riftwatch.gg/sets/starter-decks/vex-champion-deck/
+# event or product: Unleashed Champion Deck: Vex (official Riot preconstructed deck)
+# date: 2026-05-08 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# cross-checked against https://github.com/joeyshi12/rift-showdown/tree/main/data/precons (vi--vex-champion-decks.txt)
+
+Legend
+1 Vex, Gloomist
+
+Champion
+1 Vex, Apathetic
+
+Main Deck
+1 Evelynn, Entrancing
+2 Mister Root
+2 Mutated Mouser
+3 Wuju Apprentice
+2 Allay, Eager Admirer
+1 Enthusiastic Promoter
+2 Mosstomper
+1 Nami, Headstrong
+1 Shadow
+2 Trevor Snoozebottom
+2 Herald of Spring
+1 Vex, Cheerless
+2 Vex, Mocking
+1 Megatusk
+1 Monch
+1 Iascylla
+2 Combat Experience
+2 Existential Dread
+2 Skyward Strike
+3 Back Off
+1 Scryer's Bloom
+2 Soul Sword
+2 Blast Cone
+
+Battlefields
+1 Amateur Recital
+1 Gardens of Becoming
+1 Ripper's Bay
+
+Rune Pool
+6 Calm Rune
+6 Chaos Rune

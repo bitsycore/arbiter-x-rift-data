@@ -1,0 +1,52 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/riftbound-showdown-manila-2026/#mazzo-c57849a2
+# also: https://riftwatch.gg/decks/manila-showdown-2026-11-28-4/
+# event or product: Riftbound Showdown Manila 2026 (513 players, TopDeck.gg; tournament data courtesy of TopDeck.gg)
+# date: 2026-11-27/29
+# level: 4
+# placement: 4th (Top 4)
+# note: legal under the 2026-11-23 Standard ban list
+
+Legend
+1 Riven, The Exile
+
+Champion
+1 Riven, Deserter
+
+Main Deck
+3 Astral Heron
+1 Baron Nashor
+3 Bedeviling Stranger
+2 Blitzcrank, Impassive
+1 Irelia, Fervent
+3 Reckless Innovator
+2 Tideturner
+2 Traveling Merchant
+3 Vex, Apathetic
+1 An Offer You Can't Refuse
+2 Defy
+3 Discipline
+2 Gust
+1 Not So Fast
+1 Rebuke
+2 Switcheroo
+1 Twilight Shroud
+3 Blade of the Exile
+3 The Good Stuff
+
+Battlefields
+1 Forge of the Fluft
+1 Hunters' Circle
+1 Rakelstake
+
+Rune Pool
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard
+1 Adaptatron
+2 Decree of Focus
+2 Hush
+1 Irelia, Fervent
+1 Not So Fast
+2 Star-Crossed
+1 Vilemaw

@@ -1,0 +1,51 @@
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-13/
+# event or product: Manila Showdown 2026 (513 players; data by TopDeck.gg, credit TopDeck.gg and riftwatch.gg)
+# date: 2026-11-28/29
+# level: 3
+# placement: 13th (Top 16)
+# note: post-2026-11-23 ban list; no banned card
+
+Legend
+1 Master Yi, Wuju Bladesman (Starter)
+
+Champion
+1 Master Yi, Tempered
+
+Main Deck
+3 Lonely Poro
+2 Pit Rookie
+3 Scuttle Crab
+3 First Mate
+1 Tomb-Raider Barbara
+2 Irelia, Fervent
+3 Rengar, Trophy Hunter
+2 Ruin Runner
+3 Charm
+3 Defy
+2 En Garde
+3 Punch First
+1 Sabotage
+3 Discipline
+1 Not So Fast
+1 Alpha Strike
+1 Rampage
+2 Guardian Angel
+
+Battlefields
+1 Abandoned Hall
+1 Grove of the God-Willow
+1 Vilemaw's Lair
+
+Rune Pool
+7 Body Rune
+5 Calm Rune
+
+Sideboard
+2 Decree of Strength
+1 Hush
+2 Sabotage
+1 Fiora, Peerless
+1 Onslaught
+1 Tomb-Raider Barbara
+1 Trinity Force
+1 Ruin Runner

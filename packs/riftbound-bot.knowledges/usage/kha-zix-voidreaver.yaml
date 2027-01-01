@@ -1,0 +1,97 @@
+legend: Kha'Zix, Voidreaver
+decks: 2
+cards:
+- card: Fizz, Trickster
+  share: 100
+  copies: 1.5
+- card: Gust
+  share: 100
+  copies: 2.0
+- card: Irresistible Faefolk
+  share: 100
+  copies: 3.0
+- card: Kha'Zix, Mutating Horror
+  share: 100
+  copies: 1.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Rampage
+  share: 100
+  copies: 2.0
+- card: Reckless Innovator
+  share: 100
+  copies: 2.5
+- card: Rengar, Trophy Hunter
+  share: 100
+  copies: 1.5
+- card: Star-Crossed
+  share: 100
+  copies: 1.5
+- card: Switcheroo
+  share: 100
+  copies: 1.0
+- card: The Good Stuff
+  share: 100
+  copies: 2.0
+- card: Traveling Merchant
+  share: 100
+  copies: 2.5
+- card: Vex, Apathetic
+  share: 100
+  copies: 2.0
+- card: Void Assault
+  share: 100
+  copies: 3.0
+- card: Evelynn, Entrancing
+  share: 50
+  copies: 1.0
+- card: First Mate
+  share: 50
+  copies: 2.0
+- card: Lucian, Merciless
+  share: 50
+  copies: 2.0
+- card: Nidalee, Cat Form
+  share: 50
+  copies: 1.0
+- card: Onslaught
+  share: 50
+  copies: 1.0
+- card: Pyke, Returned
+  share: 50
+  copies: 1.0
+- card: Rebuke
+  share: 50
+  copies: 1.0
+- card: Ride the Wind
+  share: 50
+  copies: 1.0
+- card: Ruin Runner
+  share: 50
+  copies: 2.0
+- card: Sabotage
+  share: 50
+  copies: 1.0
+- card: Shadow Order Disciple
+  share: 50
+  copies: 3.0
+- card: Tail-Cloaked Matriarch
+  share: 50
+  copies: 1.0
+- card: Tideturner
+  share: 50
+  copies: 2.0
+- card: Up from the Deep
+  share: 50
+  copies: 2.0
+- card: Zed, Without a Sound
+  share: 50
+  copies: 2.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.0
+- card: Chaos Rune
+  share: 100
+  copies: 6.0

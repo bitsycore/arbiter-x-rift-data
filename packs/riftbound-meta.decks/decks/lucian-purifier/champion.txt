@@ -1,0 +1,46 @@
+# source: https://riftwatch.gg/decks/lucca-3/
+# event or product: Lucca Showdown 2026 (600 players; via riftwatch.gg)
+# date: 2026-09-12/13
+# level: 4
+# placement: 3rd
+# note: legal under the 2026-11-23 ban list; the Baltimore Showdown 2nd and 7th Lucian lists are not (banned cards)
+
+Legend
+1 Lucian, Purifier
+
+Champion
+1 Lucian, Merciless
+
+Main Deck
+3 Irresistible Faefolk
+1 Legion Marauder
+3 Pit Rookie
+3 First Mate
+3 Kinkou Initiate
+2 Undying Legion
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+2 Ferrous Forerunner
+3 Punch First
+2 Sabotage
+3 Falling Star
+3 Doran's Blade
+3 Long Sword
+2 Blighted Battleaxe
+
+Battlefields
+1 Forbidding Waste
+1 Forge of the Fluft
+1 Windswept Hillock
+
+Rune Pool
+6 Body Rune
+6 Fury Rune
+
+Sideboard
+1 Sabotage
+3 Brittle Steel
+1 Legion Marauder
+3 Rampage
+1 Blighted Battleaxe
+1 Ferrous Forerunner

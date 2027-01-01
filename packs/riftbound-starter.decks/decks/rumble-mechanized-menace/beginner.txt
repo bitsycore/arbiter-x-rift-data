@@ -1,0 +1,42 @@
+# source: https://riftwatch.gg/sets/starter-decks/rumble-champion-deck/
+# event or product: Spiritforged Champion Deck: Rumble (official Riot preconstructed deck)
+# date: 2026-02-13 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# cross-checked against https://github.com/joeyshi12/rift-showdown/tree/main/data/precons (spiritforged-precons-fiora-rumble.txt)
+
+Legend
+1 Rumble, Mechanized Menace
+
+Champion
+1 Rumble, Hotheaded
+
+Main Deck
+1 Rumble, Hotheaded
+3 Forecaster
+3 Gem Jammer
+3 Plundering Poro
+3 Bubble Bot
+3 Dangerous Duo
+1 Rumble, Scrapper
+2 Ferrous Forerunner
+2 Breakneck Mech
+1 Danger Zone
+2 Stupefy
+2 Frigid Touch
+3 Void Seeker
+2 Wages of Pain
+2 Consult the Past
+3 Production Surge
+1 Singularity
+1 Long Sword
+1 Assembly Rig
+
+Battlefields
+1 Minefield
+1 Ravenbloom Conservatory
+1 Treasure Hoard
+
+Rune Pool
+6 Fury Rune
+6 Mind Rune

@@ -1,0 +1,100 @@
+legend: Kennen, Heart of the Tempest
+decks: 3
+cards:
+- card: Bedeviling Stranger
+  share: 100
+  copies: 2.3
+- card: Edge of Night
+  share: 100
+  copies: 1.3
+- card: Fizz, Trickster
+  share: 100
+  copies: 2.0
+- card: Gust
+  share: 100
+  copies: 2.0
+- card: Kennen, Storm of Shuriken
+  share: 100
+  copies: 1.0
+- card: Lightning Rush
+  share: 100
+  copies: 3.0
+- card: Ride the Wind
+  share: 100
+  copies: 2.0
+- card: Seal of Discord
+  share: 100
+  copies: 3.0
+- card: Star-Crossed
+  share: 100
+  copies: 2.0
+- card: Switcheroo
+  share: 100
+  copies: 2.0
+- card: Tail-Cloaked Matriarch
+  share: 100
+  copies: 3.0
+- card: Tornado Warrior
+  share: 100
+  copies: 2.7
+- card: Traveling Merchant
+  share: 100
+  copies: 3.0
+- card: An Offer You Can't Refuse
+  share: 67
+  copies: 1.0
+- card: Hard Bargain
+  share: 67
+  copies: 1.0
+- card: Reckless Innovator
+  share: 67
+  copies: 2.5
+- card: Tideturner
+  share: 67
+  copies: 1.0
+- card: Trifarian Captain
+  share: 67
+  copies: 3.0
+- card: Boots of Swiftness
+  share: 33
+  copies: 2.0
+- card: Cemetery Attendant
+  share: 33
+  copies: 1.0
+- card: Ezreal, Prodigy
+  share: 33
+  copies: 1.0
+- card: Flash
+  share: 33
+  copies: 1.0
+- card: Imperial Decree
+  share: 33
+  copies: 1.0
+- card: Lacerate
+  share: 33
+  copies: 1.0
+- card: Last Rites
+  share: 33
+  copies: 2.0
+- card: Rebuke
+  share: 33
+  copies: 1.0
+- card: Salvage
+  share: 33
+  copies: 1.0
+- card: The Good Stuff
+  share: 33
+  copies: 1.0
+- card: Up from the Deep
+  share: 33
+  copies: 1.0
+- card: Vex, Apathetic
+  share: 33
+  copies: 2.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 9.0
+- card: Order Rune
+  share: 100
+  copies: 3.0

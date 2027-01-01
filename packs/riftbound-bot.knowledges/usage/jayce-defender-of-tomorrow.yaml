@@ -1,0 +1,112 @@
+legend: Jayce, Defender of Tomorrow
+decks: 2
+cards:
+- card: Dredge Up
+  share: 100
+  copies: 3.0
+- card: Retreat
+  share: 100
+  copies: 2.0
+- card: Acceleration Gate
+  share: 50
+  copies: 2.0
+- card: Catalyst of Aeons
+  share: 50
+  copies: 3.0
+- card: Clairvoyance
+  share: 50
+  copies: 1.0
+- card: Cloud Drake
+  share: 50
+  copies: 3.0
+- card: Confront
+  share: 50
+  copies: 1.0
+- card: Dune Drake
+  share: 50
+  copies: 3.0
+- card: Eclipse
+  share: 50
+  copies: 3.0
+- card: Elder Dragon
+  share: 50
+  copies: 1.0
+- card: Energy Conduit
+  share: 50
+  copies: 2.0
+- card: First Mate
+  share: 50
+  copies: 3.0
+- card: Garbage Grabber
+  share: 50
+  copies: 1.0
+- card: Gentle Gemdragon
+  share: 50
+  copies: 3.0
+- card: Graves, Blasting Through
+  share: 50
+  copies: 3.0
+- card: Herald of Scales
+  share: 50
+  copies: 3.0
+- card: Irresistible Faefolk
+  share: 50
+  copies: 2.0
+- card: Jayce, Brilliant Inventor
+  share: 50
+  copies: 1.0
+- card: Jayce, Hammer in Hand
+  share: 50
+  copies: 1.0
+- card: Lucian, Merciless
+  share: 50
+  copies: 3.0
+- card: Patched Porobot
+  share: 50
+  copies: 3.0
+- card: Pit Rookie
+  share: 50
+  copies: 3.0
+- card: Platewyrm Egg
+  share: 50
+  copies: 3.0
+- card: Premonition
+  share: 50
+  copies: 1.0
+- card: Punch First
+  share: 50
+  copies: 2.0
+- card: Rampage
+  share: 50
+  copies: 3.0
+- card: Sabotage
+  share: 50
+  copies: 1.0
+- card: Show of Strength
+  share: 50
+  copies: 1.0
+- card: Singularity
+  share: 50
+  copies: 1.0
+- card: Sprite Fountain
+  share: 50
+  copies: 1.0
+- card: Stupefy
+  share: 50
+  copies: 3.0
+- card: Temporal Breach
+  share: 50
+  copies: 3.0
+- card: The Empyrean
+  share: 50
+  copies: 3.0
+- card: Tools of Empire
+  share: 50
+  copies: 3.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.5
+- card: Mind Rune
+  share: 100
+  copies: 5.5

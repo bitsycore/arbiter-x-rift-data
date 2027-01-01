@@ -1,0 +1,67 @@
+legend: Volibear, Relentless Storm
+decks: 1
+cards:
+- card: Bilgewater Tracker
+  share: 100
+  copies: 3.0
+- card: Blazing Scorcher
+  share: 100
+  copies: 3.0
+- card: Challenge
+  share: 100
+  copies: 2.0
+- card: Dune Drake
+  share: 100
+  copies: 2.0
+- card: Elder Dragon
+  share: 100
+  copies: 3.0
+- card: Falling Star
+  share: 100
+  copies: 1.0
+- card: Gentle Gemdragon
+  share: 100
+  copies: 3.0
+- card: Herald of Scales
+  share: 100
+  copies: 2.0
+- card: Here to Help
+  share: 100
+  copies: 1.0
+- card: Kadregrin the Infernal
+  share: 100
+  copies: 3.0
+- card: Minotaur Reckoner
+  share: 100
+  copies: 1.0
+- card: Mobilize
+  share: 100
+  copies: 2.0
+- card: Portable Portal
+  share: 100
+  copies: 2.0
+- card: Rengar, Trophy Hunter
+  share: 100
+  copies: 2.0
+- card: Ruin Runner
+  share: 100
+  copies: 1.0
+- card: Seraphic Wyvern
+  share: 100
+  copies: 3.0
+- card: Show of Strength
+  share: 100
+  copies: 2.0
+- card: Sky Splitter
+  share: 100
+  copies: 3.0
+- card: Volibear, Furious
+  share: 100
+  copies: 1.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.0
+- card: Fury Rune
+  share: 100
+  copies: 6.0

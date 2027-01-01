@@ -1,0 +1,45 @@
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-39/ (list as saved from https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/)
+# event or product: Budapest Showdown 2026 - Main event (545 players; data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 39th (Top 64)
+# note: lower-placing pick from a major event (level 2); post-2026-11-23 ban list, no banned card
+
+Legend
+1 Sett, The Boss
+
+Champion
+1 Sett, Kingpin
+
+Main Deck
+3 First Mate
+3 Irresistible Faefolk
+2 Kayle, Justified
+1 Kinkou Initiate
+2 Lucian, Merciless
+3 Nidalee, Cat Form
+3 Pit Rookie
+2 Rengar, Trophy Hunter
+3 Trifarian Captain
+2 Vi, Peacekeeper
+2 Call to Glory
+3 Punch First
+3 Rampage
+3 Showstopper
+3 Pillaged Armory
+1 Portable Portal
+
+Battlefields
+1 Monastery of Hirana
+1 Packed Amphitheater
+1 Valley of Idols
+
+Rune Pool
+7 Body Rune
+5 Order Rune
+
+Sideboard
+3 Decree of Strength
+1 Kayle, Justified
+3 Repulse
+3 Stalwart Goatherd

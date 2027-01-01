@@ -1,0 +1,70 @@
+legend: Ekko, Boy Who Shattered Time
+decks: 1
+cards:
+- card: Bellows Breath
+  share: 100
+  copies: 1.0
+- card: Bilgewater Tracker
+  share: 100
+  copies: 2.0
+- card: Blast Corps Cadet
+  share: 100
+  copies: 2.0
+- card: Cleave
+  share: 100
+  copies: 2.0
+- card: Darius, Trifarian
+  share: 100
+  copies: 1.0
+- card: Ekko, Ingenious
+  share: 100
+  copies: 1.0
+- card: Ekko, Revolutionary
+  share: 100
+  copies: 1.0
+- card: Falling Star
+  share: 100
+  copies: 2.0
+- card: Inferna
+  share: 100
+  copies: 3.0
+- card: Kai'Sa, Survivor
+  share: 100
+  copies: 3.0
+- card: Lecturing Yordle
+  share: 100
+  copies: 2.0
+- card: Legion Rearguard
+  share: 100
+  copies: 1.0
+- card: Noxus Hopeful
+  share: 100
+  copies: 2.0
+- card: Plundering Poro
+  share: 100
+  copies: 3.0
+- card: Pyke, Dockside Butcher
+  share: 100
+  copies: 2.0
+- card: Retreat
+  share: 100
+  copies: 2.0
+- card: Shock Blast
+  share: 100
+  copies: 2.0
+- card: Stupefy
+  share: 100
+  copies: 3.0
+- card: Thousand-Tailed Watcher
+  share: 100
+  copies: 3.0
+- card: Vayne, Hunter
+  share: 100
+  copies: 2.0
+runes:
+- card: Fury Rune
+  share: 100
+  copies: 7.0
+- card: Mind Rune
+  share: 100
+  copies: 5.0

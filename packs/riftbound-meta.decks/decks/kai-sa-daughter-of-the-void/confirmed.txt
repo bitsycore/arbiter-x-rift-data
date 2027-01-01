@@ -1,0 +1,53 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 3
+# placement: Top 16
+# note: post-2026-11-23 ban list, re-checked: no banned card
+
+Legend
+1 Kai'Sa, Daughter of the Void (OGN-247/298)
+
+Champion
+1 Kai'Sa, Survivor (OGN-039/298)
+
+Main Deck
+3 Bilgewater Tracker (RAD-003/167)
+2 Ferrous Forerunner (SFD-021/221)
+3 Lecturing Yordle (OGN-087/298)
+3 Noxus Hopeful (OGN-012/298)
+3 Plundering Poro (SFD-069/221)
+2 The Empyrean (RAD-060/167)
+3 Thousand-Tailed Watcher (OGN-116/298)
+2 Bellows Breath (SFD-080/221)
+1 Brittle Steel (VEN-3/246)
+3 Falling Star (OGN-029/298)
+1 Get Excited! (OGN-008/298)
+3 Hextech Ray (OGN-009/298)
+1 Singularity (OGN-105/298)
+1 Sky Splitter (OGN-014/298)
+2 Smoke Screen (OGN-093/298)
+3 Stupefy (OGN-095/298)
+1 Temporal Breach (VEN-66/246)
+2 Time Warp (OGN-122/298)
+
+Battlefields
+1 Frozen Fortress (UNL-212/219)
+1 Rockfall Path (SFD-216/221)
+1 Void Gate (OGN-296/298)
+
+Rune Pool
+7 Fury Rune (OGN-007/298)
+5 Mind Rune (OGN-089/298)
+
+Sideboard
+1 Brittle Steel (VEN-3/246)
+1 Decree of Insight (VEN-61/246)
+1 Ferrous Forerunner (SFD-021/221)
+1 Get Excited! (OGN-008/298)
+1 Icathian Rain (OGN-248/298)
+2 Pickpocket (SFD-074/221)
+1 Sky Splitter (OGN-014/298)
+1 Sprite Fountain (UNL-078/219)
+1 The Empyrean (RAD-060/167)

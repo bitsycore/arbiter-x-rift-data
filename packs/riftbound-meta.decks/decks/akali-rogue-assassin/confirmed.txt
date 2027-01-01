@@ -1,0 +1,53 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/budapest-showdown-main-event/
+# upstream: TopDeck.gg (https://topdeck.gg), credit TopDeck.gg
+# event or product: Budapest Showdown 2026 - Main event (545 players, 11 rounds, top 8 cut)
+# date: 2026-11-28
+# level: 3
+# placement: Top 16
+# note: re-checked against the 2026-11-23 ban list
+
+Legend
+1 Akali, Rogue Assassin (VEN-139/246)
+
+Champion
+1 Akali, Deadly Weapon (VEN-21/246)
+
+Main Deck
+2 Blitzcrank, Impassive (OGN-067/298)
+1 Darius, Trifarian (OGN-027/298)
+1 Ferrous Forerunner (SFD-021/221)
+3 Irelia, Fervent (SFD-057/221)
+3 Kai'Sa, Survivor (OGN-039/298)
+3 Lonely Poro (SFD-036/221)
+3 Scuttle Crab (UNL-053/219)
+1 Back Off (UNL-042/219)
+1 Blood Rush (SFD-003/221)
+2 Charm (OGN-043/298)
+3 Defy (OGN-045/298)
+3 Discipline (OGN-058/298)
+1 En Garde (OGN-046/298)
+2 Falling Star (OGN-029/298)
+1 Hunker Down (RAD-034/167)
+3 Shuriken Flip (VEN-140/246)
+1 Twilight Shroud (VEN-31/246)
+2 Guardian Angel (SFD-051/221)
+3 Long Sword (SFD-022/221)
+
+Battlefields
+1 Abandoned Hall (UNL-205/219)
+1 Packed Amphitheater (RAD-164/167)
+1 Void Gate (OGN-296/298)
+
+Rune Pool
+5 Calm Rune (OGN-042/298)
+7 Fury Rune (OGN-007/298)
+
+Sideboard
+1 Against the Odds (SFD-001/221)
+1 Akali, Silent (VEN-38/246)
+1 Back Off (UNL-042/219)
+2 Decree of Focus (VEN-40/246)
+1 Ferrous Forerunner (SFD-021/221)
+1 Not So Fast (SFD-045/221)
+2 Tomb-Raider Barbara (VEN-37/246)
+1 Twilight Shroud (VEN-31/246)

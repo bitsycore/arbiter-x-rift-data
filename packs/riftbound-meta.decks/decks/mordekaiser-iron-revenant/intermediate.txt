@@ -1,0 +1,51 @@
+# source: https://riftbound.zone/en/tournament-results/topdeck/riftbound-showdown-manila-2026/?mazzi=tutti#mazzo-f4b1a16b
+# event or product: Riftbound Showdown Manila 2026 (513 players, TopDeck.gg; tournament data courtesy of TopDeck.gg)
+# date: 2026-11-27/29
+# level: 2
+# placement: 180th
+# note: budget pick at an event: the lowest-priced Mordekaiser list at the post-ban Showdowns; legal under the 2026-11-23 Standard ban list
+
+Legend
+1 Mordekaiser, Iron Revenant
+
+Champion
+1 Mordekaiser, Twice Slain
+
+Main Deck
+2 Bilgewater Tracker
+3 Carrion Dredger
+2 Faithful Manufactor
+2 Ferrous Forerunner
+3 Honest Broker
+3 Hunting Dog
+3 Noxus Hopeful
+1 Rengar, Unseen
+2 Spectral Matron
+2 Trifarian Captain
+2 Vanguard Captain
+2 Vi, Peacekeeper
+2 Falling Star
+2 Hidden Blade
+1 Imperial Decree
+3 Realm of Death
+2 Sacrifice
+2 Long Sword
+
+Battlefields
+1 Black Rose Sanctum
+1 Trifarian War Camp
+1 Zaun Warrens
+
+Rune Pool
+6 Fury Rune
+6 Order Rune
+
+Sideboard
+2 Cull the Weak
+1 Decree of Unity
+1 Imperial Decree
+1 Long Sword
+1 Mordekaiser, Dominating
+2 Salvage
+1 Thermo Beam
+1 Whirling Twirligig

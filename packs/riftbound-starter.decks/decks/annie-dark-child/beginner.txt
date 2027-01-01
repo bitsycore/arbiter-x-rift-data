@@ -1,0 +1,39 @@
+# source: https://riftwatch.gg/sets/starter-decks/annie-proving-grounds-deck/
+# event or product: Origins: Proving Grounds (boxed starter), Annie deck (official Riot preconstructed deck)
+# date: 2025-10-31 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# note: Proving Grounds decks ship with a single battlefield; the next two are from the other decks of the box (added here so the deck is legal)
+# cross-checked 2026-12-13 against https://riftstorm.gg/blog/riftbound-trial-deck-list-guide
+
+Legend
+1 Annie, Dark Child (Starter)
+
+Champion
+1 Annie, Stubborn
+
+Main Deck
+3 Mystic Poro
+2 Pouty Poro
+3 Traveling Merchant
+3 Sneaky Deckhand
+1 Annie, Stubborn
+2 Annie, Fiery
+3 Maddened Marauder
+3 Sai Scout
+2 Tibbers
+3 Gust
+2 Flash
+3 Incinerate
+3 Morbid Return
+3 Disintegrate
+3 Firestorm
+
+Battlefields
+1 Void Gate
+1 Fortified Position
+1 Startipped Peak
+
+Rune Pool
+6 Chaos Rune
+6 Fury Rune

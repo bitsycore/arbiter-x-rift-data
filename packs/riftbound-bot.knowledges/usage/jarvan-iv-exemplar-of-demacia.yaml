@@ -1,0 +1,70 @@
+legend: Jarvan IV, Exemplar of Demacia
+decks: 1
+cards:
+- card: B.F. Sword
+  share: 100
+  copies: 2.0
+- card: Call to Glory
+  share: 100
+  copies: 3.0
+- card: Concert Poster
+  share: 100
+  copies: 1.0
+- card: Demacian Standard
+  share: 100
+  copies: 3.0
+- card: Jarvan IV, Martial Paragon
+  share: 100
+  copies: 1.0
+- card: Kinkou Initiate
+  share: 100
+  copies: 2.0
+- card: Pillaged Armory
+  share: 100
+  copies: 3.0
+- card: Pit Rookie
+  share: 100
+  copies: 2.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Qiyana, Victorious
+  share: 100
+  copies: 3.0
+- card: Rampage
+  share: 100
+  copies: 3.0
+- card: Rengar, Trophy Hunter
+  share: 100
+  copies: 1.0
+- card: Ruin Runner
+  share: 100
+  copies: 1.0
+- card: Sabotage
+  share: 100
+  copies: 1.0
+- card: Seal of Strength
+  share: 100
+  copies: 1.0
+- card: Shepherd's Heirloom
+  share: 100
+  copies: 1.0
+- card: Skystrike Squadron
+  share: 100
+  copies: 3.0
+- card: Trifarian Captain
+  share: 100
+  copies: 2.0
+- card: Unsung Hero
+  share: 100
+  copies: 3.0
+- card: Vi, Peacekeeper
+  share: 100
+  copies: 1.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 7.0
+- card: Order Rune
+  share: 100
+  copies: 5.0

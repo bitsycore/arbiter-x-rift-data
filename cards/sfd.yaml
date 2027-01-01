@@ -1,0 +1,2013 @@
+- id: sfd-001-221
+  name: Against the Odds
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a friendly unit at a battlefield +2 :rb_might: this turn for each enemy unit there."
+- id: sfd-002-221
+  name: Armed Assailant
+  type: Unit
+  domains: [Fury]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Noxus]
+  rarity: Common
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)"
+- id: sfd-003-221
+  name: Blood Rush
+  type: Spell
+  domains: [Fury]
+  energy: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_1: (You may pay the additional cost to repeat this spell's effect.)\nGive a unit [Assault 2]. (+2 :rb_might: while it's an attacker.)"
+- id: sfd-004-221
+  name: Bushwhack
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  power: 1
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nFriendly units enter ready this turn. Play a Gold gear token exhausted."
+- id: sfd-005-221
+  name: Detonate
+  type: Spell
+  domains: [Fury]
+  energy: 1
+  power: 1
+  rarity: Common
+  text: Kill a gear. Its controller draws 2.
+- id: sfd-006-221
+  name: Eager Drakehound
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Dog, Dragon, Noxus]
+  rarity: Common
+  text: I enter ready.
+- id: sfd-007-221
+  name: Gem Jammer
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [Mech, Bandle City]
+  rarity: Common
+  text: "When you play me, give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)"
+- id: sfd-008-221
+  name: Sentinel Adept
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [Shadow Isles, Sentinel]
+  rarity: Common
+  text: "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)"
+- id: sfd-009-221
+  name: Serrated Dirk
+  type: Gear
+  domains: [Fury]
+  energy: 1
+  tags: [Equipment]
+  rarity: Common
+  text: "[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)"
+  equipment:
+    text: "[Assault 2] (+2 :rb_might: while I'm an attacker.)"
+- id: sfd-010-221
+  name: Void Drone
+  type: Unit
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [The Void]
+  rarity: Common
+  text: "I cost :rb_energy_2: less to play from anywhere other than your hand."
+- id: sfd-011-221
+  name: Angle Shot
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit and an Equipment with the same controller. Attach that Equipment to that unit or detach that Equipment from that unit. Draw 1."
+- id: sfd-012-221
+  name: Battering Ram
+  type: Unit
+  domains: [Fury]
+  energy: 5
+  might: 5
+  tags: [Trifarian, Noxus]
+  rarity: Uncommon
+  text: "I cost :rb_energy_1: less for each card you've played this turn, to a minimum of :rb_energy_1:."
+- id: sfd-013-221
+  name: Blast Corps Cadet
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [Piltover]
+  rarity: Uncommon
+  text: "You may pay :rb_energy_1::rb_rune_fury: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, deal 2 to a unit at a battlefield."
+- id: sfd-014-221
+  name: Minotaur Reckoner
+  type: Unit
+  domains: [Fury]
+  energy: 5
+  might: 5
+  tags: [Noxus]
+  rarity: Uncommon
+  text: Units can't move to base.
+- id: sfd-015-221
+  name: Perched Grimwyrm
+  type: Unit
+  domains: [Fury]
+  energy: 4
+  might: 5
+  tags: [Dragon, Shadow Isles]
+  rarity: Uncommon
+  text: "Play me only to a battlefield you conquered this turn. (You can't play me anywhere else.)"
+- id: sfd-016-221
+  name: Recurve Bow
+  type: Gear
+  domains: [Fury]
+  energy: 2
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)"
+  equipment:
+    text: "When I attack or defend, deal 2 to an enemy unit here."
+- id: sfd-017-221
+  name: Sudden Storm
+  type: Spell
+  domains: [Fury]
+  energy: 3
+  rarity: Uncommon
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nDeal 2 to a unit at a battlefield. If it's attacking, deal 4 to it instead."
+- id: sfd-018-221
+  name: Void Hatchling
+  type: Unit
+  domains: [Fury]
+  energy: 2
+  might: 2
+  tags: [The Void]
+  rarity: Uncommon
+  text: "If you would reveal cards from a deck, look at the top card first. You may recycle it. Then reveal those cards."
+- id: sfd-019-221
+  name: Assembly Rig
+  type: Gear
+  domains: [Fury]
+  energy: 4
+  rarity: Rare
+  text: ":rb_energy_1::rb_rune_fury:, Recycle a unit from your trash, :rb_exhaust:: Play a 3 :rb_might: Mech unit token to your base."
+- id: sfd-020-221
+  name: "Draven, Vanquisher"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 4
+  might: 4
+  tags: [Draven, Noxus]
+  rarity: Rare
+  text: "When I win a combat, play a Gold gear token exhausted.\nWhen I attack or defend, you may pay :rb_rune_fury:. If you do, give me +2 :rb_might: this turn."
+- id: sfd-021-221
+  name: Ferrous Forerunner
+  type: Unit
+  domains: [Fury]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Mech, Yordle, Bandle City]
+  rarity: Rare
+  text: "[Deathknell] — Play two 3 :rb_might: Mech unit tokens to your base. (When I die, get the effect.)"
+- id: sfd-022-221
+  name: Long Sword
+  type: Gear
+  domains: [Fury]
+  energy: 2
+  power: 1
+  tags: [Equipment]
+  rarity: Rare
+  text: "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_fury: (:rb_rune_fury:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+- id: sfd-023-221
+  name: Piercing Light
+  type: Spell
+  domains: [Fury]
+  energy: 2
+  power: 1
+  rarity: Rare
+  text: "[Repeat] :rb_energy_2::rb_rune_fury: (You may pay the additional cost to repeat this spell's effect.)\nDeal 2 to a unit at a battlefield, then deal 2 to up to one other unit."
+- id: sfd-024-221
+  name: "Rell, Magnetic"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 4
+  might: 4
+  tags: [Rell, Noxus]
+  rarity: Rare
+  text: "[Tank] (I must be assigned combat damage first.)\nWhen I attack, you may play an Equipment with Energy cost no more than :rb_energy_2:, ignoring its cost, and attach it to me."
+- id: sfd-025-221
+  name: "Rengar, Pouncing"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Cat, Rengar, Ixtal]
+  rarity: Rare
+  text: "[Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.)\n[Assault 2] (+2 :rb_might: while I'm an attacker.)\nI can be played to a battlefield you're attacking."
+- id: sfd-026-221
+  name: "Rumble, Hotheaded"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 4
+  might: 4
+  tags: [Mech, Yordle, Rumble, Bandle City]
+  rarity: Rare
+  text: "Your Mechs each have [Assault]. (+1 :rb_might: while we're attackers.)\nWhen I conquer, you may recycle another friendly unit to play a Mech from your trash. Reduce its Energy cost by the Might of the unit you recycled."
+- id: sfd-027-221
+  name: Dunebreaker
+  type: Unit
+  domains: [Fury]
+  energy: 7
+  power: 1
+  might: 7
+  tags: [The Void]
+  rarity: Epic
+  text: "If you have two or fewer cards in your hand, I enter ready.\nWhen I hold, draw 2."
+- id: sfd-028-221
+  name: "Lucian, Gunslinger"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 3
+  might: 2
+  tags: [Lucian, Demacia, Sentinel]
+  rarity: Epic
+  text: "[Assault] (+1 :rb_might: while I'm an attacker.)\nWhen I attack, deal damage equal to my [Assault] to an enemy unit here."
+- id: sfd-029-221
+  name: "Rek'Sai, Breacher"
+  type: Unit
+  supertype: Champion
+  domains: [Fury]
+  energy: 3
+  might: 3
+  tags: [Rek'Sai, The Void]
+  rarity: Epic
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_fury: as an additional cost to have me enter ready.)\n[Assault] (+1 :rb_might: while I'm an attacker.)\nFriendly units played from anywhere other than a player's hand have [Accelerate]."
+- id: sfd-030-221
+  name: Skyfall of Areion
+  type: Gear
+  domains: [Fury]
+  energy: 3
+  tags: [Equipment]
+  rarity: Epic
+  text: "[Equip] :rb_energy_1::rb_rune_fury: (:rb_energy_1::rb_rune_fury:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+    text: "My hold effects are also conquer effects, and vice versa."
+- id: sfd-031-221
+  name: Desert's Call
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  rarity: Common
+  text: "[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nPlay a 2 :rb_might: Sand Soldier unit token."
+- id: sfd-032-221
+  name: Disarming Rake
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  power: 1
+  might: 2
+  tags: [Demacia]
+  rarity: Common
+  text: "When you play me, you may kill a gear."
+- id: sfd-033-221
+  name: Doran's Shield
+  type: Gear
+  domains: [Calm]
+  energy: 1
+  tags: [Equipment]
+  rarity: Common
+  text: "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "[Tank] (I must be assigned combat damage first.)"
+- id: sfd-034-221
+  name: Feral Strength
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nGive a unit +2 :rb_might: this turn."
+- id: sfd-035-221
+  name: Guardian of the Passage
+  type: Unit
+  domains: [Calm]
+  energy: 6
+  might: 6
+  tags: [Spirit, Shadow Isles]
+  rarity: Common
+  text: "When I hold, you may return a unit or gear from your trash to your hand."
+- id: sfd-036-221
+  name: Lonely Poro
+  type: Unit
+  domains: [Calm]
+  energy: 2
+  might: 2
+  tags: [Poro, Freljord]
+  rarity: Common
+  text: "[Deathknell] — If I died alone, draw 1. (When I die, get the effect. I'm alone if there are no other friendly units here.)"
+- id: sfd-037-221
+  name: Navori Scout
+  type: Unit
+  domains: [Calm]
+  energy: 4
+  might: 4
+  tags: [Yordle, Ionia]
+  rarity: Common
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)"
+- id: sfd-038-221
+  name: Ribbon Dancer
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  might: 3
+  tags: [Ionia]
+  rarity: Common
+  text: "When I move to a battlefield, give another friendly unit +1 :rb_might: this turn."
+- id: sfd-039-221
+  name: Royal Entourage
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  power: 1
+  might: 4
+  tags: [Shurima]
+  rarity: Common
+  text: "When you play me, ready or exhaust a legend."
+- id: sfd-040-221
+  name: Thwonk!
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nStun an attacking unit. (It doesn't deal combat damage this turn.)"
+- id: sfd-041-221
+  name: Apprentice Smith
+  type: Unit
+  domains: [Calm]
+  energy: 2
+  might: 2
+  tags: [Freljord]
+  rarity: Uncommon
+  text: "When I move, reveal the top card of your Main Deck. If it's a gear, draw it. Otherwise, recycle it."
+- id: sfd-042-221
+  name: Brutalizer
+  type: Gear
+  domains: [Calm]
+  energy: 2
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "If this was attached to me this turn, I have an additional +2 :rb_might:."
+- id: sfd-043-221
+  name: Emperor's Divide
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  rarity: Uncommon
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nMove any number of friendly units at a battlefield to their base."
+- id: sfd-044-221
+  name: Legion Quartermaster
+  type: Unit
+  domains: [Calm]
+  energy: 3
+  might: 4
+  tags: [Trifarian, Noxus]
+  rarity: Uncommon
+  text: "As an additional cost to play me, return a friendly gear to its owner's hand."
+- id: sfd-045-221
+  name: Not So Fast
+  type: Spell
+  domains: [Calm]
+  energy: 2
+  power: 1
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nCounter an enemy spell or ability that chooses a friendly unit or gear."
+- id: sfd-046-221
+  name: Poro Snax
+  type: Gear
+  domains: [Calm]
+  energy: 1
+  power: 1
+  rarity: Uncommon
+  text: "When you play this, draw 1.\n:rb_energy_1::rb_rune_calm:, :rb_exhaust:, Kill this: Draw 1."
+- id: sfd-047-221
+  name: Simian Ancestor
+  type: Unit
+  domains: [Calm]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Ionia]
+  rarity: Uncommon
+  text: "When you buff me, ready me."
+- id: sfd-048-221
+  name: Stellacorn Herder
+  type: Unit
+  domains: [Calm]
+  energy: 4
+  might: 3
+  tags: [Mount Targon]
+  rarity: Uncommon
+  text: "When I move, draw 1."
+- id: sfd-049-221
+  name: "Aphelios, Exalted"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Aphelios, Mount Targon]
+  rarity: Rare
+  text: "When you attach an Equipment to me, choose one that hasn't been chosen this turn —\n• Ready 2 runes.\n• Channel 1 rune exhausted.\n• Buff a friendly unit."
+- id: sfd-050-221
+  name: "Azir, Ascendant"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Bird, Azir, Shurima]
+  rarity: Rare
+  text: ":rb_rune_calm:: [Action] — Choose a unit you control. Move me to its location and it to my original location. If it's equipped, you may attach one of its Equipment to me. Use only once per turn."
+- id: sfd-051-221
+  name: Guardian Angel
+  type: Gear
+  domains: [Calm]
+  energy: 2
+  tags: [Equipment]
+  rarity: Rare
+  text: "[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "If I would die, kill Guardian Angel instead. Heal me, exhaust me, and recall me."
+- id: sfd-052-221
+  name: Heart of Dark Ice
+  type: Gear
+  domains: [Calm]
+  energy: 3
+  power: 1
+  rarity: Rare
+  text: ":rb_exhaust:: Give a unit +3 :rb_might: this turn."
+- id: sfd-053-221
+  name: "Janna, Savior"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Janna, Zaun]
+  rarity: Rare
+  text: "[Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.)\nWhen you play me, heal your units here, then move an enemy unit from here to its base."
+- id: sfd-054-221
+  name: "Jax, Unmatched"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Jax, Icathia]
+  rarity: Rare
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)"
+- id: sfd-055-221
+  name: Needlessly Large Yordle
+  type: Unit
+  domains: [Calm]
+  energy: 10
+  power: 3
+  might: 5
+  tags: [Yordle, Bandle City]
+  rarity: Rare
+  text: "[Shield 5] (+5 :rb_might: while I'm a defender.)\n[Tank] (I must be assigned combat damage first.)\nI cost :rb_energy_2::rb_rune_calm: less for each point you scored from holding this turn."
+- id: sfd-056-221
+  name: Sterak's Gage
+  type: Gear
+  domains: [Calm]
+  energy: 3
+  power: 2
+  tags: [Equipment]
+  rarity: Rare
+  text: "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_calm: (:rb_rune_calm:: Attach this to a unit you control.)"
+  equipment:
+    might: 3
+- id: sfd-057-221
+  name: "Irelia, Fervent"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 5
+  might: 4
+  tags: [Irelia, Ionia]
+  rarity: Epic
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen you choose or ready me, give me +1 :rb_might: this turn."
+- id: sfd-058-221
+  name: "Ornn, Blacksmith"
+  type: Unit
+  supertype: Champion
+  domains: [Calm]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Ornn, Freljord]
+  rarity: Epic
+  text: "When you play me or when I hold, look at the top 4 cards of your Main Deck. You may reveal a gear from among them and draw it. Then recycle the rest."
+- id: sfd-059-221
+  name: Svellsongur
+  type: Gear
+  domains: [Calm]
+  energy: 3
+  power: 1
+  tags: [Equipment]
+  rarity: Epic
+  text: "[Equip] :rb_energy_1::rb_rune_calm: (:rb_energy_1::rb_rune_calm:: Attach this to a unit you control.)\nAs this is attached to a unit, copy that unit's text to this Equipment's effect text for as long as this is attached to it."
+- id: sfd-060-221
+  name: Tianna Crownguard
+  type: Unit
+  domains: [Calm]
+  energy: 7
+  power: 2
+  might: 4
+  tags: [Elite, Demacia]
+  rarity: Epic
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhile I'm at a battlefield, opponents can't score points."
+- id: sfd-061-221
+  name: Aspiring Engineer
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Piltover]
+  rarity: Common
+  text: "When you play me, return a gear from your trash to your hand."
+- id: sfd-062-221
+  name: Bubble Bot
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  might: 3
+  tags: [Mech, Yordle, Bandle City]
+  rarity: Common
+  text: "When you play me, ready another friendly Mech."
+- id: sfd-063-221
+  name: Chemtech Cask
+  type: Gear
+  domains: [Mind]
+  energy: 1
+  rarity: Common
+  text: "When you play a spell on an opponent's turn, you may exhaust me to play a Gold gear token exhausted."
+- id: sfd-064-221
+  name: Cloth Armor
+  type: Gear
+  domains: [Mind]
+  energy: 1
+  tags: [Equipment]
+  rarity: Common
+  text: "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_mind: (:rb_rune_mind:: Attach this to a unit you control.)"
+  equipment:
+    text: "[Shield 2] (+2 :rb_might: while I'm a defender.)"
+- id: sfd-065-221
+  name: Forecaster
+  type: Unit
+  domains: [Mind]
+  energy: 2
+  might: 2
+  tags: [Mech, Yordle, Bandle City]
+  rarity: Common
+  text: "Your Mechs have [Vision]. (When you play us, look at the top card of your Main Deck. You may recycle it.)"
+- id: sfd-066-221
+  name: Frigid Touch
+  type: Spell
+  domains: [Mind]
+  energy: 2
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nGive a unit -2 :rb_might: this turn."
+- id: sfd-067-221
+  name: Frostcoat Cub
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  might: 3
+  tags: [Dog, Freljord]
+  rarity: Common
+  text: "You may pay :rb_rune_mind: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, give a unit -2 :rb_might: this turn."
+- id: sfd-068-221
+  name: Gearhead
+  type: Unit
+  domains: [Mind]
+  energy: 5
+  might: 3
+  tags: [Zaun]
+  rarity: Common
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_mind: as an additional cost to have me enter ready.)\nEach Equipment attached to me gives double its base Might bonus."
+- id: sfd-069-221
+  name: Plundering Poro
+  type: Unit
+  domains: [Mind]
+  energy: 2
+  might: 2
+  tags: [Poro, Pirate, Bilgewater]
+  rarity: Common
+  text: "When I conquer, play a Gold gear token exhausted."
+- id: sfd-070-221
+  name: Wages of Pain
+  type: Spell
+  domains: [Mind]
+  energy: 3
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nDeal 3 to a unit at a battlefield. Play a Gold gear token exhausted."
+- id: sfd-071-221
+  name: Breakneck Mech
+  type: Unit
+  domains: [Mind]
+  energy: 8
+  power: 2
+  might: 7
+  tags: [Mech, Yordle, Bandle City]
+  rarity: Uncommon
+  text: "Your Mechs have [Deflect] and [Ganking]. (Opponents must pay :rb_rune_rainbow: to choose us with a spell or ability. We can move from battlefield to battlefield.)\nI enter ready if you control another Mech."
+- id: sfd-072-221
+  name: Dropboarder
+  type: Unit
+  domains: [Mind]
+  energy: 4
+  might: 4
+  tags: [Zaun]
+  rarity: Uncommon
+  text: "When you play me, if you control two or more gear, ready me."
+- id: sfd-073-221
+  name: Experimental Hexplate
+  type: Gear
+  domains: [Mind]
+  energy: 1
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_mind: (:rb_rune_mind:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: I am a Mech.
+- id: sfd-074-221
+  name: Pickpocket
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  might: 3
+  tags: [Zaun]
+  rarity: Uncommon
+  text: "When you play me, you may kill a gear with Energy cost no more than :rb_energy_1:. If you do, play a Gold gear token exhausted."
+- id: sfd-075-221
+  name: Prize of Progress
+  type: Unit
+  domains: [Mind]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Mech, Piltover]
+  rarity: Uncommon
+  text: "When you use an activated ability of a gear, give me +1 :rb_might: this turn."
+- id: sfd-076-221
+  name: Production Surge
+  type: Spell
+  domains: [Mind]
+  energy: 4
+  power: 1
+  rarity: Uncommon
+  text: "This costs :rb_energy_2: less if you control a Mech.\nPlay a 3 :rb_might: Mech unit token to your base.\nDraw 1."
+- id: sfd-077-221
+  name: Rocket Barrage
+  type: Spell
+  domains: [Mind]
+  energy: 4
+  power: 1
+  rarity: Uncommon
+  text: "[Repeat] :rb_energy_4::rb_rune_mind: (You may pay the additional cost to repeat this spell's effect, and may make different choices.)\nChoose one —\n• Deal 4 to a unit in a base.\n• Kill a gear."
+- id: sfd-078-221
+  name: Temporal Portal
+  type: Gear
+  domains: [Mind]
+  energy: 3
+  rarity: Uncommon
+  text: ":rb_rune_rainbow:, :rb_exhaust:: Give the next spell you play this turn [Repeat] equal to its cost. (You may pay the additional cost to repeat the spell's effect.)"
+- id: sfd-079-221
+  name: "Bard, Mercurial"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Bard]
+  rarity: Rare
+  text: "You may exhaust your legend as an additional cost to play me.\nWhen you play me, if you paid the additional cost, move any number of your units to an open battlefield."
+- id: sfd-080-221
+  name: Bellows Breath
+  type: Spell
+  domains: [Mind]
+  energy: 1
+  power: 1
+  rarity: Rare
+  text: "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_1::rb_rune_mind: (You may pay the additional cost to repeat this spell's effect.)\nDeal 1 to up to three units at the same location."
+- id: sfd-081-221
+  name: Card Sharp
+  type: Unit
+  domains: [Mind]
+  energy: 3
+  might: 3
+  tags: [Bilgewater]
+  rarity: Rare
+  text: "When you play me, you and each opponent may play a Gold gear token exhausted. For each opponent who did, you play a Gold gear token exhausted."
+- id: sfd-082-221
+  name: "Ezreal, Dashing"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Ezreal, Piltover]
+  rarity: Rare
+  text: "When I attack or defend, deal damage equal to my Might to an enemy unit here.\nI don't deal combat damage.\n:rb_rune_mind:: [Action] — Move me to your base."
+- id: sfd-083-221
+  name: Hextech Anomaly
+  type: Gear
+  domains: [Mind]
+  energy: 3
+  power: 1
+  rarity: Rare
+  text: ":rb_exhaust:: [Reaction] — Pay any amount of :rb_rune_rainbow: to [Add] that much Energy. (Abilities that add resources can't be reacted to.)"
+- id: sfd-084-221
+  name: "Jayce, Man of Progress"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 4
+  might: 4
+  tags: [Jayce, Piltover]
+  rarity: Rare
+  text: "When you play me, you may kill a friendly gear. If you do, you may play a gear with Energy cost no more than :rb_energy_7: from hand this turn, ignoring its Energy cost. (You must still pay its Power cost.)"
+- id: sfd-085-221
+  name: "Ornn, Forge God"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 6
+  might: 4
+  tags: [Ornn, Freljord]
+  rarity: Rare
+  text: "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or ability.)\n[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nI have +1 :rb_might: for each friendly gear."
+- id: sfd-086-221
+  name: World Atlas
+  type: Gear
+  domains: [Mind]
+  energy: 3
+  tags: [Equipment]
+  rarity: Rare
+  text: "[Equip] :rb_rune_mind: (:rb_rune_mind:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+    text: "When I hold, play two Gold gear tokens exhausted."
+- id: sfd-087-221
+  name: Premonition
+  type: Spell
+  domains: [Mind]
+  energy: 2
+  power: 3
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nDraw 3."
+- id: sfd-088-221
+  name: "Renata Glasc, Mastermind"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 5
+  might: 4
+  tags: [Renata Glasc, Zaun]
+  rarity: Epic
+  text: ":rb_energy_1::rb_rune_mind:: Draw 1.\n:rb_energy_4::rb_rune_mind::rb_rune_mind::rb_rune_mind::rb_rune_mind:, :rb_exhaust:: Score 1 point.\nUse my abilities only while I'm at a battlefield."
+- id: sfd-089-221
+  name: "Rumble, Scrapper"
+  type: Unit
+  supertype: Champion
+  domains: [Mind]
+  energy: 5
+  power: 1
+  might: 4
+  tags: [Mech, Yordle, Rumble, Bandle City]
+  rarity: Epic
+  text: "Your Mechs have +1 :rb_might: (including me).\nWhen I hold, play a 3 :rb_might: Mech unit token to your base."
+- id: sfd-090-221
+  name: The Zero Drive
+  type: Gear
+  domains: [Mind]
+  energy: 3
+  tags: [Equipment]
+  rarity: Epic
+  text: "[Equip] :rb_energy_1::rb_rune_mind: (:rb_energy_1::rb_rune_mind:: Attach this to a unit you control.)\n:rb_energy_3::rb_rune_mind:, Banish this: Play all units banished with this, ignoring their costs. (Use only if unattached.)"
+  equipment:
+    might: 2
+    text: "[Deathknell] — Banish me. (When I die, get the effect.)"
+- id: sfd-091-221
+  name: Buhru Captain
+  type: Unit
+  domains: [Body]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Bilgewater]
+  rarity: Common
+  text: "When you play me, you may draw 1 or buff me. (To buff a unit, give it a +1 :rb_might: buff if it doesn't already have one.)"
+- id: sfd-092-221
+  name: Combat Chef
+  type: Unit
+  domains: [Body]
+  energy: 5
+  might: 5
+  tags: [Demacia]
+  rarity: Common
+  text: "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)"
+- id: sfd-093-221
+  name: Dauntless Vanguard
+  type: Unit
+  domains: [Body]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Elite, Demacia]
+  rarity: Common
+  text: You may play me to an occupied enemy battlefield.
+- id: sfd-094-221
+  name: Direwing
+  type: Unit
+  domains: [Body]
+  energy: 7
+  might: 7
+  tags: [Dragon, Demacia]
+  rarity: Common
+  text: I enter ready if you control another Dragon.
+- id: sfd-095-221
+  name: Doran's Blade
+  type: Gear
+  domains: [Body]
+  energy: 2
+  tags: [Equipment]
+  rarity: Common
+  text: "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+- id: sfd-096-221
+  name: Laurent Bladekeeper
+  type: Unit
+  domains: [Body]
+  energy: 3
+  might: 3
+  tags: [Demacia]
+  rarity: Common
+  text: "Ganking (I can move from battlefield to battlefield.)"
+- id: sfd-097-221
+  name: Punch First
+  type: Spell
+  domains: [Body]
+  energy: 1
+  power: 2
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\nGive a unit +5 :rb_might: this turn."
+- id: sfd-098-221
+  name: Sea Monkey
+  type: Unit
+  domains: [Body]
+  energy: 2
+  might: 2
+  tags: [Pirate, Bilgewater]
+  rarity: Common
+  text: "You may pay :rb_energy_1: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, buff me. (Give me a +1 :rb_might: buff if I don't already have one.)"
+- id: sfd-099-221
+  name: Veteran Poro
+  type: Unit
+  domains: [Body]
+  energy: 2
+  might: 2
+  tags: [Poro, Freljord]
+  rarity: Common
+  text: "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)"
+- id: sfd-100-221
+  name: Yordle Explorer
+  type: Unit
+  domains: [Body]
+  energy: 4
+  might: 4
+  tags: [Yordle, Bandle City]
+  rarity: Common
+  text: "When you play a card with Power cost :rb_rune_rainbow::rb_rune_rainbow: or more, draw 1."
+- id: sfd-101-221
+  name: Fae Dragon
+  type: Unit
+  domains: [Body]
+  energy: 7
+  power: 1
+  might: 7
+  tags: [Fae, Dragon, Bandle City]
+  rarity: Uncommon
+  text: "When you play me, buff up to four friendly units. (Give each a +1 :rb_might: buff if it doesn't have one.)\nWhen you spend a buff, play a Gold gear token exhausted."
+- id: sfd-102-221
+  name: Hexdrinker
+  type: Gear
+  domains: [Body]
+  energy: 2
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)"
+- id: sfd-103-221
+  name: Jaull-Fish
+  type: Unit
+  domains: [Body]
+  energy: 7
+  power: 2
+  might: 6
+  tags: [Bilgewater]
+  rarity: Uncommon
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_body: as an additional cost to have me enter ready.)\nI cost :rb_energy_2: less for each of your [Mighty] units. (A unit is Mighty while it has 5+ :rb_might:.)"
+- id: sfd-104-221
+  name: Petricite Monument
+  type: Gear
+  domains: [Body]
+  energy: 2
+  rarity: Uncommon
+  text: "[Temporary] (Kill this at the start of its controller's Beginning Phase, before scoring.)\nFriendly units have [Deflect]. (Opponents must pay :rb_rune_rainbow: to choose them with a spell or ability.)"
+- id: sfd-105-221
+  name: Ruin Runner
+  type: Unit
+  domains: [Body]
+  energy: 6
+  might: 5
+  tags: [Shurima]
+  rarity: Uncommon
+  text: I can't be chosen by enemy spells and abilities.
+- id: sfd-106-221
+  name: Show of Strength
+  type: Spell
+  domains: [Body]
+  energy: 2
+  power: 1
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nDraw 1 for each of your [Mighty] units. (A unit is Mighty while it has 5+ :rb_might:.)"
+- id: sfd-107-221
+  name: Strike Down
+  type: Spell
+  domains: [Body]
+  energy: 3
+  power: 1
+  rarity: Uncommon
+  text: Choose an equipped friendly unit. It deals damage equal to its Might to an enemy unit. Then detach an Equipment from it.
+- id: sfd-108-221
+  name: Warmog's Armor
+  type: Gear
+  domains: [Body]
+  energy: 1
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "When I conquer, buff me. (If I don't have a buff, I get a +1 :rb_might: buff.)"
+- id: sfd-109-221
+  name: "Akshan, Mischievous"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 4
+  might: 4
+  tags: [Akshan, Shurima, Sentinel]
+  rarity: Rare
+  text: "[Weaponmaster]\nYou may pay :rb_rune_body::rb_rune_body: as an additional cost to play me.\nWhen you play me, if you paid the additional cost, move an enemy gear to your base. You control it until I leave the board. If it's an Equipment, attach it to me."
+- id: sfd-110-221
+  name: "Fiora, Peerless"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Fiora, Demacia]
+  rarity: Rare
+  text: "When I attack or defend one on one, double my Might this combat."
+- id: sfd-111-221
+  name: Here to Help
+  type: Spell
+  domains: [Body]
+  energy: 2
+  power: 1
+  rarity: Rare
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nYou may play a unit from hand to a battlefield you control, reducing its cost by :rb_energy_3:."
+- id: sfd-112-221
+  name: Kato the Arm
+  type: Unit
+  domains: [Body]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Noxus]
+  rarity: Rare
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nWhen I move to a battlefield, give a friendly unit my keywords and +:rb_might: equal to my Might this turn."
+- id: sfd-113-221
+  name: "Lucian, Merciless"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 3
+  might: 3
+  tags: [Lucian, Demacia, Sentinel]
+  rarity: Rare
+  text: "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nThe first time I conquer each turn, ready me."
+- id: sfd-114-221
+  name: Marching Orders
+  type: Spell
+  domains: [Body]
+  energy: 3
+  rarity: Rare
+  text: "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_energy_3: (You may pay the additional cost to repeat this spell's effect.)\nChoose a friendly unit anywhere and an enemy unit at a battlefield. They deal damage equal to their Mights to each other."
+- id: sfd-115-221
+  name: Trinity Force
+  type: Gear
+  domains: [Body]
+  energy: 4
+  tags: [Equipment]
+  rarity: Rare
+  text: "[Equip] :rb_rune_body: (:rb_rune_body:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+    text: "When I hold, score 1 point."
+- id: sfd-116-221
+  name: "Yone, Blademaster"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Yone, Ionia, Demon]
+  rarity: Rare
+  text: "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen I conquer an open battlefield, deal damage equal to my Might to an enemy unit in a base."
+- id: sfd-117-221
+  name: Ancient Henge
+  type: Gear
+  domains: [Body]
+  energy: 2
+  power: 1
+  rarity: Epic
+  text: ":rb_exhaust:: [Reaction] — Pay any amount of Energy to [Add] that much :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)"
+- id: sfd-118-221
+  name: Boneshiver
+  type: Gear
+  domains: [Body]
+  energy: 3
+  tags: [Equipment]
+  rarity: Epic
+  text: "[Equip] :rb_energy_1::rb_rune_body: (:rb_energy_1::rb_rune_body:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+    text: "When I conquer, channel 1 rune exhausted."
+- id: sfd-119-221
+  name: "Jax, Unrelenting"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 4
+  power: 1
+  might: 3
+  tags: [Jax, Icathia]
+  rarity: Epic
+  text: "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen you attach an Equipment to me, you may pay :rb_energy_1: to draw 1."
+- id: sfd-120-221
+  name: "Sivir, Ambitious"
+  type: Unit
+  supertype: Champion
+  domains: [Body]
+  energy: 6
+  power: 3
+  might: 7
+  tags: [Sivir, Shurima]
+  rarity: Epic
+  text: "[Deflect 2] (Opponents must pay :rb_rune_rainbow::rb_rune_rainbow: to choose me with a spell or Ability.)\nWhen I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you may deal that much to an enemy unit."
+- id: sfd-121-221
+  name: Black Market Broker
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  might: 3
+  tags: [Zaun]
+  rarity: Common
+  text: "When you play a card from face down, play a Gold gear token exhausted."
+- id: sfd-122-221
+  name: Called Shot
+  type: Spell
+  domains: [Chaos]
+  energy: 0
+  power: 1
+  rarity: Common
+  text: "[Action] (Play on your turn or in showdowns.)\n[Repeat] :rb_rune_chaos: (You may pay the additional cost to repeat this spell's effect.)\nLook at the top 2 cards of your Main Deck. Draw one and recycle the other."
+- id: sfd-123-221
+  name: Corrupt Enforcer
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  might: 4
+  tags: [Piltover]
+  rarity: Common
+  text: "When I move to a battlefield, discard 1.\nWhen I win a combat, draw 1."
+- id: sfd-124-221
+  name: Doran's Ring
+  type: Gear
+  domains: [Chaos]
+  energy: 1
+  tags: [Equipment]
+  rarity: Common
+  text: "[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "When I conquer, discard 1, then draw 1."
+- id: sfd-125-221
+  name: Fae Porter
+  type: Unit
+  domains: [Chaos]
+  energy: 4
+  might: 4
+  tags: [Fae, Ionia]
+  rarity: Common
+  text: "When I move to a battlefield, you may pay :rb_rune_chaos: to move a unit you control to the same battlefield."
+- id: sfd-126-221
+  name: Loyal Pup
+  type: Unit
+  domains: [Chaos]
+  energy: 3
+  might: 3
+  tags: [Dog, Bandle City]
+  rarity: Common
+  text: "When you defend at a battlefield, you may move me there."
+- id: sfd-127-221
+  name: Master Bingwen
+  type: Unit
+  domains: [Chaos]
+  energy: 6
+  might: 6
+  tags: [Ionia]
+  rarity: Common
+  text: "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)"
+- id: sfd-128-221
+  name: Overzealous Fan
+  type: Unit
+  domains: [Chaos]
+  energy: 2
+  might: 2
+  tags: [Noxus]
+  rarity: Common
+  text: "When I defend, you may kill me to move an attacking unit to its base."
+- id: sfd-129-221
+  name: Temptation
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  rarity: Common
+  text: "[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nMove an enemy unit to a location where there's a unit with the same controller."
+- id: sfd-130-221
+  name: Treasure Hunter
+  type: Unit
+  domains: [Chaos]
+  energy: 2
+  might: 1
+  tags: [Shurima]
+  rarity: Common
+  text: "When I move, play a Gold gear token exhausted."
+- id: sfd-131-221
+  name: Ancient Warmonger
+  type: Unit
+  domains: [Chaos]
+  energy: 5
+  might: 4
+  tags: [Spirit, Noxus]
+  rarity: Uncommon
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_chaos: as an additional cost to have me enter ready.)\nI have [Assault] equal to the number of enemy units here. (+1 :rb_might: while I'm an attacker for each instance of Assault.)"
+- id: sfd-132-221
+  name: Beast Below
+  type: Unit
+  domains: [Chaos]
+  energy: 7
+  power: 2
+  might: 8
+  tags: [Bilgewater]
+  rarity: Uncommon
+  text: "When you play me, return another friendly unit and an enemy unit to their owners' hands."
+- id: sfd-133-221
+  name: Boots of Swiftness
+  type: Gear
+  domains: [Chaos]
+  energy: 3
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+    text: "[Ganking] (I can move from battlefield to battlefield.)"
+- id: sfd-134-221
+  name: Cull
+  type: Gear
+  domains: [Chaos]
+  energy: 1
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "When I conquer, play a Gold gear token exhausted."
+- id: sfd-135-221
+  name: Factory Recall
+  type: Spell
+  domains: [Chaos]
+  energy: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nReturn a gear to its owner's hand."
+- id: sfd-136-221
+  name: Hard Bargain
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nCounter a spell unless its controller pays :rb_energy_2:."
+- id: sfd-137-221
+  name: Harpoon Squad
+  type: Unit
+  domains: [Chaos]
+  energy: 4
+  might: 4
+  tags: [Pirate, Bilgewater]
+  rarity: Uncommon
+  text: "When I move from a battlefield, give me +2 :rb_might: this turn."
+- id: sfd-138-221
+  name: Windsinger
+  type: Unit
+  domains: [Chaos]
+  energy: 2
+  might: 1
+  tags: [Ionia]
+  rarity: Uncommon
+  text: "Hidden (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play me, you may return another unit at a battlefield with 3 :rb_might: or less to its owner's hand."
+- id: sfd-139-221
+  name: Edge of Night
+  type: Gear
+  domains: [Chaos]
+  energy: 3
+  tags: [Equipment]
+  rarity: Rare
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nWhen you play this from face down, attach it to a unit you control here.\n[Equip] :rb_rune_chaos: (:rb_rune_chaos:: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+- id: sfd-140-221
+  name: "Fizz, Trickster"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Yordle, Fizz, Bilgewater]
+  rarity: Rare
+  text: "When you play me, you may play a spell from your trash with Energy cost no more than :rb_energy_3:, ignoring its Energy cost. Recycle that spell after you play it. (You must still pay its Power cost.)"
+- id: sfd-141-221
+  name: "Irelia, Graceful"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Irelia, Ionia]
+  rarity: Rare
+  text: "Your spells that choose me cost :rb_energy_1: or :rb_rune_rainbow: less."
+- id: sfd-142-221
+  name: Jae Medarda
+  type: Unit
+  domains: [Chaos]
+  energy: 5
+  power: 2
+  might: 5
+  tags: [Noxus]
+  rarity: Rare
+  text: "When you choose me with a spell, draw 1."
+- id: sfd-143-221
+  name: "Sivir, Mercenary"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Sivir, Shurima]
+  rarity: Rare
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_chaos: as an additional cost to have me enter ready.)\nIf you've spent at least :rb_rune_rainbow::rb_rune_rainbow: this turn, I have +2 :rb_might: and [Ganking]. (I can move from battlefield to battlefield.)"
+- id: sfd-144-221
+  name: Spirit Wheel
+  type: Gear
+  domains: [Chaos]
+  energy: 2
+  rarity: Rare
+  text: "When you choose a friendly unit, you may pay :rb_energy_1: and exhaust this to draw 1."
+- id: sfd-145-221
+  name: Switcheroo
+  type: Spell
+  domains: [Chaos]
+  energy: 2
+  power: 2
+  rarity: Rare
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\n[Action] (Play on your turn or in showdowns.)\nSwap the Mights of two units at the same battlefield this turn."
+- id: sfd-146-221
+  name: "Vex, Cheerless"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Yordle, Vex, Shadow Isles]
+  rarity: Rare
+  text: "While I'm in combat, friendly spells cost :rb_energy_1::rb_rune_rainbow: less to a minimum of :rb_energy_1:, and enemy spells cost :rb_energy_1::rb_rune_rainbow: more."
+- id: sfd-147-221
+  name: Downwell
+  type: Spell
+  domains: [Chaos]
+  energy: 8
+  power: 2
+  rarity: Epic
+  text: Return all units and gear to their owners' hands.
+- id: sfd-148-221
+  name: "Draven, Audacious"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 6
+  power: 1
+  might: 6
+  tags: [Draven, Noxus]
+  rarity: Epic
+  text: "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nThe first time I win a combat each turn, you score 1 point.\nWhen I die in combat, choose an opponent. They score 1 point."
+- id: sfd-149-221
+  name: "Ezreal, Prodigy"
+  type: Unit
+  supertype: Champion
+  domains: [Chaos]
+  energy: 3
+  power: 1
+  might: 3
+  tags: [Ezreal, Piltover]
+  rarity: Epic
+  text: "When you play me, discard 1, then draw 2.\nOptional additional costs you pay cost :rb_energy_1: or :rb_rune_rainbow: less."
+  reprints: [ven-sp5-006]
+- id: sfd-150-221
+  name: Last Rites
+  type: Gear
+  domains: [Chaos]
+  energy: 3
+  tags: [Equipment]
+  rarity: Epic
+  text: "[Equip] — :rb_rune_chaos:, Recycle 2 cards from your trash (Pay the cost: Attach this to a unit you control.)"
+  equipment:
+    might: 2
+    text: "When I conquer or hold, you may play a unit from your trash. (You still pay its costs.)"
+- id: sfd-151-221
+  name: Bonds of Strength
+  type: Spell
+  domains: [Order]
+  energy: 2
+  rarity: Common
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_2: (You may pay the additional cost to repeat this spell's effect.)\nGive two friendly units each +1 :rb_might: this turn."
+- id: sfd-152-221
+  name: Eminent Benefactor
+  type: Unit
+  domains: [Order]
+  energy: 6
+  might: 5
+  tags: [Piltover]
+  rarity: Common
+  text: "When I hold, play two Gold gear tokens exhausted."
+- id: sfd-153-221
+  name: Eye of the Herald
+  type: Gear
+  domains: [Order]
+  energy: 1
+  tags: [Equipment]
+  rarity: Common
+  text: "[Equip] :rb_rune_order: (:rb_rune_order:: Attach this to a unit you control.)"
+  equipment:
+    text: "When I move, play a 1 :rb_might: Recruit unit token here."
+- id: sfd-154-221
+  name: Guards!
+  type: Spell
+  domains: [Order]
+  energy: 3
+  rarity: Common
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nPlay a 2 :rb_might: Sand Soldier unit token. You may pay :rb_rune_order: to ready it."
+- id: sfd-155-221
+  name: Honest Broker
+  type: Unit
+  domains: [Order]
+  energy: 2
+  might: 2
+  tags: [Ionia]
+  rarity: Common
+  text: "[Deathknell] — Play a Gold gear token exhausted. (When I die, get the effect.)"
+- id: sfd-156-221
+  name: Laurent Duelist
+  type: Unit
+  domains: [Order]
+  energy: 4
+  might: 3
+  tags: [Demacia]
+  rarity: Common
+  text: "[Assault 2] (+2 :rb_might: while I'm an attacker.)"
+- id: sfd-157-221
+  name: Royal Guard
+  type: Unit
+  domains: [Order]
+  energy: 4
+  might: 2
+  tags: [Shurima]
+  rarity: Common
+  text: "When you play me, play a 2 :rb_might: Sand Soldier unit token here."
+- id: sfd-158-221
+  name: Sandshifter
+  type: Unit
+  domains: [Order]
+  energy: 5
+  power: 2
+  might: 6
+  tags: [Shurima]
+  rarity: Common
+  text: "When you play me, kill an enemy unit with 3 :rb_might: or less."
+- id: sfd-159-221
+  name: Trusty Ramhound
+  type: Unit
+  domains: [Order]
+  energy: 2
+  might: 2
+  tags: [Dog, Elite, Demacia]
+  rarity: Common
+  text: "While you have another unit here, I have +1 :rb_might:."
+- id: sfd-160-221
+  name: Zaun Punk
+  type: Unit
+  domains: [Order]
+  energy: 3
+  might: 3
+  tags: [Zaun]
+  rarity: Common
+  text: "You may kill a friendly gear as an additional cost to play me.\nWhen you play me, if you paid the additional cost, kill a gear."
+- id: sfd-161-221
+  name: B.F. Sword
+  type: Gear
+  domains: [Order]
+  energy: 4
+  tags: [Equipment]
+  rarity: Uncommon
+  text: "[Equip] :rb_rune_order: (:rb_rune_order:: Attach this to a unit you control.)"
+  equipment:
+    might: 3
+- id: sfd-162-221
+  name: Blood Money
+  type: Spell
+  domains: [Order]
+  energy: 2
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nKill a unit at a battlefield with 2 :rb_might: or less. If it was an enemy unit, play a Gold gear token exhausted. If it was a friendly unit, play two Gold gear tokens exhausted."
+- id: sfd-163-221
+  name: Deathgrip
+  type: Spell
+  domains: [Order]
+  energy: 2
+  rarity: Uncommon
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nKill a friendly unit to give +:rb_might: equal to its Might to another friendly unit this turn. Draw 1."
+- id: sfd-164-221
+  name: Drag Under
+  type: Spell
+  domains: [Order]
+  energy: 5
+  power: 1
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nI cost :rb_energy_2: less to play from anywhere other than your hand.\nKill a unit at a battlefield."
+- id: sfd-165-221
+  name: Glasc Mixologist
+  type: Unit
+  domains: [Order]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Zaun]
+  rarity: Uncommon
+  text: "[Deathknell] — You may play a unit with cost no more than :rb_energy_3: and no more than :rb_rune_rainbow: from your trash, ignoring its cost. (When I die, get the effect.)"
+- id: sfd-166-221
+  name: Rally the Troops
+  type: Spell
+  domains: [Order]
+  energy: 2
+  rarity: Uncommon
+  text: "[Action] (Play on your turn or in showdowns.)\nWhen a friendly unit is played this turn, buff it. (If it doesn't have a buff, it gets a +1 :rb_might: buff.)\nDraw 1."
+- id: sfd-167-221
+  name: Unsung Hero
+  type: Unit
+  domains: [Order]
+  energy: 2
+  might: 2
+  tags: [Elite, Demacia]
+  rarity: Uncommon
+  text: "[Deathknell] — If I was [Mighty], draw 2. (When I die, get the effect. I'm Mighty while I have 5+ :rb_might:.)"
+- id: sfd-168-221
+  name: Vanguard Armory
+  type: Gear
+  domains: [Order]
+  energy: 7
+  power: 1
+  rarity: Uncommon
+  text: ":rb_exhaust:: Play three 1 :rb_might: Recruit unit tokens. (You may play them to different locations.)"
+- id: sfd-169-221
+  name: Altar of Memories
+  type: Gear
+  domains: [Order]
+  energy: 2
+  rarity: Rare
+  text: "When a friendly unit dies, you may exhaust me to draw 1, then put a card from your hand on the top or bottom of your Main Deck."
+- id: sfd-170-221
+  name: "Rek'Sai, Swarm Queen"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 5
+  power: 1
+  might: 5
+  tags: [Rek'Sai, The Void]
+  rarity: Rare
+  text: "When I attack, you may reveal the top 2 cards of your Main Deck. You may play one. Then recycle the rest. If the played card is a unit, you may play it here."
+- id: sfd-171-221
+  name: "Renata Glasc, Industrialist"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Renata Glasc, Zaun]
+  rarity: Rare
+  text: Your tokens enter ready.
+- id: sfd-172-221
+  name: Sacred Shears
+  type: Gear
+  domains: [Order]
+  energy: 2
+  power: 1
+  tags: [Equipment]
+  rarity: Rare
+  text: "[Equip] :rb_rune_order: (:rb_rune_order:: Attach this to a unit you control.)"
+  equipment:
+    might: 1
+    text: "[Deathknell] — Draw 1. (When I die, get the effect.)"
+- id: sfd-173-221
+  name: "Soraka, Wanderer"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 4
+  power: 1
+  might: 4
+  tags: [Soraka, Mount Targon]
+  rarity: Rare
+  text: "I must be assigned combat damage last.\nIf another unit you control here would die, if it has less Might than me, instead heal it, exhaust it, and recall it. (Send it to base. This isn't a move.)"
+- id: sfd-174-221
+  name: Trove Golem
+  type: Unit
+  domains: [Order]
+  energy: 8
+  power: 2
+  might: 9
+  tags: [Freljord]
+  rarity: Rare
+  text: "When you play me, play four Gold gear tokens exhausted."
+- id: sfd-175-221
+  name: Undertitan
+  type: Unit
+  domains: [Order]
+  energy: 6
+  power: 1
+  might: 5
+  tags: [The Void]
+  rarity: Rare
+  text: "When you play me, give your other units +2 :rb_might: this turn.\nAs I'm revealed from your deck, [Add] :rb_energy_2:."
+- id: sfd-176-221
+  name: "Xin Zhao, Vigilant"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 3
+  power: 1
+  might: 4
+  tags: [Demacia, Xin Zhao]
+  rarity: Rare
+  text: "[Tank] (I must be assigned combat damage first.)\nI enter ready if you have two or more other units in your base."
+- id: sfd-177-221
+  name: "Azir, Sovereign"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 4
+  might: 4
+  tags: [Bird, Azir, Shurima]
+  rarity: Epic
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_order: as an additional cost to have me enter ready.)\nWhen I attack, you may move any number of your token units to this battlefield."
+- id: sfd-178-221
+  name: Blade of the Ruined King
+  type: Gear
+  domains: [Order]
+  energy: 3
+  power: 1
+  tags: [Equipment]
+  rarity: Epic
+  text: "[Equip] — :rb_rune_order:, Kill a friendly unit (Pay the cost: Attach this to a unit you control.)"
+  equipment:
+    might: 4
+- id: sfd-179-221
+  name: Corina Veraza
+  type: Unit
+  domains: [Order]
+  energy: 7
+  power: 1
+  might: 6
+  tags: [Zaun]
+  rarity: Epic
+  text: "[Accelerate] (You may pay :rb_energy_1::rb_rune_order: as an additional cost to have me enter ready.)\nWhen I move to a battlefield, play three 1 :rb_might: Recruit unit tokens here."
+- id: sfd-180-221
+  name: "Fiora, Worthy"
+  type: Unit
+  supertype: Champion
+  domains: [Order]
+  energy: 3
+  might: 3
+  tags: [Fiora, Demacia]
+  rarity: Epic
+  text: "When a unit you control becomes [Mighty], you may pay :rb_rune_order: to ready it. (A unit is Mighty while it has 5+ :rb_might:.)"
+- id: sfd-181-221
+  name: "Rumble, Mechanized Menace"
+  type: Legend
+  domains: [Fury, Mind]
+  tags: [Rumble]
+  rarity: Rare
+  text: "Your Mechs have [Shield]. (+1 :rb_might: while they're defenders.)"
+- id: sfd-182-221
+  name: Danger Zone
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Mind]
+  energy: 1
+  power: 1
+  tags: [Rumble]
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\n[Repeat] :rb_energy_1::rb_rune_rainbow: (You may pay the additional cost to repeat this spell's effect.)\nGive your Mechs +1 :rb_might: this turn."
+- id: sfd-183-221
+  name: "Lucian, Purifier"
+  type: Legend
+  domains: [Fury, Body]
+  tags: [Lucian]
+  rarity: Rare
+  text: "Your Equipment each give [Assault]. (+1 :rb_might: while equipped unit is an attacker.)"
+- id: sfd-184-221
+  name: Relentless Pursuit
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Body]
+  energy: 2
+  power: 1
+  tags: [Lucian]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nMove a friendly unit. You may attach an Equipment with the same controller to it. This turn, that unit has \"When I conquer, you may move me to my base.\""
+- id: sfd-185-221
+  name: "Draven, Glorious Executioner"
+  type: Legend
+  domains: [Fury, Chaos]
+  tags: [Draven]
+  rarity: Rare
+  text: "When you win a combat, draw 1. (You win if only your units remain after combat.)"
+- id: sfd-186-221
+  name: Spinning Axe
+  type: Gear
+  supertype: Signature
+  domains: [Fury, Chaos]
+  energy: 2
+  power: 1
+  tags: [Draven, Equipment]
+  rarity: Epic
+  text: "[Quick-Draw] (This has [Reaction]. When you play it, attach it to a unit you control.)\n[Equip] :rb_rune_rainbow: (:rb_rune_rainbow:: Attach this to a unit you control.)\n[Temporary] (If this is unattached, kill it at the start of its controller's Beginning Phase, before scoring.)"
+  equipment:
+    might: 3
+- id: sfd-187-221
+  name: "Rek'Sai, Void Burrower"
+  type: Legend
+  domains: [Fury, Order]
+  tags: [Rek'Sai]
+  rarity: Rare
+  text: "When you conquer, you may exhaust me to reveal the top 2 cards of your Main Deck. You may play one. Then recycle the rest."
+- id: sfd-188-221
+  name: Void Rush
+  type: Spell
+  supertype: Signature
+  domains: [Fury, Order]
+  energy: 2
+  power: 1
+  tags: [Rek'Sai]
+  rarity: Epic
+  text: "Reveal the top 2 cards of your Main Deck. You may play one of them, reducing its cost by :rb_energy_2:. Draw any you did not play this way."
+- id: sfd-189-221
+  name: "Ornn, Fire Below the Mountain"
+  type: Legend
+  domains: [Calm, Mind]
+  tags: [Ornn]
+  rarity: Rare
+  text: ":rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. Use only to play gear or use gear abilities. (Abilities that add resources can't be reacted to.)"
+- id: sfd-190-221
+  name: Forgefire Cape
+  type: Gear
+  supertype: Signature
+  domains: [Calm, Mind]
+  energy: 4
+  power: 2
+  tags: [Ornn, Equipment]
+  rarity: Epic
+  text: "[Unique] (Your deck can have only 1 card with this name.)\n[Equip] :rb_rune_rainbow: (:rb_rune_rainbow:: Attach this to a unit you control.)"
+  equipment:
+    might: 3
+    text: "When I attack or defend, deal 2 to all enemy units here."
+- id: sfd-191-221
+  name: Rabadon's Deathcrown
+  type: Gear
+  supertype: Signature
+  domains: [Calm, Mind]
+  energy: 4
+  power: 2
+  tags: [Ornn, Equipment]
+  rarity: Epic
+  text: "[Unique] (Your deck can have only 1 card with this name.)\n[Equip] :rb_rune_rainbow: (:rb_rune_rainbow:: Attach this to a unit you control.)"
+  equipment:
+    might: 3
+    text: "Your spells and abilities deal 3 Bonus Damage (while this is attached)."
+- id: sfd-192-221
+  name: Shurelya's Requiem
+  type: Gear
+  supertype: Signature
+  domains: [Calm, Mind]
+  energy: 4
+  power: 2
+  tags: [Ornn, Equipment]
+  rarity: Epic
+  text: "[Unique] (Your deck can have only 1 card with this name.)\n[Equip] :rb_rune_rainbow: (:rb_rune_rainbow:: Attach this to a unit you control.)\nWhen you play this, ready your units."
+  equipment:
+    might: 2
+    text: "Your units here have [Ganking]. (We can move from battlefield to battlefield.)"
+- id: sfd-193-221
+  name: "Jax, Grandmaster at Arms"
+  type: Legend
+  domains: [Calm, Body]
+  tags: [Jax]
+  rarity: Rare
+  text: ":rb_energy_1:, :rb_exhaust:: Attach a detached Equipment you control to a unit you control.\n:rb_exhaust:: Attach an attached Equipment you control to a unit you control."
+- id: sfd-194-221
+  name: Counter Strike
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Body]
+  energy: 2
+  power: 1
+  tags: [Jax]
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a unit. The next time that unit would be dealt damage this turn, prevent it. Draw 1."
+- id: sfd-195-221
+  name: "Irelia, Blade Dancer"
+  type: Legend
+  domains: [Calm, Chaos]
+  tags: [Irelia]
+  rarity: Rare
+  text: "When you choose a friendly unit, you may exhaust me and pay :rb_rune_rainbow: to ready it.\nWhen you conquer, you may pay :rb_energy_1: to ready me."
+- id: sfd-196-221
+  name: Defiant Dance
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Chaos]
+  energy: 1
+  power: 1
+  tags: [Irelia]
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nGive a unit +2 :rb_might: this turn and another unit -2 :rb_might: this turn."
+- id: sfd-197-221
+  name: "Azir, Emperor of the Sands"
+  type: Legend
+  domains: [Calm, Order]
+  tags: [Azir]
+  rarity: Rare
+  text: "Your Sand Soldiers have [Weaponmaster].\n:rb_energy_1:, :rb_exhaust:: Play a 2 :rb_might: Sand Soldier unit token to your base. Use only if you've played an Equipment this turn."
+- id: sfd-198-221
+  name: Arise!
+  type: Spell
+  supertype: Signature
+  domains: [Calm, Order]
+  energy: 6
+  power: 1
+  tags: [Azir]
+  rarity: Epic
+  text: "Play a 2 :rb_might: Sand Soldier unit token for each Equipment you control. Then ready two of them."
+- id: sfd-199-221
+  name: "Ezreal, Prodigal Explorer"
+  type: Legend
+  domains: [Mind, Chaos]
+  tags: [Ezreal]
+  rarity: Rare
+  text: ":rb_exhaust:: [Reaction] — Draw 1. Use only if you've chosen enemy units and/or gear twice this turn with spells or unit abilities."
+- id: sfd-200-221
+  name: Arcane Shift
+  type: Spell
+  supertype: Signature
+  domains: [Mind, Chaos]
+  energy: 3
+  power: 1
+  tags: [Ezreal]
+  rarity: Epic
+  text: "[Action] (Play on your turn or in showdowns.)\nBanish a friendly unit, then its owner plays it, ignoring its cost. Deal 3 to an enemy unit at a battlefield. Banish this."
+- id: sfd-201-221
+  name: "Renata Glasc, Chem-Baroness"
+  type: Legend
+  domains: [Mind, Order]
+  tags: [Renata Glasc]
+  rarity: Rare
+  text: "When you or an ally hold, you may exhaust me to play a Gold gear token exhausted.\nWhile your score is within 3 points of the Victory Score, your Gold [Add] an additional :rb_energy_1:."
+- id: sfd-202-221
+  name: Hostile Takeover
+  type: Spell
+  supertype: Signature
+  domains: [Mind, Order]
+  energy: 5
+  power: 2
+  tags: [Renata Glasc]
+  rarity: Epic
+  text: "[Hidden] (Hide now for :rb_rune_rainbow: to react with later for :rb_energy_0:.)\nTake control of an enemy unit at a battlefield. Ready it. (Start a combat if other enemies are there. Otherwise, conquer.)\nLose control of that unit and recall it at end of turn. (Send it to base. This isn't a move.)"
+- id: sfd-203-221
+  name: "Sivir, Battle Mistress"
+  type: Legend
+  domains: [Body, Chaos]
+  tags: [Sivir]
+  rarity: Rare
+  text: "When you recycle a rune, you may exhaust me to play a Gold gear token exhausted.\nWhen one or more enemy units die, ready me."
+- id: sfd-204-221
+  name: On the Hunt
+  type: Spell
+  supertype: Signature
+  domains: [Body, Chaos]
+  energy: 1
+  power: 2
+  tags: [Sivir]
+  rarity: Epic
+  text: Ready your units.
+- id: sfd-205-221
+  name: "Fiora, Grand Duelist"
+  type: Legend
+  domains: [Body, Order]
+  tags: [Fiora]
+  rarity: Rare
+  text: "When one of your units becomes [Mighty], you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ :rb_might:.)"
+- id: sfd-206-221
+  name: Riposte
+  type: Spell
+  supertype: Signature
+  domains: [Body, Order]
+  energy: 2
+  power: 2
+  tags: [Fiora]
+  rarity: Epic
+  text: "[Reaction] (Play any time, even before spells and abilities resolve.)\nChoose a friendly unit and a spell. Counter that spell and give that unit +:rb_might: equal to that spell's Energy cost this turn."
+- id: sfd-207-221
+  name: Emperor's Dais
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, you may pay :rb_energy_1: and return a unit you control here to its owner's hand. If you do, play a 2 :rb_might: Sand Soldier unit token here."
+- id: sfd-208-221
+  name: Forge of the Fluft
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "While you control this battlefield, friendly legends have \":rb_exhaust:: Attach an Equipment you control to a unit you control.\""
+- id: sfd-209-221
+  name: Forgotten Monument
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: Players can't score here until their third turn.
+- id: sfd-210-221
+  name: Hall of Legends
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, you may pay :rb_energy_1: to ready your legend."
+- id: sfd-211-221
+  name: Marai Spire
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "While you control this battlefield, friendly [Repeat] costs cost :rb_energy_1: less."
+- id: sfd-212-221
+  name: Minefield
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, put the top 2 cards of your Main Deck into your trash."
+- id: sfd-213-221
+  name: Ornn's Forge
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "While you control this battlefield, the first friendly non-token gear played each turn costs :rb_energy_1: less."
+- id: sfd-214-221
+  name: Power Nexus
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, you may pay :rb_rune_rainbow::rb_rune_rainbow::rb_rune_rainbow::rb_rune_rainbow: to score 1 point."
+- id: sfd-215-221
+  name: Ravenbloom Conservatory
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you defend here, reveal the top card of your Main Deck. If it's a spell, put it in your hand. Otherwise, recycle it."
+- id: sfd-216-221
+  name: Rockfall Path
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: Units can't be played here.
+- id: sfd-217-221
+  name: Seat of Power
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, draw 1 for each other battlefield you or allies control."
+- id: sfd-218-221
+  name: Sunken Temple
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here with one or more [Mighty] units, you may pay :rb_energy_1: to draw 1. (A unit is Mighty while it has 5+ :rb_might:.)"
+- id: sfd-219-221
+  name: The Papertree
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you hold here, each player channels 1 rune exhausted."
+- id: sfd-220-221
+  name: Treasure Hoard
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, you may pay :rb_energy_1: to play a Gold gear token exhausted."
+- id: sfd-221-221
+  name: Veiled Temple
+  type: Battlefield
+  domains: [Colorless]
+  rarity: Uncommon
+  text: "When you conquer here, you may ready a friendly gear. If it's an Equipment, you may detach it."
+- id: sfd-t03
+  name: Gold
+  type: Gear
+  supertype: Token
+  domains: [Colorless]
+  rarity: Common
+  text: "Kill this, :rb_exhaust:: [Reaction] — [Add] :rb_rune_rainbow:. (Abilities that add resources can't be reacted to.)"
+  reprints: [unl-t05]

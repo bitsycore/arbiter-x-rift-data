@@ -1,0 +1,51 @@
+# source: https://riftwatch.gg/decks/convergence-v-2026-12-06-93/
+# event or product: Convergence V (online TopDeck.gg event, 269 players; data by TopDeck.gg, credit TopDeck.gg and riftwatch.gg)
+# date: 2026-12-06
+# level: 2
+# placement: 93rd
+# note: lower-placing pick from a large online event (level 2); post-2026-11-23 ban list, no banned card
+
+Legend
+1 Ahri, Nine-Tailed Fox
+
+Champion
+1 Ahri, Confident
+
+Main Deck
+3 Mournful Witness
+3 Ravenbloom Student
+2 Stalwart Poro
+2 Eager Apprentice
+2 Kai'Sa, Evolutionary
+1 Thousand-Tailed Watcher
+3 Charm
+2 Defy
+1 En Garde
+3 Stupefy
+1 Block
+3 Discipline
+2 Frigid Touch
+2 Not So Fast
+2 Temporal Breach
+2 Back Off
+2 Fox-Fire
+2 Sprite Burst
+1 Singularity
+
+Battlefields
+1 Abandoned Hall
+1 Rockfall Path
+1 Targon's Peak
+
+Rune Pool
+6 Calm Rune
+6 Mind Rune
+
+Sideboard
+3 Decree of Focus
+1 Decree of Insight
+1 En Garde
+1 Hush
+2 Disarming Rake
+1 Ahri, Alluring
+1 Unchecked Power

@@ -1,0 +1,73 @@
+legend: Ambessa, Matriarch of War
+decks: 1
+cards:
+- card: Ambessa, The Wolf
+  share: 100
+  copies: 1.0
+- card: Challenge
+  share: 100
+  copies: 1.0
+- card: First Mate
+  share: 100
+  copies: 2.0
+- card: Grim Resolve
+  share: 100
+  copies: 1.0
+- card: Guttural Roar
+  share: 100
+  copies: 2.0
+- card: Irresistible Faefolk
+  share: 100
+  copies: 3.0
+- card: Kayle, Justified
+  share: 100
+  copies: 2.0
+- card: Kennen, Keeper of Balance
+  share: 100
+  copies: 2.0
+- card: Legion Marauder
+  share: 100
+  copies: 3.0
+- card: Lucian, Merciless
+  share: 100
+  copies: 2.0
+- card: Noxian Emissary
+  share: 100
+  copies: 2.0
+- card: Onslaught
+  share: 100
+  copies: 2.0
+- card: Pit Rookie
+  share: 100
+  copies: 1.0
+- card: Portable Portal
+  share: 100
+  copies: 1.0
+- card: Primal Strength
+  share: 100
+  copies: 1.0
+- card: Public Execution
+  share: 100
+  copies: 1.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Rampage
+  share: 100
+  copies: 3.0
+- card: Ruin Runner
+  share: 100
+  copies: 2.0
+- card: Tactical Retreat
+  share: 100
+  copies: 2.0
+- card: Vi, Peacekeeper
+  share: 100
+  copies: 3.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 8.0
+- card: Order Rune
+  share: 100
+  copies: 4.0

@@ -1,0 +1,61 @@
+legend: Yasuo, Unforgiven
+decks: 1
+cards:
+- card: Akali, Silent
+  share: 100
+  copies: 3.0
+- card: Defy
+  share: 100
+  copies: 3.0
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: En Garde
+  share: 100
+  copies: 3.0
+- card: Flash
+  share: 100
+  copies: 3.0
+- card: Heart of Dark Ice
+  share: 100
+  copies: 1.0
+- card: Irelia, Fervent
+  share: 100
+  copies: 2.0
+- card: Last Breath
+  share: 100
+  copies: 2.0
+- card: Lonely Poro
+  share: 100
+  copies: 3.0
+- card: Lulu, Whimsical
+  share: 100
+  copies: 2.0
+- card: Mournful Witness
+  share: 100
+  copies: 3.0
+- card: Rebuke
+  share: 100
+  copies: 1.0
+- card: Reckless Innovator
+  share: 100
+  copies: 3.0
+- card: Ride the Wind
+  share: 100
+  copies: 3.0
+- card: Switcheroo
+  share: 100
+  copies: 1.0
+- card: Tideturner
+  share: 100
+  copies: 3.0
+- card: Yasuo, Windrider
+  share: 100
+  copies: 1.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 6.0
+- card: Chaos Rune
+  share: 100
+  copies: 6.0

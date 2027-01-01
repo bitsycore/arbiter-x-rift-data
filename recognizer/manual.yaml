@@ -1,0 +1,5683 @@
+# Siphoning Strike (rules: effect.later).
+- lines:
+  - Deal 4 to a unit at a battlefield. If you control 7 or more runes, deal 7 to it instead. When it dies this turn, channel 1 rune exhausted.
+  gives: !effect
+    do: then
+    steps:
+    - do: if
+      condition:
+        is: count
+        count: runes
+        min: 7
+      effect:
+        do: deal
+        amount: 7
+        target: any_unit_at_battlefield
+      otherwise:
+        do: deal
+        amount: 4
+        target: any_unit_at_battlefield
+    - do: later
+      at: it_dies
+      effect:
+        do: channel
+        count: 1
+        exhausted: true
+
+# Corrupted Dragon (rules: effect.up-to).
+- lines:
+  - When I attack, you may move any number of enemy units here each with 5 Might or less to their base.
+  gives: !trigger
+    when: attack
+    effect:
+      do: up_to
+      count: 40
+      effect:
+        do: where
+        filter:
+          max_might: 5
+        effect:
+          do: move
+          target: enemy_unit_here
+          to: base
+    optional: true
+
+# Imposing Challenger (rules: filter.less-might).
+- lines:
+  - When I move, you may move an enemy unit here with less Might than me to a different battlefield.
+  gives: !trigger
+    when: move
+    effect:
+      do: where
+      filter:
+        less_might_than_me: true
+      effect:
+        do: move
+        target: enemy_unit_here
+        to: battlefield
+    optional: true
+
+# Fae Porter.
+- lines:
+  - When I move to a battlefield, you may pay [Chaos] to move a unit you control to the same battlefield.
+  gives: !trigger
+    when: move_to_battlefield
+    effect:
+      do: pay
+      power:
+      - chaos
+      effect:
+        do: move
+        target: other_friendly_unit
+        to: here
+    optional: true
+
+# Rally the Troops (rules: effect.later).
+- lines:
+  - When a friendly unit is played this turn, buff it.
+  gives: !effect
+    do: later
+    at: you_play
+    play:
+      card_type: unit
+    times: 99
+    effect:
+      do: give_buff
+      target: it
+
+# Sun Disc (rules: effect.later, keyword.legion): the next unit is readied as it is
+# played.
+- lines:
+  - 'Exhaust: [Legion] — The next unit you play this turn enters ready.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: if
+      condition:
+        is: legion
+      effect:
+        do: later
+        at: you_play
+        play:
+          card_type: unit
+        effect:
+          do: ready
+          target: it
+
+# Miss Fortune, Captain (rules: target.rune, condition.passes).
+- lines:
+  - The first time I move each turn, you may ready something else that's exhausted.
+  gives: !trigger
+    when: move
+    effect:
+      do: where
+      filter:
+        exhausted: true
+      effect:
+        do: ready
+        target:
+          what: something
+          other: true
+    optional: true
+    once_per_turn: true
+
+# Arcane Shift (rules: play.by-effect).
+- lines:
+  - Banish a friendly unit, then its owner plays it, ignoring its cost. Deal 3 to an enemy unit at a battlefield. Banish this.
+  gives: !effect
+    do: then
+    steps:
+    - do: put
+      target: friendly_unit
+      to: banishment
+    - do: its_controller
+      owner: true
+      effect:
+        do: play
+        target: it
+        cost: ignore
+    - do: deal
+      amount: 3
+      target: enemy_unit_at_battlefield
+    - do: put
+      target: me
+      to: banishment
+
+# Spirit Wheel (rules: trigger.chosen).
+- lines:
+  - When you choose a friendly unit, you may pay {1} and exhaust this to draw 1.
+  gives: !trigger
+    when:
+      on: chosen
+      who: friendly_unit
+    effect:
+      do: pay
+      energy: 1
+      exhaust: true
+      effect:
+        do: draw
+        count: 1
+    optional: true
+
+# Ol' Poro (rules: prohibition.be-played).
+- lines:
+  - I can't be played on your first, second, or third turns.
+  gives: !prohibitions
+  - cant: be_played
+    before_turn: 4
+
+# Sandstone Chimera (rules: prohibition.channel).
+- lines:
+  - While I'm at a battlefield, players only channel 1 rune at the start of their Channel Phase.
+  gives: !prohibitions
+  - cant: channel_more
+    whose: any
+    condition:
+      is: at_battlefield
+      who: me
+
+# Firebrand Raider (rules: prohibition.awaken).
+- lines:
+  - Units don't ready during the Awaken Phase.
+  gives: !prohibitions
+  - cant: ready_in_awaken
+    whose: any
+
+# Draven, Audacious: it is still in combat as its death triggers.
+- lines:
+  - When I die in combat, choose an opponent. They score 1 point.
+  gives: !trigger
+    when: dies
+    effect:
+      do: chosen_player
+      side: enemy
+      effect:
+        do: score
+        points: 1
+    condition:
+      is: in_combat
+      who: me
+
+# Baccai Witherclaw (rules: keyword.empower): it is still Empowered as its death
+# triggers.
+- lines:
+  - '[Empowered][>][>>][Deathknell][>] Channel 2 runes exhausted.'
+  gives: !trigger
+    when: dies
+    effect:
+      do: channel
+      count: 2
+      exhausted: true
+    condition:
+      is: empowered
+      who: me
+
+# Sivir, Battle Mistress (rules: trigger.you-recycle-rune).
+- lines:
+  - When you recycle a rune, you may exhaust me to play a Gold gear token exhausted.
+  gives: !trigger
+    when: you_recycle_rune
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: token
+        token:
+          name: Gold
+          card_type: gear
+        count: 1
+        ready: false
+    optional: true
+
+# Rally for War (rules: battlefield.enemy, effect.at-battlefield).
+- lines:
+  - Choose an occupied enemy battlefield. Play three 1 Might Recruit unit tokens there.
+  gives: !effect
+    do: at_battlefield
+    enemy: true
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 3
+      here: true
+
+# Heartening Soul.
+- lines:
+  - When you play me, ready a friendly legend.
+  gives: !trigger
+    when: played
+    effect:
+      do: ready_legend
+
+# Siphon Power (rules: effect.at-battlefield).
+- lines:
+  - Choose a battlefield. Give friendly units there +1 Might this turn and enemy units there -1 Might this turn, to a minimum of 1 Might.
+  gives: !effect
+    do: at_battlefield
+    effect:
+      do: then
+      steps:
+      - do: each
+        group: friendly_unit_here
+        effect:
+          do: might
+          amount: 1
+          target: it
+      - do: each
+        group: enemy_unit_here
+        effect:
+          do: might
+          amount: -1
+          target: it
+          minimum: 1
+
+# Yuumi, Magical Cat.
+- lines:
+  - When I attack or defend, give one of your other units here +3 Might and [Tank] this turn.
+  gives: !triggers
+  - when: attack
+    effect:
+      do: then
+      steps:
+      - do: might
+        amount: 3
+        target:
+          what: unit
+          whose: friendly
+          at: here
+          other: true
+      - do: give_keywords
+        keywords:
+        - tank
+        target: it
+  - when: defend
+    effect:
+      do: then
+      steps:
+      - do: might
+        amount: 3
+        target:
+          what: unit
+          whose: friendly
+          at: here
+          other: true
+      - do: give_keywords
+        keywords:
+        - tank
+        target: it
+
+# Swain, Visionary.
+- lines:
+  - When I conquer, if you've played a non-token unit, a non-token gear, and a spell this turn, you score 1 point.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: score
+      points: 1
+    condition:
+      all:
+      - is: played_this_turn
+        what: unit
+        non_token: true
+      - is: played_this_turn
+        what: gear
+        non_token: true
+      - is: played_this_turn
+        what: spell
+        non_token: true
+
+# Raging Firebrand (rules: cost.next).
+- lines:
+  - When you play me, the next spell you play this turn costs {5} less.
+  gives: !trigger
+    when: played
+    effect:
+      do: next_costs_less
+      energy: 5
+      play:
+        card_type: spell
+      this_turn: true
+
+# Alpha Wildclaw (rules: prohibition).
+- lines:
+  - Your units here with less Might than me can't be chosen by enemy spells and abilities.
+  gives: !prohibitions
+  - cant: be_chosen
+    whose: friendly
+    here: true
+    weaker: true
+
+# Pakaa Protector (rules: effect.dig, condition.dug).
+- lines:
+  - When I move, reveal the top card of your Main Deck. If it's a unit, draw it. Otherwise, put it in your trash and give me +2 Might this turn.
+  gives: !trigger
+    when: move
+    effect:
+      do: then
+      steps:
+      - do: dig
+        count: 1
+        what: unit
+        rest: trash
+        reveal: true
+      - do: if
+        condition:
+          not:
+            is: dug
+        effect:
+          do: might
+          amount: 2
+          target: me
+
+# Noxian Emissary (rules: keyword.empower).
+- lines:
+  - '[Empowered][>][>>][Deathknell][>] Play two 1 Might Recruit unit tokens to your base.'
+  gives: !trigger
+    when: dies
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 2
+    condition:
+      is: empowered
+      who: me
+
+# Resonating Strike.
+- lines:
+  - Choose a battlefield you control and a unit you control at a different location. Move that unit to that battlefield and give it +2 Might this turn.
+  gives: !effect
+    do: then
+    steps:
+    - do: move
+      target:
+        what: unit
+        whose: friendly
+        at: elsewhere
+      to: your_battlefield
+    - do: might
+      amount: 2
+      target: it
+
+# Lacerate.
+- lines:
+  - Choose a unit. If it's [Empowered], disempower it. Then kill it if it has 3 Might or less.
+  gives: !effect
+    do: then
+    steps:
+    - do: if
+      condition:
+        is: empowered
+        who: it
+      effect:
+        do: disempower
+        target: any_unit
+    - do: if
+      condition:
+        is: might
+        who: it
+        max: 3
+      effect:
+        do: kill
+        target: it
+
+# Shadow Dash.
+- lines:
+  - Move an enemy unit to a battlefield where you have units. If you have exactly two units there, they each get +1 Might this turn.
+  gives: !effect
+    do: then
+    steps:
+    - do: move
+      target: enemy_unit
+      to: with_your_units
+    - do: if
+      condition:
+        is: count
+        count:
+          objects: friendly_unit_here
+        min: 2
+        max: 2
+      effect:
+        do: each
+        group: friendly_unit_here
+        effect:
+          do: might
+          amount: 1
+          target: it
+
+# Shadow Order Disciple (rules: effect.burn).
+- lines:
+  - When I move, you may [Burn 1] to give me +1 Might this turn.
+  gives: !trigger
+    when: move
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: burn
+        count: 1
+      effect:
+        do: might
+        amount: 1
+        target: me
+    optional: true
+
+# Gust Monk (rules: cost.additional.optional).
+- lines:
+  - When you play me, if you paid the additional cost, banish a card from any trash to give a unit [Assault 2] this turn.
+  gives: !trigger
+    when: played
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: put
+        target:
+          what: card
+          at: trash
+        to: banishment
+      effect:
+        do: give_keywords
+        keywords:
+        - assault:2
+        target: any_unit
+    condition:
+      is: paid_additional
+
+# Ravenbloom Prefect (rules: trigger.opponent-plays).
+- lines:
+  - When an opponent plays a gear, you may banish me to banish it.
+  gives: !trigger
+    when:
+      opponent_plays:
+        card_type: gear
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: put
+        target: me
+        to: banishment
+      effect:
+        do: put
+        target: it
+        to: banishment
+    optional: true
+
+# Morgana, Vindictive (rules: damage.marked).
+- lines:
+  - When you play me, deal damage to a unit equal to the damage marked on it.
+  gives: !trigger
+    when: played
+    effect:
+      do: deal
+      amount:
+        damage_on: it
+      target: any_unit
+
+# Bandle Tree, Bushwhack Trap (rules: hide.extra): on a gear, "that player" controls
+# the battlefield and the gear.
+- lines:
+  - You may hide an additional card here.
+  - While you or an ally control this battlefield, that player may hide an additional card here.
+  gives: !keyword extra-hide
+
+# Demon Shade (rules: battlefield.open).
+- lines:
+  - Choose a friendly unit, then choose one — • Move it to an open battlefield. • Give it [Ganking] this turn if there are no open battlefields.
+  gives: !effect
+    do: choose
+    one:
+    - do: move
+      target: friendly_unit
+      to: open
+    - do: if
+      condition:
+        is: count
+        count: open_battlefields
+        min: 0
+        max: 0
+      effect:
+        do: give_keywords
+        keywords:
+        - ganking
+        target: friendly_unit
+
+# Tideturner, as errata'd (2025-10-28; rules: move.swap, hidden.here-exempt).
+- lines:
+  - When you play me, you may choose a unit you control at another location. Move me to its location and it to my original location.
+  gives: !trigger
+    when: played
+    effect:
+      do: swap_places
+      target:
+        what: unit
+        whose: friendly
+        at: elsewhere
+    optional: true
+
+# Elnuk Herd, as errata'd (2026-10-09; rules: hidden.played).
+- lines:
+  - When you play me, give a friendly unit +3 Might this turn, then recycle me if I was played from face down.
+  gives: !trigger
+    when: played
+    effect:
+      do: then
+      steps:
+      - do: might
+        amount: 3
+        target: friendly_unit
+      - do: if
+        condition:
+          is: played_from_facedown
+        effect:
+          do: put
+          target: me
+          to: deck_bottom
+
+# Last Caress (rules: effect.play-anywhere, effect.later).
+- lines:
+  - The next unit you play this turn (even from face down) can be played to any battlefield. When you play it, [Buff] it.
+  gives: !effect
+    do: then
+    steps:
+    - do: play_anywhere
+    - do: later
+      at: you_play
+      play:
+        card_type: unit
+      effect:
+        do: give_buff
+        target: it
+
+# Rakelstake (rules: trigger.played-here, trigger.once): "they" played it and control
+# the trigger, once per turn each.
+- lines:
+  - For each player, the first time they play a unit or gear here each turn, they [Predict].
+  gives: !trigger
+    when:
+      on: played_here
+      who:
+        what: unit_or_gear
+        at: here
+    effect:
+      do: predict
+    once_per_turn: true
+
+# Siren's Song (rules: unit.moved).
+- lines:
+  - Move an enemy unit that moved this turn.
+  gives: !effect
+    do: where
+    filter:
+      moved: true
+    effect:
+      do: move
+      target: enemy_unit
+
+# The Waters' Wage (rules: hidden.played).
+- lines:
+  - Play a Gold gear token exhausted. If it's your turn and you played this from face down, play three ready Gold gear tokens instead.
+  gives: !effect
+    do: if
+    condition:
+      all:
+      - not:
+          is: not_your_turn
+      - is: played_from_facedown
+    effect:
+      do: token
+      token:
+        name: Gold
+        card_type: gear
+      count: 3
+      ready: true
+    otherwise:
+      do: token
+      token:
+        name: Gold
+        card_type: gear
+      count: 1
+      ready: false
+
+# Safety Inspector (rules: effect.each-player, cost.xp).
+- lines:
+  - When you play me, each player must kill one of their units. If you paid my additional cost, you don't kill a unit this way.
+  gives: !trigger
+    when: played
+    effect:
+      do: if
+      condition:
+        is: paid_additional
+      effect:
+        do: each_player
+        effect:
+          do: kill
+          target: friendly_unit
+        opponents: true
+      otherwise:
+        do: each_player
+        effect:
+          do: kill
+          target: friendly_unit
+
+# Convergent Mutation (rules: effect.might-to).
+- lines:
+  - Choose a friendly unit. This turn, increase its Might to the Might of another friendly unit.
+  gives: !effect
+    do: might_to
+    target: friendly_unit
+    from: friendly_unit
+
+# Blood Money (rules: condition.enemy).
+- lines:
+  - Kill a unit at a battlefield with 2 Might or less. If it was an enemy unit, play a Gold gear token exhausted. If it was a friendly unit, play two Gold gear tokens exhausted.
+  gives: !effect
+    do: then
+    steps:
+    - do: where
+      filter:
+        max_might: 2
+      effect:
+        do: kill
+        target: any_unit_at_battlefield
+    - do: if
+      condition:
+        is: enemy
+        who: it
+      effect:
+        do: token
+        token:
+          name: Gold
+          card_type: gear
+        count: 1
+        ready: false
+      otherwise:
+        do: token
+        token:
+          name: Gold
+          card_type: gear
+        count: 2
+        ready: false
+
+# Black Rose Sanctum (rules: trigger.dies-here, trigger.once).
+- lines:
+  - For each player, the first time each turn a non-token unit they control dies here, they play a 1 Might Recruit unit token to their base.
+  gives: !trigger
+    when:
+      on: dies_here
+      who: any_unit_here
+      where:
+        non_token: true
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 1
+    once_per_turn: true
+
+# Burn Away (rules: zone.put, effect.burn).
+- lines:
+  - Banish a unit with 3 Might or less or a gear. [Burn 2].
+  gives: !effect
+    do: then
+    steps:
+    - do: where
+      filter:
+        max_might: 3
+      effect:
+        do: put
+        target: any_unit_or_gear
+        to: banishment
+    - do: burn
+      count: 2
+
+# Deadly Flourish (rules: effect.later).
+- lines:
+  - Deal 3 to an enemy unit. When it dies this turn, play a Gold gear token exhausted.
+  gives: !effect
+    do: then
+    steps:
+    - do: deal
+      amount: 3
+      target: enemy_unit
+    - do: later
+      at: it_dies
+      effect:
+        do: token
+        token:
+          name: Gold
+          card_type: gear
+        count: 1
+        ready: false
+
+# Shadow's Call.
+- lines:
+  - Choose a friendly unit without [Temporary]. Give it [Temporary]. Draw 2.
+  gives: !effect
+    do: then
+    steps:
+    - do: where
+      filter:
+        lacks: temporary
+      effect:
+        do: give_keywords
+        keywords:
+        - temporary
+        target: friendly_unit
+        lasting: true
+    - do: draw
+      count: 2
+
+# Encore (rules: play.mode).
+- lines:
+  - Choose two — • Deal 2 to a unit. • Play two 1 Might Recruit unit tokens. • Give up to two units each +1 Might this turn. • Look at the top 2 cards of your Main Deck, draw 1 and recycle the other.
+  gives: !effect
+    do: choose
+    one:
+    - do: deal
+      amount: 2
+      target: any_unit
+    - do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 2
+      choose: true
+    - do: up_to
+      count: 2
+      effect:
+        do: might
+        amount: 1
+        target: any_unit
+    - do: dig
+      count: 2
+    count: 2
+
+# Fanfare (rules: effect.later).
+- lines:
+  - The next three times you play a unit this turn, draw 1.
+  gives: !effect
+    do: later
+    at: you_play
+    play:
+      card_type: unit
+    times: 3
+    effect:
+      do: draw
+      count: 1
+
+# For Demacia! (rules: effect.at-battlefield).
+- lines:
+  - Choose a battlefield. Give friendly units there [Shield 2] this turn.
+  gives: !effect
+    do: at_battlefield
+    effect:
+      do: each
+      group: friendly_unit_here
+      effect:
+        do: give_keywords
+        keywords:
+        - shield:2
+        target: it
+
+# Heimerdinger, Academy Instructor (rules: token.instead).
+- lines:
+  - If you would play a unit token to a location while I'm at a battlefield, you may play a 3 Might Mech unit token to that same location instead.
+  gives: !token_instead
+    name: Mech
+    card_type: unit
+    might: 3
+
+# High Note (rules: effect.times).
+- lines:
+  - Give a unit –Might this turn equal to the number of exhausted units you control.
+  gives: !effect
+    do: times
+    count:
+      objects:
+        what: unit
+        whose: friendly
+        where:
+          exhausted: true
+    effect:
+      do: might
+      amount: -1
+      target: any_unit
+
+# K'Sante, Pride of Nazumah (rules: keyword.assault).
+- lines:
+  - '{1}, Exhaust: Give a friendly unit "I have [Assault] equal to my [Shield]" this turn.'
+  gives: !activated
+    energy: 1
+    exhaust: true
+    effect:
+      do: give_keywords
+      keywords:
+      - assault-from-shield
+      target: friendly_unit
+
+# Promising Future (rules: effect.dig-keep): every player chooses first, then each plays
+# the card they chose, starting with the next player.
+- lines:
+  - Each player looks at the top 5 cards of their Main Deck, banishes one of them, then recycles the rest. Starting with the next player, each player plays those cards, ignoring Energy costs.
+  gives: !effect
+    do: then
+    steps:
+    - do: each_player
+      effect:
+        do: dig
+        count: 5
+        take: keep
+    - do: each_player
+      effect:
+        do: play
+        target: chosen_card
+        cost: ignore_energy
+      from_next: true
+
+# Jhin, Virtuoso (rules: effect.banish-with-me; a community reading, card-rulings.md).
+- lines:
+  - When you play a spell, if you spent {4} or more, you may banish it. Then, if there are four spells banished with me, put each in its trash, channel 4 runes, and draw 1.
+  gives: !trigger
+    when:
+      you_play:
+        card_type: spell
+    effect:
+      do: banish_with_me
+      at: 4
+      effect:
+        do: then
+        steps:
+        - do: channel
+          count: 4
+        - do: draw
+          count: 1
+    optional: true
+    condition:
+      is: spent
+      min: 4
+
+# Meticulous Restorationist (rules: trigger.from-trash, play.by-effect).
+- lines:
+  - When you play a card with Energy cost {7} or more, you may play me from your trash for [Order].
+  gives: !trash_trigger
+    when:
+      you_play:
+        min_energy: 7
+    effect:
+      do: play
+      target: me
+      cost: order
+    optional: true
+
+# Piltovan Guidebot (rules: effect.base-might).
+- lines:
+  - When you play a card, you may have my base Might become equal to that card's Energy cost this turn.
+  gives: !trigger
+    when:
+      you_play: {}
+    effect:
+      do: base_might
+      amount:
+        energy_cost: it
+      target: me
+    optional: true
+
+# Raucous Anthem.
+- lines:
+  - Ready your units and give them +3 Might this turn.
+  gives: !effect
+    do: each
+    group: friendly_unit
+    effect:
+      do: then
+      steps:
+      - do: ready
+        target: it
+      - do: might
+        amount: 3
+        target: it
+
+# Rousing Display (rules: keyword.show-off).
+- lines:
+  - Play two 1 Might Recruit unit tokens to your base. If you showed off, play four to your base instead.
+  gives: !effect
+    do: if
+    condition:
+      is: showed_off
+    effect:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 4
+    otherwise:
+      do: token
+      token:
+        name: Recruit
+        card_type: unit
+        might: 1
+      count: 2
+
+# Seraphine, Inspiring (rules: trigger.exhausted, trigger.once).
+- lines:
+  - Once each turn, when you exhaust three or more friendly units at the same time, you may draw 1.
+  gives: !trigger
+    when:
+      on: exhausted
+      who: friendly_unit
+      together: 3
+    effect:
+      do: draw
+      count: 1
+    optional: true
+    once_per_turn: true
+
+# Seraphine, Starry-Eyed Songstress (rules: cost.exhaust-units).
+- lines:
+  - As an additional cost to play a spell, you may exhaust me and three friendly units to reduce the cost of that spell by {2}.
+  gives: !spell_exhaust
+    units: 3
+    reduce: 2
+
+# Steadfast Outrider (rules: aura.condition).
+- lines:
+  - While there are 2 or more other friendly units and/or gear at my battlefield, I have +2 Might.
+  gives: !aura
+    to: me
+    grant:
+      might: 2
+    conditions:
+    - is: at_battlefield
+      who: me
+    - is: count
+      count:
+        objects:
+          what: unit_or_gear
+          whose: friendly
+          at: here
+          other: true
+      min: 2
+
+# Ezreal, Prodigy (rules: cost.optional-cheaper).
+- lines:
+  - Optional additional costs you pay cost {1} or [Rainbow] less.
+  gives: !cost_changes
+  - - of: optional
+      energy: -1
+      power: -1
+      either: true
+  - []
+
+# Unyielding Spirit (rules: damage.prevent-spells).
+- lines:
+  - Prevent all spell and ability damage this turn.
+  gives: !effect
+    do: prevent_spell_damage
+
+# Emperor's Dais (rules: trigger.conquer).
+- lines:
+  - When you conquer here, you may pay {1} and return a unit you control here to its owner's hand. If you do, play a 2 Might Sand Soldier unit token here.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: pay
+      energy: 1
+      effect:
+        do: then
+        steps:
+        - do: put
+          target: friendly_unit_here
+          to: hand
+        - do: token
+          token:
+            name: Sand Soldier
+            card_type: unit
+            might: 2
+          count: 1
+          here: true
+    optional: true
+
+# Portal Rescue, as errata'd (rules: play.by-effect): its owner plays it.
+- lines:
+  - Banish a friendly unit, then its owner plays it to their base, ignoring its cost.
+  gives: !effect
+    do: then
+    steps:
+    - do: put
+      target: friendly_unit
+      to: banishment
+    - do: its_controller
+      owner: true
+      effect:
+        do: play
+        target: it
+        cost: ignore
+        to_base: true
+
+# Thrill of the Hunt (rules: play.by-effect, effect.play-anywhere).
+- lines:
+  - Banish a friendly unit, then its owner plays it to any battlefield, ignoring its cost.
+  gives: !effect
+    do: then
+    steps:
+    - do: put
+      target: friendly_unit
+      to: banishment
+    - do: play
+      target: it
+      cost: ignore
+      anywhere: true
+
+# Tools of Empire (rules: keyword.empower): +2, and +2 more if Empowered.
+- lines:
+  - 'Exhaust: Give a unit +2 Might this turn. If this is [Empowered], give that unit +4 Might this turn instead.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: then
+      steps:
+      - do: might
+        amount: 2
+        target: any_unit
+      - do: if
+        condition:
+          is: empowered
+          who: me
+        effect:
+          do: might
+          amount: 2
+          target: it
+
+# Jayce, Hammer in Hand (rules: trigger.ready, play.mode).
+- lines:
+  - When I become ready, choose one to give me this turn — • [Assault 2] (+2 Might while I'm an attacker.) • [Deflect 2] (Opponents must pay [Rainbow][Rainbow] to choose me with a spell or ability.) • [Ganking]
+  gives: !trigger
+    when: becomes_ready
+    effect:
+      do: choose
+      one:
+      - do: give_keywords
+        keywords:
+        - assault:2
+        target: me
+      - do: give_keywords
+        keywords:
+        - deflect:2
+        target: me
+      - do: give_keywords
+        keywords:
+        - ganking
+        target: me
+
+# Ekko, Boy Who Shattered Time (rules: cost.next, effect.later).
+- lines:
+  - 'Disempower me, Exhaust: Reduce the cost of the next unit you play this turn by {2}[Rainbow] and give it "Kill me at end of turn."'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    disempower: true
+    effect:
+      do: then
+      steps:
+      - do: next_costs_less
+        energy: 2
+        power:
+        - any
+        play:
+          card_type: unit
+        this_turn: true
+      - do: later
+        at: you_play
+        play:
+          card_type: unit
+        effect:
+          do: at_end_of_turn
+          effect:
+            do: kill
+            target: it
+
+# Jayce, Defender of Tomorrow (rules: keyword.empower).
+- lines:
+  - '[Empowered][>] {1}, Exhaust: Ready 2 gear.'
+  gives: !activated
+    energy: 1
+    exhaust: true
+    effect:
+      do: then
+      steps:
+      - do: ready
+        target: any_gear
+      - do: ready
+        target: any_gear
+    condition:
+      is: empowered
+      who: me
+
+# Akali, Rogue Assassin (rules: target.in-showdown).
+- lines:
+  - '[Action][>] Exhaust: If it''s your turn, move a friendly unit in a showdown to base and if I''m [Empowered], ready it.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: if
+      condition:
+        not:
+          is: not_your_turn
+      effect:
+        do: then
+        steps:
+        - do: where
+          filter:
+            in_showdown: true
+          effect:
+            do: move
+            target: friendly_unit
+            to: base
+        - do: if
+          condition:
+            is: empowered
+            who: me
+          effect:
+            do: ready
+            target: it
+    action: true
+
+# Unchecked Power.
+- lines:
+  - Exhaust all friendly units, then deal 12 to all units at battlefields.
+  gives: !effect
+    do: then
+    steps:
+    - do: each
+      group: friendly_unit
+      effect:
+        do: exhaust
+        target: any_unit
+    - do: each
+      group: any_unit_at_battlefield
+      effect:
+        do: deal
+        amount: 12
+        target: any_unit
+
+# Sigil of the Storm (rules: effect.recycle-rune).
+- lines:
+  - When you conquer here, recycle one of your runes.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: recycle_runes
+      one: true
+
+# Sandswept Tomb (rules: cost.discount).
+- lines:
+  - Each spell that chooses one or more units here that are friendly to it costs [Rainbow] less.
+  gives: !cost_changes
+  - - whose: any
+      what: spell
+      chooses_friendly_here: true
+      power: -1
+  - []
+
+# Heisho, Shell of the World (rules: keyword.deflect-here).
+- lines:
+  - Players ignore [Deflect] while paying for spells and abilities choosing something here.
+  gives: !cost_changes
+  - - of: deflect
+      whose: any
+      here: true
+  - []
+
+# Hunters' Circle (rules: cost.discount).
+- lines:
+  - For each player, the first unit or gear they play here on their turn costs {1} less.
+  gives: !cost_changes
+  - - whose: any
+      what: unit_or_gear
+      here: true
+      first: true
+      your_turn: true
+      energy: -1
+  - []
+
+# Against the Odds.
+- lines:
+  - Give a friendly unit at a battlefield +2 Might this turn for each enemy unit there.
+  gives: !effect
+    do: times
+    count:
+      objects:
+        what: unit
+        whose: enemy
+        at: there
+    effect:
+      do: might
+      amount: 2
+      target: friendly_unit_at_battlefield
+
+# Brutalizer (rules: attachment).
+- lines:
+  - If this was attached to me this turn, I have an additional +2 Might.
+  gives: !aura
+    to: me
+    grant:
+      might: 2
+    conditions:
+    - is: attached_this_turn
+
+# Bellows Breath.
+- lines:
+  - Deal 1 to up to three units at the same location.
+  gives: !effect
+    do: up_to
+    count: 3
+    same_location: true
+    effect:
+      do: deal
+      amount: 1
+      target: any_unit
+
+# Fizz, Trickster (rules: play.by-effect).
+- lines:
+  - When you play me, you may play a spell from your trash with Energy cost no more than {3}, ignoring its Energy cost. Recycle that spell after you play it.
+  gives: !trigger
+    when: played
+    effect:
+      do: may
+      effect:
+        do: where
+        filter:
+          max_energy: 3
+        effect:
+          do: play
+          target: trash_spell
+          cost: ignore_energy
+          recycle: true
+
+# Forgotten Monument (rules: score.from-third-turn).
+- lines:
+  - Players can't score here until their third turn.
+  gives: !prohibitions
+  - cant: score
+    whose: any
+    here: true
+    before_turn: 3
+
+# Rockfall Path (rules: play.forbidden-here).
+- lines:
+  - Units can't be played here.
+  gives: !prohibitions
+  - cant: play_units
+    whose: any
+    here: true
+
+# Vilemaw (rules: combat.weaker-no-damage).
+- lines:
+  - Enemy units here with less Might than me don't deal combat damage.
+  gives: !prohibitions
+  - cant: deal_combat_damage
+    whose: enemy
+    here: true
+    weaker: true
+
+# Abandoned Hall (rules: trigger.player-plays).
+- lines:
+  - When a player plays a spell, they may give a unit they control here +1 Might this turn.
+  gives: !trigger
+    when:
+      player_plays:
+        card_type: spell
+    effect:
+      do: might
+      amount: 1
+      target: friendly_unit_here
+    optional: true
+
+# Astral Heron (rules: cost.next): the errata reads "your next card this turn".
+- lines:
+  - When you play your first card each turn, if I'm at a battlefield, your next card costs {2}[Rainbow][Rainbow] less.
+  gives: !trigger
+    when:
+      you_play: {}
+    effect:
+      do: next_costs_less
+      energy: 2
+      power:
+      - any
+      - any
+      this_turn: true
+    condition:
+      all:
+      - is: count
+        count: cards_played
+        min: 1
+        max: 1
+      - is: at_battlefield
+        who: me
+
+# Temporal Breach (rules: play.by-effect).
+- lines:
+  - Banish a unit, then its owner plays it to the same location, ignoring its cost.
+  gives: !effect
+    do: then
+    steps:
+    - do: put
+      target: any_unit
+      to: banishment
+    - do: its_controller
+      owner: true
+      effect:
+        do: play
+        target: it
+        cost: ignore
+        same_place: true
+
+# Ezreal, Prodigal Explorer (rules: count.chose-enemies).
+- lines:
+  - 'Exhaust: [Reaction] — Draw 1. Use only if you''ve chosen enemy units and/or gear twice this turn with spells or unit abilities.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: draw
+      count: 1
+    reaction: true
+    condition:
+      is: count
+      count: chose_enemies
+      min: 2
+
+# Orianna, Lady of Clockwork (rules: effect.unit-gear, trigger.main-phase).
+- lines:
+  - At the start of your Main Phase, you may pay {1} to choose a friendly gear. It becomes a unit gear with Might equal to its Energy cost until you choose another gear with me.
+  gives: !trigger
+    when: start_of_main
+    effect:
+      do: pay
+      energy: 1
+      effect:
+        do: unit_gear
+        target: friendly_gear
+    optional: true
+
+# The Ball (rules: trigger.move, effect.modes).
+- lines:
+  - When you play or move this, choose one — • Draw 1. • Deal 2 to enemy units here.
+  gives: !triggers
+  - when: played
+    effect:
+      do: choose
+      one:
+      - do: draw
+        count: 1
+      - do: each
+        group: enemy_unit_here
+        effect:
+          do: deal
+          amount: 2
+          target: any_unit
+  - when: move
+    effect:
+      do: choose
+      one:
+      - do: draw
+        count: 1
+      - do: each
+        group: enemy_unit_here
+        effect:
+          do: deal
+          amount: 2
+          target: any_unit
+
+# Grim Resolve (rules: effect.later).
+- lines:
+  - Give a friendly unit +3 Might this turn. When it wins a combat this turn, gain 2 XP.
+  gives: !effect
+    do: then
+    steps:
+    - do: might
+      amount: 3
+      target: friendly_unit
+    - do: later
+      at: it_wins_combat
+      effect:
+        do: gain_xp
+        amount: 2
+
+# Affectionate Poro (rules: trigger.combat-end, damage.this-turn).
+- lines:
+  - When a combat that I was in ends, if I haven't been dealt damage this turn, draw 1.
+  gives: !trigger
+    when: combat_end
+    effect:
+      do: draw
+      count: 1
+    condition:
+      not:
+        is: damaged
+        who: me
+
+# Keeper's Verdict (rules: zone.put-top-or-bottom).
+- lines:
+  - Choose an enemy unit at a battlefield. Its owner places it on the top or bottom of their Main Deck.
+  gives: !effect
+    do: put
+    target: enemy_unit_at_battlefield
+    to: deck_top_or_bottom
+
+# Relentless Pursuit (rules: ability.granted).
+- lines:
+  - Move a friendly unit. You may attach an Equipment with the same controller to it. This turn, that unit has "When I conquer, you may move me to my base."
+  gives: !effect
+    do: then
+    steps:
+    - do: move
+      target: friendly_unit
+    - do: give_keywords
+      keywords: []
+      target: it
+      triggers:
+      - when: conquer
+        effect:
+          do: move
+          target: me
+          to: base
+        optional: true
+    - do: may
+      effect:
+        do: attach
+        target:
+          what: equipment
+          whose: friendly
+        to: first
+
+# Stare Down (rules: target.less-might, effect.at-battlefield).
+- lines:
+  - Choose a friendly unit and a battlefield. Move all enemy units at that battlefield with less Might than the chosen unit to their base. Gain 1 XP.
+  gives: !effect
+    do: at_battlefield
+    effect:
+      do: then
+      steps:
+      - do: each
+        group: enemy_unit_here
+        effect:
+          do: move
+          target: any_unit
+          to: base
+        weaker_than: friendly_unit
+      - do: gain_xp
+        amount: 1
+
+# Void Rush (rules: effect.dig).
+- lines:
+  - Reveal the top 2 cards of your Main Deck. You may banish one, then play it, reducing its cost by {2}. Draw any you didn't banish.
+  gives: !effect
+    do: dig
+    count: 2
+    may: true
+    take: play
+    rest: hand
+    reveal: true
+    reduce: 2
+
+# Mystic Vortex (rules: cost.discount).
+- lines:
+  - During showdowns here, cards with [Reaction] cost [Rainbow] more to play.
+  gives: !cost_changes
+  - - whose: any
+      reaction: true
+      condition:
+        is: showdown_here
+      power: 1
+  - []
+
+# K'Sante, Dauntless (rules: effect.double-keyword).
+- lines:
+  - When I attack or defend, double the [Shield] of a unit you control here this turn.
+  gives: !triggers
+  - when: attack
+    effect:
+      do: double_keyword
+      keyword: shield
+      target: friendly_unit_here
+  - when: defend
+    effect:
+      do: double_keyword
+      keyword: shield
+      target: friendly_unit_here
+
+# Lucian, Purifier (rules: keyword.equip).
+- lines:
+  - Your Equipment each give [Assault].
+  gives: !keyword equipment-give-assault
+
+# Sona, Harmonious, as errata'd (rules: effect.ready-runes; card-rulings.md). "Up to":
+# every exhausted rune up to 4 is readied, as readying one never costs anything.
+- lines:
+  - At the end of your turn, if I'm at a battlefield, ready up to 4 friendly runes.
+  gives: !trigger
+    when: end_of_turn
+    effect:
+      do: ready_runes
+      count: 4
+      up_to: true
+    condition:
+      is: at_battlefield
+      who: me
+
+# Blighted Battleaxe, given to the unit it is attached to (rules: conquer.this-turn,
+# attachment.detach).
+- lines:
+  - At the end of your turn, if I didn't conquer this turn, unattach this and deal 4 to me.
+  gives: !trigger
+    when: end_of_turn
+    effect:
+      do: then
+      steps:
+      - do: detach
+        target: me
+      - do: deal
+        amount: 4
+        target: me
+    condition:
+      not:
+        is: conquered
+        who: me
+
+# Dusk Rose Lab (rules: trigger.each-turn).
+- lines:
+  - At the start of your Beginning Phase, you may kill a unit you control here to draw 1.
+  gives: !trigger
+    when: start_of_turn
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: kill
+        target: friendly_unit_here
+      effect:
+        do: draw
+        count: 1
+    optional: true
+
+# Frozen Fortress (rules: trigger.each-turn).
+- lines:
+  - At the start of each player's Beginning Phase, deal 1 to each unit here.
+  gives: !trigger
+    when: each_start_of_turn
+    effect:
+      do: each
+      group: any_unit_here
+      effect:
+        do: deal
+        amount: 1
+        target: any_unit
+
+# The two "first Beginning Phase" battlefields (rules: trigger.each-turn).
+- lines:
+  - At the start of each player's first Beginning Phase, that player channels 1 rune.
+  gives: !trigger
+    when: each_start_of_turn
+    effect:
+      do: channel
+      count: 1
+    condition:
+      is: first_turn
+
+- lines:
+  - At the start of each player's first Beginning Phase, that player gains 1 point.
+  gives: !trigger
+    when: each_start_of_turn
+    effect:
+      do: score
+      points: 1
+    condition:
+      is: first_turn
+
+# Rift Herald (rules: play.by-effect).
+- lines:
+  - '[Deathknell][>] Play a unit from your hand to your base, ignoring its Energy cost.'
+  gives: !trigger
+    when: dies
+    effect:
+      do: choose_on_resolve
+      effect:
+        do: play
+        target:
+          what: unit
+          whose: friendly
+          at: hand
+        cost: ignore_energy
+        to_base: true
+
+# Defiant Dance.
+- lines:
+  - Give a unit +2 Might this turn and another unit -2 Might this turn.
+  gives: !effect
+    do: then
+    steps:
+    - do: might
+      amount: 2
+      target: any_unit
+    - do: might
+      amount: -2
+      target: any_unit
+
+# Spectral Matron (rules: play.by-effect).
+- lines:
+  - When you play me, you may play a unit costing no more than {3} and no more than [Rainbow] from your trash, ignoring its cost.
+  gives: !trigger
+    when: played
+    effect:
+      do: may
+      effect:
+        do: where
+        filter:
+          max_energy: 3
+          max_power: 1
+        effect:
+          do: play
+          target: trash_unit
+          cost: ignore
+
+# Public Execution (rules: target.less-might).
+- lines:
+  - Choose a friendly unit. Kill an enemy unit with less Might than it.
+  gives: !effect
+    do: kill_weaker
+    than: friendly_unit
+    target: enemy_unit
+
+# Mystic Reversal (rules: control.spell).
+- lines:
+  - Gain control of a spell. You may make new choices for it.
+  gives: !effect
+    do: take_spell
+    target: any_spell
+
+# Rebuttal (rules: cost.pay-or): the spell is chosen as it is played.
+- lines:
+  - Choose a spell with Energy cost no more than {4}.  You may pay [Rainbow]. If you do, gain control of it and you may make new choices for it. Otherwise, counter it.
+  gives: !effect
+    do: where
+    filter:
+      max_energy: 4
+    effect:
+      do: pay_or
+      power:
+      - any
+      effect:
+        do: take_spell
+        target: any_spell
+      otherwise:
+        do: counter
+        target: any_spell
+
+# Piercing Light: the second unit differs from the first (two targets of one spell).
+- lines:
+  - Deal 2 to a unit at a battlefield, then deal 2 to up to one other unit.
+  gives: !effect
+    do: then
+    steps:
+    - do: deal
+      amount: 2
+      target: any_unit_at_battlefield
+    - do: may
+      effect:
+        do: deal
+        amount: 2
+        target: any_unit
+
+# Shuriken Flip.
+- lines:
+  - Deal 2 to up to one enemy unit at a battlefield, then move a friendly unit.
+  gives: !effect
+    do: then
+    steps:
+    - do: up_to
+      count: 1
+      effect:
+        do: deal
+        amount: 2
+        target: enemy_unit_at_battlefield
+    - do: move
+      target: friendly_unit
+
+# Sky Splitter (rules: cost.discount).
+- lines:
+  - This spell's Energy cost is reduced by the highest Might among units you control.
+  gives: !discount
+    energy: 1
+    per: highest_might
+
+# The Candlelit Sanctum (rules: keyword.predict): the cards kept stay in their order.
+- lines:
+  - When you conquer here, look at the top two cards of your Main Deck. You may recycle one or both of them. Put those you don't back in any order.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: predict
+      count: 2
+
+# Orianna, Exquisite (rules: combat.damage).
+- lines:
+  - I don't deal combat damage unless there's a friendly gear here.
+  gives: !aura
+    to: me
+    grant:
+      prohibitions:
+      - cant: deal_combat_damage
+    conditions:
+    - is: count
+      count:
+        objects:
+          what: gear
+          whose: friendly
+          at: here
+      min: 0
+      max: 0
+
+# Overzealous Fan.
+- lines:
+  - When I defend, you may kill me to move an attacking unit to its base.
+  gives: !trigger
+    when: defend
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: kill_self
+      effect:
+        do: where
+        filter:
+          attacking: true
+        effect:
+          do: move
+          target: any_unit
+          to: base
+    optional: true
+
+# Tryndamere, Barbarian (rules: combat.excess).
+- lines:
+  - When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 point.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: score
+      points: 1
+    condition:
+      is: count
+      count: excess_damage
+      min: 5
+
+# Irelia, Blade Dancer (rules: trigger.chosen).
+- lines:
+  - When you choose a friendly unit, you may exhaust me and pay [Rainbow] to ready it.
+  gives: !trigger
+    when:
+      on: chosen
+      who: friendly_unit
+    effect:
+      do: pay
+      power:
+      - any
+      exhaust: true
+      effect:
+        do: ready
+        target: it
+    optional: true
+
+# Nasus, Curator of the Sands (rules: trigger.you-play).
+- lines:
+  - When you play a unit, gear, or activated ability with Energy cost {7} or more, you may exhaust me to ready up to 2 runes.
+  gives: !trigger
+    when:
+      you_play:
+        min_energy: 7
+        permanent: true
+        ability: true
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: ready_runes
+        count: 2
+        up_to: true
+    optional: true
+
+# Tornado Warrior (rules: keyword.empower, effect.end-of-turn).
+- lines:
+  - When you play me from face down, you may empower something here. Disempower it at end of turn.
+  gives: !trigger
+    when: played_from_facedown
+    effect:
+      do: then
+      steps:
+      - do: empower
+        target:
+          what: unit_or_gear
+          at: here
+      - do: at_end_of_turn
+        effect:
+          do: disempower
+          target: it
+    optional: true
+
+# Akali, Deadly Weapon (rules: target.moved).
+- lines:
+  - When I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.
+  gives: !trigger
+    when: move
+    effect:
+      do: if
+      condition:
+        is: empowered
+        who: me
+      effect:
+        do: deal
+        amount: 2
+        target:
+          what: unit
+          at: moved
+      otherwise:
+        do: deal
+        amount: 1
+        target:
+          what: unit
+          at: moved
+    optional: true
+
+# Baron Nashor (rules: play.adds-battlefield) and the Baron Pit (rules:
+# move.from-anywhere).
+- lines:
+  - As you play me, add the Baron Pit battlefield token to the board if it's not there already. If you do, I enter there.
+  gives: !adds_battlefield rb:unl-t01
+
+- lines:
+  - Units can move here from anywhere.
+  gives: !keyword move-here-from-anywhere
+
+# Riven, The Exile (rules: play.ready-at-held).
+- lines:
+  - Units you play to battlefields you control enter ready.
+  gives: !keyword ready-at-held-battlefields
+
+# Mordekaiser, Dominating.
+- lines:
+  - When you play me or when I attack, you may discard 1 to kill a unit or gear.
+  gives: !triggers
+  - when: played
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: discard_card
+        target:
+          what: card
+          whose: friendly
+          at: hand
+      effect:
+        do: kill
+        target: any_unit_or_gear
+    optional: true
+  - when: attack
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: discard_card
+        target:
+          what: card
+          whose: friendly
+          at: hand
+      effect:
+        do: kill
+        target: any_unit_or_gear
+    optional: true
+
+# Noxus Saboteur (rules: keyword.hidden-blocked).
+- lines:
+  - Your opponents' [Hidden] cards can't be revealed here.
+  gives: !prohibitions
+  - cant: reveal_hidden
+    whose: enemy
+    here: true
+
+# Riven, Deserter (rules: cost.exhaust-unit).
+- lines:
+  - 'Exhaust a friendly unit: Ready a unit. Use this ability only once each turn.'
+  gives: !activated
+    energy: 0
+    exhaust: false
+    once_per_turn: true
+    exhaust_units: 1
+    effect:
+      do: ready
+      target: any_unit
+
+# Imperial Decree (rules: effect.later).
+- lines:
+  - When any unit takes damage this turn, kill it.
+  gives: !effect
+    do: later
+    at: unit_damaged
+    effect:
+      do: kill
+      target: it
+
+# Frigid Jewel (rules: trigger.second-draw).
+- lines:
+  - When you draw your second card each turn, give a friendly unit +2 Might this turn.
+  gives: !trigger
+    when: second_draw
+    effect:
+      do: might
+      amount: 2
+      target: friendly_unit
+
+# Alpha Strike (rules: damage.split).
+- lines:
+  - 'Choose a friendly unit. It deals damage equal to its Might split among enemy units at battlefields. Then for each unit this kills, do this: Gain 1 XP.'
+  gives: !effect
+    do: split
+    from: friendly_unit
+    target: enemy_unit_at_battlefield
+    per_kill:
+      do: gain_xp
+      amount: 1
+
+# Forge of the Fluft (rules: ability.granted-attach).
+- lines:
+  - 'While you control this battlefield, friendly legends have "Exhaust: Attach an Equipment you control to a unit you control."'
+  gives: !keyword legends-attach
+
+# Rek'Sai, Breacher (rules: keyword.accelerate).
+- lines:
+  - Friendly units played from anywhere other than a player's hand have [Accelerate].
+  gives: !keyword accelerate-not-from-hand
+
+# Rengar, Pouncing (rules: play.to-attacked).
+- lines:
+  - I can be played to a battlefield you're attacking.
+  gives: !keyword play-to-attacked
+
+# Kennen, Storm of Shuriken (rules: keyword.flow).
+- lines:
+  - When I conquer, give a spell in your trash [Flow] equal to its cost this turn.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: give_keywords
+      keywords:
+      - flow
+      target: trash_spell
+
+# Tail-Cloaked Matriarch (rules: play.by-effect).
+- lines:
+  - When I become [Empowered], you may choose a unit in your trash with Energy cost no more than {3} and Power cost no more than [Rainbow]. Play it to your base, ignoring its cost.
+  gives: !trigger
+    when: becomes_empowered
+    effect:
+      do: may
+      effect:
+        do: where
+        filter:
+          max_energy: 3
+          max_power: 1
+        effect:
+          do: play
+          target: trash_unit
+          cost: ignore
+          to_base: true
+
+# Pack of Wonders (rules: keyword.hidden).
+- lines:
+  - 'Exhaust: Return another friendly gear, unit, or [Hidden] card to its owner''s hand.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: put
+      target:
+        what: card
+        whose: friendly
+        other: true
+      to: hand
+
+# Treasure Trove (rules: trigger.leaves-board).
+# Qiyana, Victorious (rules: effect.modes).
+- lines:
+  - When I conquer, draw 1 or channel 1 rune exhausted.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: choose
+      one:
+      - do: draw
+        count: 1
+      - do: channel
+        count: 1
+        exhausted: true
+
+- lines:
+  - When this leaves the board, draw 1 and channel 1 rune exhausted.
+  gives: !trigger
+    when: leaves_board
+    effect:
+      do: then
+      steps:
+      - do: draw
+        count: 1
+      - do: channel
+        count: 1
+        exhausted: true
+
+# Lillia, Bashful Bloom (rules: cost.discount).
+- lines:
+  - '{4}, Exhaust: Play a ready 3 Might Sprite unit token with [Temporary]. This ability costs {1} less for each friendly unit with [Temporary].'
+  gives: !activated
+    energy: 4
+    exhaust: true
+    reduce_per:
+      objects:
+        what: unit
+        whose: friendly
+        where:
+          keyword: temporary
+    effect:
+      do: token
+      token:
+        name: Sprite
+        card_type: unit
+        might: 3
+        keywords:
+        - temporary
+      count: 1
+      choose: true
+      ready: true
+
+# Lillia, Fae Fawn (rules: token.there).
+- lines:
+  - When I move from a location, play a 3 Might Sprite unit token with [Temporary] there.
+  gives: !trigger
+    when: move
+    effect:
+      do: token
+      token:
+        name: Sprite
+        card_type: unit
+        might: 3
+        keywords:
+        - temporary
+      count: 1
+      there: true
+
+# Smoke and Mirrors (rules: move.swap).
+- lines:
+  - Choose a unit you control and another unit you control at a different location. If at least one of them has [Temporary], move each to the other's location. Draw 1.
+  gives: !effect
+    do: then
+    steps:
+    - do: swap_places
+      target: friendly_unit
+      other: friendly_unit
+      either: temporary
+    - do: draw
+      count: 1
+
+# Helm of Suppression (rules: cost.tax).
+- lines:
+  - Opponents' spells cost {1} more. If this is [Empowered], they cost {1}[Rainbow] more instead.
+  gives: !cost_changes
+  - - whose: enemy
+      what: spell
+      energy: 1
+  - - whose: enemy
+      what: spell
+      power: 1
+
+# Vaults of Helia (rules: cost.change): the battlefield keeps the change this turn, for
+# the player who controls it.
+- lines:
+  - When you hold here, your non-token units cost {1} more to play this turn.
+  gives: !trigger
+    when: hold
+    effect:
+      do: give_keywords
+      keywords: []
+      target: me
+      cost_changes:
+      - what: unit
+        where:
+          non_token: true
+        energy: 1
+
+# Ivern, Green Father (rules: battlefield.replace): "that battlefield" is the one scored.
+- lines:
+  - When you conquer or hold, you may exhaust me to replace that battlefield with a Brush battlefield token.
+  gives: !triggers
+  - when: conquer
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: replace_battlefield
+        target: it
+        with: rb:unl-t03
+    optional: true
+  - when: hold
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: replace_battlefield
+        target: it
+        with: rb:unl-t03
+    optional: true
+
+# Brush (rules: battlefield.replace): "when you score here", by conquering or holding.
+- lines:
+  - When you score here, you may replace this with the battlefield it replaced.
+  gives: !triggers
+  - when: conquer
+    effect:
+      do: replace_battlefield
+      target: me
+    optional: true
+  - when: hold
+    effect:
+      do: replace_battlefield
+      target: me
+    optional: true
+
+# Volibear, Furious (rules: damage.split).
+- lines:
+  - When I attack, deal 5 damage split among any number of enemy units here.
+  gives: !trigger
+    when: attack
+    effect:
+      do: split
+      from: me
+      target: enemy_unit_here
+      amount: 5
+      or_none: true
+
+# Volibear, Relentless Storm (rules: trigger.you-play): the unit played is [Mighty].
+- lines:
+  - When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted.
+  gives: !trigger
+    when:
+      you_play:
+        card_type: unit
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: channel
+        count: 1
+        exhausted: true
+    optional: true
+    condition:
+      is: mighty
+      who: it
+
+# Avalanche.
+- lines:
+  - Deal 3 to all units in bases.
+  gives: !effect
+    do: each
+    group:
+      what: unit
+      at: base
+    effect:
+      do: deal
+      amount: 3
+      target: any_unit
+
+# Seraphic Wyvern (rules: channel.extra).
+- lines:
+  - If you would channel runes, channel that many runes plus 1 exhausted rune instead.
+  gives: !keyword channel-extra
+
+# Minotaur Reckoner (rules: move.no-base): Standard Moves and moves by effects.
+- lines:
+  - Units can't move to base.
+  gives: !prohibitions
+  - cant: move_to_base
+    whose: any
+
+# Here to Help (rules: play.by-effect).
+- lines:
+  - You may play a unit from hand to a battlefield you control, reducing its cost by {3}.
+  gives: !effect
+    do: choose_on_resolve
+    effect:
+      do: may
+      effect:
+        do: play
+        target:
+          what: unit
+          whose: friendly
+          at: hand
+        reduce: 3
+        to_yours: true
+
+# Dragon Roost (rules: play.opened-here).
+- lines:
+  - Any player may pay [Rainbow][Rainbow] as an additional cost to play a Dragon. If they do, they play it to this battlefield.
+  gives: !cost_changes
+  - - whose: any
+      what: unit
+      where:
+        tag: Dragon
+      here: true
+      power: 2
+      opens: true
+  - []
+
+# Dockside Lock-Up (rules: effect.banish-kept).
+- lines:
+  - When you play this, banish a unit here.
+  gives: !trigger
+    when: played
+    effect:
+      do: put
+      target: any_unit_here
+      to: banishment_kept
+
+- lines:
+  - When you hold here, kill this to play the banished card, ignoring its cost.
+  gives: !trigger
+    when: hold
+    effect:
+      do: then
+      steps:
+      - do: kill
+        target: me
+      - do: play
+        target: chosen_card
+        cost: ignore
+
+# Friendship (rules: count.pet-tags).
+- lines:
+  - Choose a unit. Give it +1 Might this turn for each of the following tags among your units — Bird, Cat, Dog, and Poro.
+  gives: !effect
+    do: times
+    count: pet_tags
+    effect:
+      do: might
+      amount: 1
+      target: any_unit
+
+# Daisy! (rules: count.pet-tags).
+- lines:
+  - When I attack while your units have all 4 tags, [Stun] an enemy unit here.
+  gives: !trigger
+    when: attack
+    effect:
+      do: stun
+      target: enemy_unit_here
+    condition:
+      is: count
+      count: pet_tags
+      min: 4
+
+# Ivern, Friend to All (rules: count.pet-tags).
+- lines:
+  - When I conquer or hold, score 1 point if your units have all of the following tags among them — Bird, Cat, Dog, and Poro.
+  gives: !triggers
+  - when: conquer
+    effect:
+      do: if
+      condition:
+        is: count
+        count: pet_tags
+        min: 4
+      effect:
+        do: score
+        points: 1
+  - when: hold
+    effect:
+      do: if
+      condition:
+        is: count
+        count: pet_tags
+        min: 4
+      effect:
+        do: score
+        points: 1
+
+# Ivern, Nurturer (rules: condition.dug).
+- lines:
+  - 'When you play me or when I hold, look at the top 3 cards of your Main Deck. You may reveal a unit from among them and draw it. Recycle the rest. Then if you revealed a Bird, Cat, Dog, or Poro, do this: [Buff] a friendly unit.'
+  gives: !triggers
+  - when: played
+    effect:
+      do: then
+      steps:
+      - do: dig
+        count: 3
+        what: unit
+        may: true
+      - do: if
+        condition:
+          is: dug
+          tags:
+          - Bird
+          - Cat
+          - Dog
+          - Poro
+        effect:
+          do: do_this
+          effect:
+            do: give_buff
+            target: friendly_unit
+  - when: hold
+    effect:
+      do: then
+      steps:
+      - do: dig
+        count: 3
+        what: unit
+        may: true
+      - do: if
+        condition:
+          is: dug
+          tags:
+          - Bird
+          - Cat
+          - Dog
+          - Poro
+        effect:
+          do: do_this
+          effect:
+            do: give_buff
+            target: friendly_unit
+
+# Ahri, Nine-Tailed Fox (rules: condition.your-battlefield).
+- lines:
+  - When an enemy unit attacks a battlefield you control, give it -1 Might this turn, to a minimum of 1 Might.
+  gives: !trigger
+    when:
+      on: attack
+      who: enemy_unit
+    effect:
+      do: might
+      amount: -1
+      target: it
+      minimum: 1
+    condition:
+      is: at_battlefield
+      who: it
+      controlled: true
+
+# Kai'Sa, Evolutionary (rules: filter.below-points).
+- lines:
+  - When I conquer, you may play a spell from your trash with Energy cost less than your points without paying its Energy cost. Then recycle it.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: where
+      filter:
+        below_points: true
+      effect:
+        do: play
+        target: trash_spell
+        cost: ignore_energy
+        recycle: true
+    optional: true
+
+# Fox-Fire (rules: target.total-might).
+- lines:
+  - Kill any number of units at a battlefield with total Might 4 or less.
+  gives: !effect
+    do: up_to
+    count: 40
+    total_might: 4
+    effect:
+      do: kill
+      target: any_unit_at_battlefield
+
+# Emperor's Divide (rules: target.any-number).
+- lines:
+  - Move any number of friendly units at a battlefield to their base.
+  gives: !effect
+    do: up_to
+    count: 40
+    same_location: true
+    effect:
+      do: move
+      target: friendly_unit_at_battlefield
+      to: base
+
+# Forgotten Signpost (rules: cost.exhaust-unit).
+- lines:
+  - '[Action][>] Exhaust a unit you control, Exhaust: Move a different unit you control to the location of the unit you exhausted to pay for this ability.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    exhaust_units: 1
+    effect:
+      do: move
+      target: friendly_unit
+      to: paid
+    action: true
+
+- lines:
+  - When I defend, you may kill a friendly gear to give me +2 Might this turn.
+  gives: !trigger
+    when: defend
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: kill
+        target: friendly_gear
+      effect:
+        do: might
+        amount: 2
+        target: me
+    optional: true
+
+# Invigorating Bloom (rules: cost.exhaust-unit).
+- lines:
+  - 'Exhaust a friendly [Mighty] unit, Exhaust: Draw 1.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    exhaust_units: 1
+    exhaust_what:
+      min_might: 5
+    effect:
+      do: draw
+      count: 1
+
+# Janna, Savior, as errata'd ("up to one", 2026-01-14; rules: effect.group).
+- lines:
+  - When you play me, heal your units here, then move up to one enemy unit from here to its base.
+  gives: !trigger
+    when: played
+    effect:
+      do: then
+      steps:
+      - do: each
+        group: friendly_unit_here
+        effect:
+          do: heal
+          target: any_unit
+      - do: may
+        effect:
+          do: move
+          target: enemy_unit_here
+          to: base
+
+# Lilting Lullaby (rules: effect.cant-play).
+- lines:
+  - Counter a spell. Its controller can't play spells this turn.
+  gives: !effect
+    do: then
+    steps:
+    - do: counter
+      target: any_spell
+    - do: its_controller
+      effect:
+        do: cant_play
+        spells: true
+        who: friendly
+
+# Diana, Lunari (rules: trigger.showdown-start, effect.dig).
+- lines:
+  - When a showdown begins here, you may pay {1}. If you do, [Predict], then reveal the top card of your Main Deck. If it's a spell, draw it.
+  gives: !trigger
+    when: showdown_start
+    effect:
+      do: pay
+      energy: 1
+      effect:
+        do: then
+        steps:
+        - do: predict
+        - do: dig
+          count: 1
+          what: spell
+          rest: top
+          reveal: true
+    optional: true
+
+# Diana, Scorn of the Moon (rules: add.showdown-only).
+- lines:
+  - '[Reaction][>] Exhaust: [Add] {1}. Spend this Energy only during showdowns.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: add
+      energy: 1
+      only: showdowns
+    reaction: true
+
+# Moonfall (rules: effect.at-battlefield).
+- lines:
+  - Choose a battlefield where you have units. You may move up to one enemy unit to that battlefield. Then give enemy units there -2 Might this turn.
+  gives: !effect
+    do: then
+    steps:
+    - do: up_to
+      count: 1
+      effect:
+        do: move
+        target: enemy_unit
+        to: with_your_units
+    - do: at_battlefield
+      with_your_units: true
+      effect:
+        do: each
+        group: enemy_unit_here
+        effect:
+          do: might
+          amount: -2
+          target: any_unit
+
+# Hwei, Brooding Painter (rules: condition.discarded).
+- lines:
+  - 'When I move, draw 1, then discard 1. Then, do the following based on the discarded card''s type: • Spell — Draw 1. • Gear — Ready up to 2 runes. • Unit — Give me +3 Might this turn.'
+  gives: !trigger
+    when: move
+    effect:
+      do: then
+      steps:
+      - do: draw
+        count: 1
+      - do: discard
+        count: 1
+      - do: if
+        condition:
+          is: discarded_type
+          card_type: spell
+        effect:
+          do: draw
+          count: 1
+      - do: if
+        condition:
+          is: discarded_type
+          card_type: gear
+        effect:
+          do: ready_runes
+          count: 2
+          up_to: true
+      - do: if
+        condition:
+          is: discarded_type
+          card_type: unit
+        effect:
+          do: might
+          amount: 3
+          target: me
+
+# Sett, Kingpin (rules: aura.counted).
+- lines:
+  - I get +1 Might for each buffed friendly unit at my battlefield.
+  gives: !aura
+    to: me
+    grant:
+      might: 1
+    conditions:
+    - is: at_battlefield
+      who: me
+    per:
+      objects:
+        what: unit
+        whose: friendly
+        at: here
+        where:
+          buffed: true
+
+# Showstopper (rules: buff, effect.move).
+- lines:
+  - Buff a friendly unit in your base, then move it to a battlefield.
+  gives: !effect
+    do: then
+    steps:
+    - do: give_buff
+      target:
+        what: unit
+        whose: friendly
+        at: base
+    - do: move
+      target: it
+
+# Realm of Death (rules: effect.trade).
+- lines:
+  - Give an enemy unit -2 Might this turn and a friendly unit +2 Might this turn. They deal damage equal to their Mights to each other.
+  gives: !effect
+    do: then
+    steps:
+    - do: might
+      amount: -2
+      target: enemy_unit
+    - do: might
+      amount: 2
+      target: friendly_unit
+    - do: trade
+      target: first
+      other: it
+
+# Guards! (rules: token.it).
+- lines:
+  - Play a 2 Might Sand Soldier unit token. You may pay [Order] to ready it.
+  gives: !effect
+    do: then
+    steps:
+    - do: token
+      token:
+        name: Sand Soldier
+        card_type: unit
+        might: 2
+      count: 1
+      choose: true
+    - do: pay_or
+      power:
+      - order
+      effect:
+        do: ready
+        target: it
+      otherwise:
+        do: then
+        steps: []
+
+# Azir, Sovereign (rules: target.any-number).
+- lines:
+  - When I attack, you may move any number of your token units to this battlefield.
+  gives: !trigger
+    when: attack
+    effect:
+      do: up_to
+      count: 40
+      effect:
+        do: where
+        filter:
+          token: true
+        effect:
+          do: move
+          target: friendly_unit
+          to: here
+    optional: true
+
+# Azir, Emperor of the Sands (rules: condition.played-this-turn).
+- lines:
+  - '{1}, Exhaust: Play a 2 Might Sand Soldier unit token to your base. Use only if you''ve played an Equipment this turn.'
+  gives: !activated
+    energy: 1
+    exhaust: true
+    effect:
+      do: token
+      token:
+        name: Sand Soldier
+        card_type: unit
+        might: 2
+      count: 1
+    condition:
+      is: played_this_turn
+      what: equipment
+
+# Arise! (rules: token.per).
+- lines:
+  - Play a 2 Might Sand Soldier unit token for each Equipment you control. Then ready two of them.
+  gives: !effect
+    do: token
+    token:
+      name: Sand Soldier
+      card_type: unit
+      might: 2
+    count: 1
+    choose: true
+    per:
+      objects: friendly_equipment
+    ready_first: 2
+
+# Hall of Legends (rules: effect.ready-legend).
+- lines:
+  - When you conquer here, you may pay {1} to ready your legend.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: pay
+      energy: 1
+      effect:
+        do: ready_legend
+    optional: true
+
+# Ashe, Focused (rules: effect.banish-until-hold).
+- lines:
+  - When you play me, choose an opponent. They reveal their hand. Choose a card revealed this way and banish it. When they hold, return it to their hand (even if I'm no longer on the board).
+  gives: !trigger
+    when: played
+    effect:
+      do: chosen_player
+      side: enemy
+      effect:
+        do: reveal_hand
+        take: banish_until_hold
+
+# Fiora, Victorious (rules: aura.condition).
+- lines:
+  - While I'm [Mighty], I have [Deflect], [Ganking], and [Shield].
+  gives: !aura
+    to: me
+    grant:
+      keywords:
+      - deflect
+      - ganking
+      - shield
+    conditions:
+    - is: mighty
+      who: me
+
+# Repulse (rules: counter.chooses-only).
+- lines:
+  - Choose a friendly unit at a battlefield. Counter an enemy spell or ability that chooses it and no other friendly unit.
+  gives: !effect
+    do: counter
+    target: enemy_spell_or_ability_on_friendly
+    chooses: friendly_unit_at_battlefield
+
+# Call to Glory (rules: cost.action, buff.spend).
+- lines:
+  - As you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.
+  gives: !optional_cost
+  - action:
+      do: where
+      filter:
+        buffed: true
+      effect:
+        do: remove_buff
+        target: friendly_unit
+    optional: true
+  - energy: 3
+    condition:
+      is: paid_additional
+
+# Forbidden Technique (rules: trigger.from-trash, play.by-effect).
+- lines:
+  - When you play a card with Energy cost {7} or more, you may play this from your trash for {1}[Fury][Fury]. Banish this.
+  gives: !trash_trigger
+    when:
+      you_play:
+        min_energy: 7
+    effect:
+      do: play
+      target: me
+      cost:
+        energy: 1
+        power: fury
+        symbols: 2
+    optional: true
+
+# Mordekaiser, Iron Revenant (rules: cost.banish, add.units-or-gear).
+- lines:
+  - '[Reaction][>] Banish a unit or gear from your trash, Exhaust: [Add] [Rainbow]. Spend this Power only to play units or gear.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    recycle: 1
+    recycle_what: unit_or_gear
+    banish: true
+    effect:
+      do: add
+      energy: 0
+      power:
+      - any
+      only: units_or_gear
+    reaction: true
+
+# Undying Legion (rules: play.from-trash).
+- lines:
+  - '[Legion][>] You may play me from your trash for {3}[Fury].'
+  gives: !from_trash
+  - energy: 3
+    power:
+    - fury
+  - is: legion
+
+# Elder Dragon (rules: damage.any-kills, target.each-location).
+- lines:
+  - Any amount of your damage is enough to kill enemy units.
+  gives: !keyword any-damage-kills
+
+- lines:
+  - When you play me, choose up to one enemy unit at each location. Deal 1 to them.
+  gives: !trigger
+    when: played
+    effect:
+      do: up_to
+      count: 40
+      each_location: true
+      effect:
+        do: deal
+        amount: 1
+        target: enemy_unit
+
+# Akshan, Mischievous (rules: control.until-leaves).
+- lines:
+  - When you play me, if you paid the additional cost, move an enemy gear to your base. You control it until I leave the board. If it's an Equipment, attach it to me.
+  gives: !trigger
+    when: played
+    effect:
+      do: borrow
+      target: enemy_gear
+    condition:
+      is: paid_additional
+
+# Acceleration Gate (rules: target.rune).
+- lines:
+  - Ready up to 4 units, gear, and/or runes.
+  gives: !effect
+    do: up_to
+    count: 4
+    effect:
+      do: ready
+      target:
+        what: permanent
+
+# Catalyst of Aeons.
+- lines:
+  - Channel 2 runes exhausted. If you couldn't channel 2 runes this way, draw 1.
+  gives: !effect
+    do: if
+    condition:
+      is: count
+      count: runes_in_deck
+      min: 2
+    effect:
+      do: channel
+      count: 2
+      exhausted: true
+    otherwise:
+      do: then
+      steps:
+      - do: channel
+        count: 2
+        exhausted: true
+      - do: draw
+        count: 1
+
+# Gentle Gemdragon (rules: target.rune, condition.passes).
+- lines:
+  - When you play me or another Dragon, ready up to 2 runes.
+  gives: !triggers
+  - when: played
+    effect:
+      do: up_to
+      count: 2
+      effect:
+        do: ready
+        target:
+          what: rune
+  - when:
+      you_play:
+        other: true
+    effect:
+      do: up_to
+      count: 2
+      effect:
+        do: ready
+        target:
+          what: rune
+    condition:
+      is: passes
+      who: it
+      filter:
+        tag: Dragon
+
+# Herald of Scales (rules: cost.discount).
+- lines:
+  - Your Dragons' Energy costs are reduced by {2}, to a minimum of {1}.
+  gives: !cost_changes
+  - - where:
+        tag: Dragon
+      energy: -2
+      minimum: 1
+  - []
+
+# Jayce, Brilliant Inventor (rules: target.rune, condition.passes).
+- lines:
+  - When you play me or the first time you play a non-token gear each turn, you may ready something besides me that's exhausted.
+  gives: !triggers
+  - when: played
+    effect:
+      do: where
+      filter:
+        exhausted: true
+      effect:
+        do: ready
+        target:
+          what: something
+          other: true
+    optional: true
+  - when:
+      you_play:
+        card_type: gear
+    effect:
+      do: where
+      filter:
+        exhausted: true
+      effect:
+        do: ready
+        target:
+          what: something
+          other: true
+    optional: true
+    condition:
+      is: passes
+      who: it
+      filter:
+        non_token: true
+    once_per_turn: true
+
+# Otterpus (rules: scoring.early-draw).
+- lines:
+  - If a player would score 1 point from conquering or holding during their first or second turn, they draw 1 instead.
+  gives: !keyword early-score-draws
+
+# Detonation Amplifier (rules: trigger.again-here).
+- lines:
+  - When you play this, you may kill another friendly unit or gear to draw 1.
+  gives: !trigger
+    when: played
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: kill
+        target:
+          what: unit_or_gear
+          whose: friendly
+          other: true
+      effect:
+        do: draw
+        count: 1
+    optional: true
+
+- lines:
+  - Friendly [Deathknell] effects here trigger an additional time.
+  gives: !keyword deathknell-again-here
+
+# Sett, Kingpin's conquests and Ornn's holds (rules: trigger.again-here).
+- lines:
+  - Your conquer effects for conquering here trigger an additional time.
+  gives: !keyword conquer-again-here
+
+- lines:
+  - Your hold effects for holding here trigger an additional time.
+  gives: !keyword hold-again-here
+
+- lines:
+  - When I hold, [Add] [Rainbow] at the start of your next Main Phase.
+  gives: !trigger
+    when: hold
+    effect:
+      do: later
+      at: main_phase
+      effect:
+        do: add
+        energy: 0
+        power:
+        - any
+
+# rules: effect.modes.fresh.
+- lines:
+  - When you attach an Equipment to me, choose one that hasn't been chosen this turn — • Ready 2 runes. • Channel 1 rune exhausted. • Buff a friendly unit.
+  gives: !trigger
+    when: equipped
+    effect:
+      do: choose
+      one:
+      - do: ready_runes
+        count: 2
+      - do: channel
+        count: 1
+        exhausted: true
+      - do: give_buff
+        target: friendly_unit
+      fresh: true
+
+- lines:
+  - When I become exhausted, choose one that hasn't been chosen this turn — • [Buff] me. (Give me a +1 Might buff if I don't have one.) • Spend my buff to [Stun] an enemy unit. (It doesn't deal combat damage this turn.) • Spend my buff to ready me.
+  gives: !trigger
+    when: exhausted
+    effect:
+      do: choose
+      one:
+      - do: give_buff
+        target: me
+      - do: if
+        condition:
+          is: buffed
+          who: me
+        effect:
+          do: then
+          steps:
+          - do: remove_buff
+            target: me
+          - do: stun
+            target: enemy_unit
+      - do: if
+        condition:
+          is: buffed
+          who: me
+        effect:
+          do: then
+          steps:
+          - do: remove_buff
+            target: me
+          - do: ready
+            target: me
+      fresh: true
+
+# Vengeance (rules: effect.later).
+- lines:
+  - Choose a unit. Kill it the next time it takes damage this turn.
+  gives: !effect
+    do: if
+    condition:
+      is: legion
+    effect:
+      do: kill
+      target: any_unit
+    otherwise:
+      do: later
+      at: it_damaged
+      effect:
+        do: kill
+        target: it
+
+- lines:
+  - '[Legion] — Kill it now instead.'
+  gives: covered
+
+# rules: damage.prevent.
+- lines:
+  - If I have moved twice this turn, I don't take damage.
+  gives: !prohibitions
+  - cant: be_dealt_damage
+    condition:
+      is: moves
+      who: me
+      times: 2
+      at_least: true
+
+# rules: aura.less-might.
+- lines:
+  - Stunned enemy units here have -8 Might, to a minimum of 1 Might.
+  gives: !aura
+    to:
+      what: unit
+      whose: enemy
+      at: here
+      where:
+        stunned: true
+    grant:
+      less: 8
+      minimum: 1
+
+# rules: combat.ignore-tank.
+- lines:
+  - You ignore [Tank] while assigning combat damage here.
+  gives: !keyword ignore-tank-here
+
+# rules: equipment.double.
+- lines:
+  - Each Equipment attached to me gives double its base Might bonus.
+  gives: !keyword double-equipment
+
+# Experimental Hexplate (rules: tag).
+- lines:
+  - I am a Mech.
+  gives: !tag Mech
+
+# Jagged Cutlass (rules: prohibition.moved-by-enemy).
+- lines:
+  - I can't be moved by enemy spells and abilities.
+  gives: !prohibitions
+  - cant: be_moved_by_enemy
+
+# Maduli the Gatekeeper (rules: prohibition.ready, move.outmatched).
+- lines:
+  - I can't be readied.
+  gives: !prohibitions
+  - cant: be_readied
+
+- lines:
+  - '[Chaos]: Move me to an occupied enemy battlefield if my Might is greater than the total Might of enemy units there.'
+  gives: !activated
+    energy: 0
+    power:
+    - chaos
+    exhaust: false
+    effect:
+      do: move
+      target: me
+      to: outmatched
+
+# rules: prohibition.play-to-battlefield, prohibition.ready.
+- lines:
+  - While I'm at a battlefield, opponents can only play units to their base.
+  gives: !prohibitions
+  - cant: play_to_battlefield
+    whose: enemy
+    condition:
+      is: at_battlefield
+      who: me
+
+- lines:
+  - While I'm at a battlefield, spells and abilities can't ready enemy units and gear.
+  gives: !prohibitions
+  - cant: be_readied_by_effect
+    whose: enemy
+    condition:
+      is: at_battlefield
+      who: me
+
+# rules: damage.prevent-next.
+- lines:
+  - Choose a unit. The next time that unit would be dealt damage this turn, prevent it. Draw 1.
+  gives: !effect
+    do: then
+    steps:
+    - do: prevent
+      target: any_unit
+    - do: draw
+      count: 1
+
+# rules: damage.double.
+- lines:
+  - Choose a unit. Double all damage that would be dealt to it this turn.
+  gives: !effect
+    do: double_damage
+    target: any_unit
+
+# rules: effect.recycle-runes.
+- lines:
+  - At the end of your turn, recycle all your runes, then channel 4 runes exhausted.
+  gives: !trigger
+    when: end_of_turn
+    effect:
+      do: then
+      steps:
+      - do: recycle_runes
+      - do: channel
+        count: 4
+        exhausted: true
+
+# Spiderling (rules: count.same-name, deck.any-number).
+- lines:
+  - I have +1 Might for each other unit you control here with my name.
+  gives: !aura
+    to: me
+    grant:
+      might: 1
+    per: same_name_here
+
+- lines:
+  - Your deck can have any number of cards named Spiderling.
+  gives: !keyword any-number
+
+- lines:
+  - Deal 2 to a unit at a battlefield. This deals 1 Bonus Damage for each card with this name in your trash.
+  gives: !effect
+    do: deal
+    amount:
+      plus: 2
+      count: named_in_trash
+    target: any_unit_at_battlefield
+
+# rules: count.my-equipment.
+- lines:
+  - When I attack, choose an enemy unit here. Deal 2 to it for each Equipment attached to me.
+  gives: !trigger
+    when: attack
+    effect:
+      do: deal
+      amount:
+        each: 2
+        count: my_equipment
+      target: enemy_unit_here
+
+- lines:
+  - When I attack, you may spend 3 XP to deal damage equal to my Might to an enemy unit here.
+  gives: !trigger
+    when: attack
+    effect:
+      do: pay
+      xp: 3
+      effect:
+        do: deal
+        amount:
+          might_of: me
+        target: enemy_unit_here
+    optional: true
+
+- lines:
+  - If a friendly unit died during your Beginning Phase this turn, I enter ready.
+  gives: !aura
+    to: me
+    grant:
+      keywords:
+      - enters-ready
+    conditions:
+    - is: died_this_turn
+      friendly: true
+      beginning: true
+
+- lines:
+  - The first time a friendly unit dies during your Beginning Phase each turn, each opponent must kill one of their units.
+  gives: !trigger
+    when: friendly_unit_dies
+    effect:
+      do: each_player
+      effect:
+        do: kill
+        target: friendly_unit
+      opponents: true
+    condition:
+      is: beginning_phase
+    once_per_turn: true
+
+# rules: combat.excess.
+- lines:
+  - When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you may deal that much to an enemy unit.
+  gives: !trigger
+    when: conquer
+    effect:
+      do: deal
+      amount: excess_damage
+      target: enemy_unit
+    optional: true
+    condition:
+      is: count
+      count: excess_damage
+      min: 5
+
+- lines:
+  - Choose a friendly gear. Deal damage equal to its Energy cost to a unit at a battlefield.
+  gives: !effect
+    do: deal
+    amount:
+      energy_cost: friendly_gear
+    target: any_unit_at_battlefield
+
+# Zenith Blade (rules: move.first-target).
+- lines:
+  - Stun an enemy unit at a battlefield. You may move a friendly unit to that enemy unit's battlefield.
+  gives: !effect
+    do: then
+    steps:
+    - do: stun
+      target: enemy_unit_at_battlefield
+    - do: may
+      effect:
+        do: move
+        target: friendly_unit
+        to: first
+
+- lines:
+  - '{1}, Exhaust: Attach a detached Equipment you control to a unit you control.'
+  gives: !activated
+    energy: 1
+    exhaust: true
+    effect:
+      do: where
+      filter:
+        attached: false
+      effect:
+        do: attach
+        target: friendly_equipment
+        to: friendly_unit
+
+- lines:
+  - 'Exhaust: Attach an attached Equipment you control to a unit you control.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: where
+      filter:
+        attached: true
+      effect:
+        do: attach
+        target: friendly_equipment
+        to: friendly_unit
+
+- lines:
+  - 'Exhaust: Choose an opponent. They must move a unit they control to my battlefield.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: chosen_player
+      side: enemy
+      effect:
+        do: choose_on_resolve
+        effect:
+          do: move
+          target: friendly_unit
+          to: here
+
+# rules: aura.hand.
+- lines:
+  - While I'm in a showdown, your spells have [Reaction].
+  gives: !aura
+    to:
+      what: spell
+      whose: friendly
+      at: hand
+    grant:
+      keywords:
+      - reaction
+    conditions:
+    - is: showdown_here
+
+- lines:
+  - Return up to 2 units from trashes to their owners' hands.
+  gives: !effect
+    do: up_to
+    count: 2
+    effect:
+      do: put
+      target:
+        what: unit
+        at: trash
+      to: hand
+
+- lines:
+  - Choose a battlefield and an enemy unit there. Deal 4 to that unit and 1 to each other enemy unit there.
+  gives: !effect
+    do: then
+    steps:
+    - do: deal
+      amount: 4
+      target: enemy_unit_at_battlefield
+    - do: each
+      group:
+        what: unit
+        whose: enemy
+        at: here
+        other: true
+      effect:
+        do: deal
+        amount: 1
+        target: any_unit
+
+- lines:
+  - Look at the top 5 cards of your Main Deck. You may banish a unit from among them, then play it, reducing its cost by {5}. Recycle the remaining cards.
+  gives: !effect
+    do: dig
+    count: 5
+    what: unit
+    may: true
+    take: play
+    reduce: 5
+
+# Karthus, Eternal (rules: keyword.deathknell-twice).
+- lines:
+  - Your [Deathknell] effects trigger an additional time.
+  gives: !keyword deathknell-twice
+
+# LeBlanc, Everywhere at Once (rules: keyword.temporary-held).
+- lines:
+  - Your [Temporary] effects at my battlefield don't trigger.
+  gives: !prohibitions
+  - cant: trigger_temporary
+    whose: friendly
+    here: true
+
+# Clocktower Guardian (rules: effect.dig-banish).
+- lines:
+  - '[Deathknell][>] Banish the top card of your Main Deck. You may play it, ignoring its Energy cost.'
+  gives: !trigger
+    when: dies
+    effect:
+      do: dig
+      count: 1
+      may: true
+      take: play_ignoring_energy
+      rest: banish
+      reveal: true
+
+# Glasc Mixologist (rules: play.by-effect).
+- lines:
+  - '[Deathknell] — You may play a unit with cost no more than {3} and no more than [Rainbow] from your trash, ignoring its cost.'
+  gives: !trigger
+    when: dies
+    effect:
+      do: may
+      effect:
+        do: where
+        filter:
+          max_energy: 3
+          max_power: 1
+        effect:
+          do: play
+          target: trash_unit
+          cost: ignore
+
+# LeBlanc, Fragmented (rules: condition.beginning-phase).
+- lines:
+  - '[Deathknell][>] Draw 1. If it''s your Beginning Phase, draw 2 instead.'
+  gives: !trigger
+    when: dies
+    effect:
+      do: if
+      condition:
+        is: beginning_phase
+      effect:
+        do: draw
+        count: 2
+      otherwise:
+        do: draw
+        count: 1
+
+# Forbidding Waste (rules: aura.less-might).
+- lines:
+  - While a unit here is defending alone, it has -2 Might.
+  gives: !aura
+    to: any_unit_here
+    grant:
+      less: 2
+    conditions:
+    - is: defending
+      who: it
+    - is: alone
+      who: it
+
+# LeBlanc, Deceiver (rules: trigger.legend-there, effect.copy).
+- lines:
+  - When you conquer or hold, you may discard 1 and exhaust me to play a ready Reflection unit token there. It becomes a copy of another unit there. Give it [Temporary].
+  gives: !triggers
+  - when: conquer
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: if_you_do
+        cost: true
+        action:
+          do: discard_card
+          target:
+            what: card
+            whose: friendly
+            at: hand
+        effect:
+          do: then
+          steps:
+          - do: token
+            token:
+              name: Reflection
+              card_type: unit
+            count: 1
+            here: true
+            ready: true
+          - do: become_copy
+            of: any_unit_here
+          - do: give_keywords
+            keywords:
+            - temporary
+            target: it
+            lasting: true
+    optional: true
+    condition:
+      is: count
+      count: cards_in_hand
+      min: 1
+  - when: hold
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: if_you_do
+        cost: true
+        action:
+          do: discard_card
+          target:
+            what: card
+            whose: friendly
+            at: hand
+        effect:
+          do: then
+          steps:
+          - do: token
+            token:
+              name: Reflection
+              card_type: unit
+            count: 1
+            here: true
+            ready: true
+          - do: become_copy
+            of: any_unit_here
+          - do: give_keywords
+            keywords:
+            - temporary
+            target: it
+            lasting: true
+    optional: true
+    condition:
+      is: count
+      count: cards_in_hand
+      min: 1
+
+# Shady Spectacles (rules: effect.copy).
+- lines:
+  - As this is attached to a unit, choose another friendly unit. The equipped unit becomes a copy of that unit for as long as this is attached to it.
+  gives: equip_copy
+
+# Mirror Image (rules: effect.copy).
+- lines:
+  - Choose a unit. Play a ready Reflection unit token to your base. It becomes a copy of that unit. Give it [Temporary].
+  gives: !effect
+    do: then
+    steps:
+    - do: token
+      token:
+        name: Reflection
+        card_type: unit
+      count: 1
+      ready: true
+    - do: become_copy
+      of: any_unit
+    - do: give_keywords
+      keywords:
+      - temporary
+      target: it
+      lasting: true
+
+# Mordekaiser, Twice Slain (rules: replacement.die, replacement.paid). Taken whenever
+# another friendly unit can die for it.
+- lines:
+  - Once each turn, if I would die, you may kill a friendly unit to heal me, exhaust me, and recall me instead.
+  gives: !replacement
+    instead:
+      do: then
+      steps:
+      - do: heal
+        target: me
+      - do: exhaust
+        target: me
+      - do: put
+        target: me
+        to: base
+    once_per_turn: true
+    kill_other: true
+
+# Kharox (rules: effect.choose-on-resolve, effect.burn, play.by-effect).
+- lines:
+  - 'When I become [Empowered], choose an opponent. They [Burn 3]. Then you may do this: Choose a unit in their trash and play it, ignoring its cost.'
+  gives: !trigger
+    when: becomes_empowered
+    effect:
+      do: then
+      steps:
+      - do: chosen_player
+        side: enemy
+        effect:
+          do: burn
+          count: 3
+      - do: do_this
+        optional: true
+        effect:
+          do: play
+          target:
+            what: unit
+            whose: enemy
+            at: trash
+          cost: ignore
+
+# Undertitan (rules: add.revealed).
+- lines:
+  - As I'm revealed from your deck, [Add] {2}.
+  gives: !keyword reveal-adds:2
+
+# The List (rules: play.name-tag).
+- lines:
+  - As you play this, name a tag.
+  gives: name_tag
+
+# Fallen Feline (rules: prohibition.named).
+- lines:
+  - When you play me, name a spell.
+  gives: name_spell
+
+- lines:
+  - While I'm at a battlefield, opponents can't play spells with that name.
+  gives: !prohibitions
+  - cant: play_named
+    whose: enemy
+    condition:
+      is: at_battlefield
+      who: me
+
+- lines:
+  - 'Exhaust: Give a unit with the named tag -2 Might this turn.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: where
+      filter:
+        named_tag: true
+      effect:
+        do: might
+        amount: -2
+        target: any_unit
+
+# Runeblade Anvil (rules: play.permit).
+- lines:
+  - When you play this or when this leaves the board, banish the top card of your Main Deck. Until your next Ending Phase, you may play that card.
+  gives: !triggers
+  - when: played
+    effect:
+      do: dig
+      count: 1
+      take: permit
+      rest: banish
+  - when: leaves_board
+    effect:
+      do: dig
+      count: 1
+      take: permit
+      rest: banish
+
+# Soraka, Wanderer (rules: replacement.weaker).
+- lines:
+  - If another unit you control here would die, if it has less Might than me, instead heal it, exhaust it, and recall it.
+  gives: !replacement
+    who:
+      what: unit
+      whose: friendly
+      at: here
+      other: true
+    instead:
+      do: then
+      steps:
+      - do: heal
+        target: it
+      - do: exhaust
+        target: it
+      - do: put
+        target: it
+        to: base
+    weaker: true
+
+# Sett, The Boss (rules: replacement.paid, replacement.optional).
+- lines:
+  - If a buffed unit you control would die, you may pay [Rainbow], exhaust me, and spend its buff to heal it, exhaust it, and recall it instead.
+  gives: !replacement
+    where:
+      buffed: true
+    who: friendly_unit
+    instead:
+      do: pay
+      power:
+      - any
+      exhaust: true
+      effect:
+        do: then
+        steps:
+        - do: remove_buff
+          target: it
+        - do: heal
+          target: it
+        - do: exhaust
+          target: it
+        - do: put
+          target: it
+          to: base
+
+# Altar of Blood (rules: replacement.optional): the dying unit's controller is asked.
+- lines:
+  - If a unit here would die during combat, its controller may pay [Rainbow][Rainbow][Rainbow] to heal it, exhaust it, and recall it instead.
+  gives: !replacement
+    where:
+      in_combat: true
+    who: any_unit_here
+    instead:
+      do: pay
+      power:
+      - any
+      - any
+      - any
+      effect:
+        do: then
+        steps:
+        - do: heal
+          target: it
+        - do: exhaust
+          target: it
+        - do: put
+          target: it
+          to: base
+    its_controller: true
+
+# Kayle, Justified (rules: keyword.empower-thrice).
+- lines:
+  - I can be [Empowered] up to three times.
+  gives: !keyword empower-thrice
+
+- lines:
+  - I have +2 Might for each time I'm [Empowered].
+  gives: !aura
+    to: me
+    grant:
+      might: 2
+    per: times_empowered
+
+- lines:
+  - While I'm [Empowered] three times, I have [Deflect 3] and [Ganking].
+  gives: !aura
+    to: me
+    grant:
+      keywords:
+      - deflect:3
+      - ganking
+    conditions:
+    - is: count
+      count: times_empowered
+      min: 3
+
+# Risen Altar (rules: cost.empower-here).
+- lines:
+  - '[Empower] costs of your units here cost {1} or [Rainbow] less.'
+  gives: !cost_changes
+  - - of: empower
+      here: true
+      energy: -1
+      power: -1
+      either: true
+  - []
+
+# Kennen, Heart of the Tempest (rules: trigger.you-play).
+- lines:
+  - When you play a card from anywhere other than your hand, empower me.
+  gives: !trigger
+    when:
+      you_play:
+        not_from_hand: true
+    effect:
+      do: empower
+
+# Miss Fortune, Buccaneer; Elise (rules: keyword.play-to-open, play.to-lone-enemy).
+- lines:
+  - Friendly units may be played to open battlefields.
+  gives: !keyword units-play-to-open
+
+- lines:
+  - I can be played to an occupied battlefield if an enemy unit is alone there.
+  gives: !keyword play-to-lone-enemy
+
+- lines:
+  - Friendly units can be played to an occupied battlefield if an enemy unit is alone there.
+  gives: !keyword units-play-to-lone-enemy
+
+# rules: play.only-conquered.
+- lines:
+  - Play me only to a battlefield you conquered this turn.
+  gives: !keyword only-to-conquered
+
+# rules: ability.legend-gains.
+- lines:
+  - 'Friendly legends have "Exhaust: Give a unit +3 Might this turn."'
+  gives: !fields
+    legend_abilities:
+    - energy: 0
+      exhaust: true
+      effect:
+        do: might
+        amount: 3
+        target: any_unit
+
+# Equipment lines (rules: equipment.aura-here).
+- lines:
+  - Your spells and abilities deal 3 Bonus Damage (while this is attached).
+  gives: !keyword bonus-damage:3
+
+- lines:
+  - Your units here have [Ganking].
+  gives: !aura
+    to: friendly_unit_here
+    grant:
+      keywords:
+      - ganking
+
+# rules: cost.repeat-less, cost.first-gear, cost.flow-less.
+- lines:
+  - While you control this battlefield, friendly [Repeat] costs cost {1} less.
+  gives: !fields
+    cost_changes:
+    - of: optional
+      repeat: true
+      energy: -1
+
+- lines:
+  - While you control this battlefield, the first friendly gear activated ability played each turn costs {1} less.
+  gives: !fields
+    cost_changes:
+    - of: activate
+      what: gear
+      first: true
+      energy: -1
+
+- lines:
+  - Spells with [Flow] you play from your trash cost {2} less, to a minimum of {1}.
+  gives: !fields
+    cost_changes:
+    - what: spell
+      from_trash: true
+      energy: -2
+      minimum: 1
+
+# rules: cost.additional-if.
+- lines:
+  - If you've played a spell this turn, you may pay [Chaos] as an additional cost to play me. If you do, I enter ready.
+  gives: !fields
+    additional:
+      power:
+      - chaos
+    additional_if:
+      is: played_this_turn
+      what: spell
+    auras:
+    - to: me
+      grant:
+        keywords:
+        - enters-ready
+      conditions:
+      - is: paid_additional
+
+- lines:
+  - You may have me enter ready. If you do, I can't move this turn.
+  gives: !fields
+    additional: {}
+    auras:
+    - to: me
+      grant:
+        keywords:
+        - enters-ready
+      conditions:
+      - is: paid_additional
+    triggers:
+    - when: played
+      condition:
+        is: paid_additional
+      effect:
+        do: give_keywords
+        keywords: []
+        target: me
+        prohibitions:
+        - cant: move
+
+# rules: trigger.chosen-by-spell, trigger.you-use-gear, trigger.move-together.
+- lines:
+  - When you choose me with a spell, draw 1.
+  gives: !trigger
+    when: chosen_by_spell
+    effect:
+      do: draw
+      count: 1
+
+- lines:
+  - When you use an activated ability of a gear, give me +1 Might this turn.
+  gives: !trigger
+    when: you_use_gear
+    effect:
+      do: might
+      amount: 1
+      target: me
+
+- lines:
+  - When an opponent moves to a battlefield other than mine, draw 1.
+  gives: !trigger
+    when:
+      on: move_together
+      who:
+        what: unit
+        whose: enemy
+        at: elsewhere
+      together: 1
+    effect:
+      do: draw
+      count: 1
+
+- lines:
+  - When a friendly unit dies, you may exhaust me to draw 1, then put a card from your hand on the top or bottom of your Main Deck.
+  gives: !trigger
+    when: friendly_unit_dies
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: then
+        steps:
+        - do: draw
+          count: 1
+        - do: choose_on_resolve
+          effect:
+            do: put
+            target:
+              what: card
+              whose: friendly
+              at: hand
+            to: deck_top_or_bottom
+    optional: true
+
+# rules: condition.mightiest.
+- lines:
+  - When you play a unit with Might greater than each other unit on the board, exhaust me to draw 1.
+  gives: !trigger
+    when:
+      you_play:
+        card_type: unit
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: draw
+        count: 1
+    condition:
+      is: mightiest
+      who: it
+
+- lines:
+  - When you conquer, you may discard 1 to return this from your trash to your hand.
+  gives: !trash_trigger
+    when: conquer
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: discard_card
+        target:
+          what: card
+          whose: friendly
+          at: hand
+      effect:
+        do: put
+        target: me
+        to: hand
+    optional: true
+
+- lines:
+  - Give a unit [Assault] this turn equal to its Might.
+  gives: !effect
+    do: give_keywords
+    keywords:
+    - assault
+    target: any_unit
+    amount:
+      might_of: it
+
+- lines:
+  - Counter a spell if an opponent has played another spell this turn.
+  gives: !effect
+    do: if
+    condition:
+      is: played_this_turn
+      what: spell
+      opponent: true
+      min: 2
+    effect:
+      do: counter
+      target: any_spell
+
+- lines:
+  - 'This turn, double a unit''s Might and give it "[Rainbow][Rainbow]: Ready me."'
+  gives: !effect
+    do: then
+    steps:
+    - do: double_might
+      target: any_unit
+    - do: give_keywords
+      keywords: []
+      target: it
+      activated:
+      - energy: 0
+        power:
+        - any
+        - any
+        exhaust: false
+        effect:
+          do: ready
+          target: me
+
+- lines:
+  - Move a unit you control to a battlefield you control. Then, choose an opponent. They move a unit they control to the same battlefield.
+  gives: !effect
+    do: then
+    steps:
+    - do: move
+      target: friendly_unit
+      to: your_battlefield
+    - do: each_player
+      effect:
+        do: move
+        target: friendly_unit
+        to: there
+      opponents: true
+
+# Lines read by hand (rules: effect.next-has, effect.kill-rest, effect.copy, cost.pay-or).
+- lines:
+  - When you play me, play two Reflection unit tokens here. They become copies of me.
+  gives: !trigger
+    when: played
+    effect:
+      do: times
+      count: 2
+      effect:
+        do: then
+        steps:
+        - do: token
+          token:
+            name: Reflection
+            card_type: unit
+          count: 1
+          here: true
+        - do: become_copy
+          of: me
+
+- lines:
+  - Choose one — • Choose up to 3 cards from opponents' trashes. Their owners recycle them. • Draw 1.
+  gives: !effect
+    do: choose
+    one:
+    - do: up_to
+      count: 3
+      effect:
+        do: put
+        target:
+          what: card
+          whose: enemy
+          at: trash
+        to: deck_bottom
+    - do: draw
+      count: 1
+
+- lines:
+  - '[Empowered][>] When I attack or defend, choose a unit here. Increase my Might to its Might this turn, then give me +1 Might this turn.'
+  gives: !fields
+    empowered:
+      triggers:
+      - when: attack
+        effect:
+          do: then
+          steps:
+          - do: might_to
+            target: me
+            from: any_unit_here
+          - do: might
+            amount: 1
+            target: me
+      - when: defend
+        effect:
+          do: then
+          steps:
+          - do: might_to
+            target: me
+            from: any_unit_here
+          - do: might
+            amount: 1
+            target: me
+
+- lines:
+  - Choose a friendly unit in your base. Deal damage equal to its Might to all enemy units at a battlefield, then move your unit there.
+  gives: !effect
+    do: at_battlefield
+    effect:
+      do: then
+      steps:
+      - do: each
+        group: enemy_unit_here
+        effect:
+          do: deal
+          amount:
+            might_of: first
+          target: any_unit
+      - do: move
+        target:
+          what: unit
+          whose: friendly
+          at: base
+        to: here
+
+- lines:
+  - Move an enemy unit. Then choose another enemy unit at its destination. They deal damage equal to their Mights to each other.
+  gives: !effect
+    do: then
+    steps:
+    - do: move
+      target: enemy_unit
+    - do: choose_on_resolve
+      effect:
+        do: trade
+        target: enemy_unit
+        other: it
+
+- lines:
+  - When I attack, you may play an Equipment with Energy cost no more than {2}, ignoring its cost, and attach it to me.
+  gives: !trigger
+    when: attack
+    effect:
+      do: choose_on_resolve
+      effect:
+        do: then
+        steps:
+        - do: where
+          filter:
+            max_energy: 2
+          effect:
+            do: play
+            target:
+              what: equipment
+              whose: friendly
+              at: hand
+            cost: ignore
+        - do: attach
+          target: it
+          to: me
+    optional: true
+
+- lines:
+  - Play up to 3 units and/or gear from your trash, each with Energy cost no more than {3} and Power cost no more than [Rainbow], ignoring their costs.
+  gives: !effect
+    do: up_to
+    count: 3
+    effect:
+      do: where
+      filter:
+        max_energy: 3
+        max_power: 1
+      effect:
+        do: play
+        target: trash_unit_or_gear
+        cost: ignore
+
+- lines:
+  - At the start of your Main Phase, you may kill 3 other friendly units and/or gear to score 1 point.
+  gives: !trigger
+    when: start_of_main
+    effect:
+      do: then
+      steps:
+      - do: kill
+        target:
+          what: unit_or_gear
+          whose: friendly
+          other: true
+      - do: kill
+        target:
+          what: unit_or_gear
+          whose: friendly
+          other: true
+      - do: kill
+        target:
+          what: unit_or_gear
+          whose: friendly
+          other: true
+      - do: score
+        points: 1
+    optional: true
+    condition:
+      is: count
+      count:
+        objects:
+          what: unit_or_gear
+          whose: friendly
+          other: true
+      min: 3
+
+- lines:
+  - When you play me, spend any number of buffs. For each buff spent, channel 1 rune exhausted.
+  gives: !trigger
+    when: played
+    effect:
+      do: up_to
+      count: 40
+      effect:
+        do: where
+        filter:
+          buffed: true
+        effect:
+          do: then
+          steps:
+          - do: remove_buff
+            target: friendly_unit
+          - do: channel
+            count: 1
+            exhausted: true
+
+- lines:
+  - Return any number of enemy Order ([Order]) units with total Might 5 or less to their owners' hands.
+  gives: !effect
+    do: up_to
+    count: 40
+    total_might: 5
+    effect:
+      do: where
+      filter:
+        domain: order
+      effect:
+        do: put
+        target: enemy_unit
+        to: hand
+
+- lines:
+  - Deal 5 damage split among units at a single battlefield.
+  gives: !effect
+    do: at_battlefield
+    effect:
+      do: split
+      from: me
+      target: any_unit_here
+      amount: 5
+
+- lines:
+  - Once each turn, while I'm at a battlefield, you may pay {1}[Rainbow] less to play a gear.
+  gives: !fields
+    cost_changes:
+    - what: gear
+      first: true
+      energy: -1
+      power: -1
+      condition:
+        is: at_battlefield
+        who: me
+
+- lines:
+  - When you play me, choose an opponent. They reveal their hand. You may pay 2 XP to choose a card from their hand. If you do, they discard that card and draw 1.
+  gives: !trigger
+    when: played
+    effect:
+      do: then
+      steps:
+      - do: chosen_player
+        side: enemy
+        effect:
+          do: reveal_hand
+      - do: pay_or
+        xp: 2
+        effect:
+          do: chosen_player
+          side: enemy
+          effect:
+            do: then
+            steps:
+            - do: reveal_hand
+              again: true
+              take: discard
+            - do: draw
+              count: 1
+        otherwise:
+          do: draw
+          count: 0
+
+- lines:
+  - When you conquer here, the next unit you play this turn has [Accelerate].
+  gives: !trigger
+    when: conquer
+    effect:
+      do: next_costs_less
+      play:
+        card_type: unit
+      this_turn: true
+      keywords:
+      - accelerate
+
+- lines:
+  - 'Exhaust: The next spell you play this turn deals 1 Bonus Damage.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: next_costs_less
+      play:
+        card_type: spell
+      this_turn: true
+      keywords:
+      - bonus-damage:1
+
+- lines:
+  - Each player chooses a unit they control. Kill the rest.
+  gives: !effect
+    do: then
+    steps:
+    - do: each_player
+      effect:
+        do: spare
+        target: friendly_unit
+    - do: the_rest
+
+- lines:
+  - When you play me, ready or exhaust a legend.
+  gives: !trigger
+    when: played
+    effect:
+      do: choose
+      one:
+      - do: chosen_player
+        side: any
+        effect:
+          do: ready_legend
+      - do: chosen_player
+        side: any
+        effect:
+          do: exhaust_legend
+
+- lines:
+  - When I move to a battlefield, give another friendly unit my keywords and +Might equal to my Might this turn.
+  gives: !trigger
+    when: move_to_battlefield
+    effect:
+      do: then
+      steps:
+      - do: give_keywords
+        keywords: []
+        target: other_friendly_unit
+        mine: true
+      - do: double_might
+        target: it
+        of: me
+
+- lines:
+  - For each friendly unit, you may spend its buff to ready it. Then buff all friendly units.
+  gives: !effect
+    do: then
+    steps:
+    - do: choose_on_resolve
+      effect:
+        do: up_to
+        count: 40
+        effect:
+          do: where
+          filter:
+            buffed: true
+          effect:
+            do: then
+            steps:
+            - do: remove_buff
+              target: friendly_unit
+            - do: ready
+              target: it
+    - do: each
+      group: friendly_unit
+      effect:
+        do: give_buff
+        target: any_unit
+
+- lines:
+  - When you defend at a battlefield, you may move me there.
+  gives: !trigger
+    when: you_defend
+    effect:
+      do: move
+      target: me
+      to: there
+    optional: true
+
+- lines:
+  - Move any number of enemy units with the same controller and a total Might of 8 or less to a single location.
+  gives: !effect
+    do: up_to
+    count: 40
+    total_might: 8
+    effect:
+      do: move
+      target: enemy_unit
+
+# Lines read by hand (rules: keyword.repeat.given, control.take, trigger.scored, trigger.you-draw).
+- lines:
+  - When my Might becomes 10 or more, empower me.
+  gives: !trigger
+    when:
+      might_reached: 10
+    effect:
+      do: empower
+
+- lines:
+  - While I'm in a showdown, your spells have [Repeat] {2}[Chaos].
+  gives: !fields
+    cost_changes:
+    - what: spell
+      condition:
+        is: showdown_here
+      gives_repeat:
+        energy: 2
+        power:
+        - chaos
+
+- lines:
+  - '[Rainbow], Exhaust: Give the next spell you play this turn [Repeat] equal to its cost.'
+  gives: !activated
+    energy: 0
+    power:
+    - any
+    exhaust: true
+    effect:
+      do: next_costs_less
+      play:
+        card_type: spell
+      this_turn: true
+      keywords:
+      - repeat-own-cost
+
+- lines:
+  - When you hold here, give your next spell this turn [Repeat] equal to its base cost.
+  gives: !trigger
+    when: hold
+    effect:
+      do: next_costs_less
+      play:
+        card_type: spell
+      this_turn: true
+      keywords:
+      - repeat-own-cost
+
+- lines:
+  - Your spells that choose me cost {1} or [Rainbow] less.
+  gives: !fields
+    cost_changes:
+    - what: spell
+      chooses_me: true
+      energy: -1
+      power: -1
+      either: true
+
+- lines:
+  - Opponents must pay {1}[Rainbow] to move one or more units to this battlefield.
+  gives: !fields
+    cost_changes:
+    - of: move
+      whose: enemy
+      here: true
+      energy: 1
+      power: 1
+
+- lines:
+  - When you play me or when I score, play a {1} Might Tentacle unit token from Bilgewater.
+  gives: !fields
+    triggers:
+    - when: played
+      effect:
+        do: token
+        token:
+          name: Tentacle
+          card_type: unit
+          might: 1
+        count: 1
+        choose: true
+    - when: scored
+      effect:
+        do: token
+        token:
+          name: Tentacle
+          card_type: unit
+          might: 1
+        count: 1
+        choose: true
+
+- lines:
+  - While your score is within 3 points of the Victory Score, your Gold [Add] an additional {1}.
+  gives: !keyword gold-adds-more
+
+- lines:
+  - Move an enemy unit from a battlefield to its base. Then, if there's an enemy unit alone at that battlefield, draw 1.
+  gives: !effect
+    do: then
+    steps:
+    - do: move
+      target: enemy_unit_at_battlefield
+      to: base
+    - do: if
+      condition:
+        is: enemy_alone_there
+        who: it
+      effect:
+        do: draw
+        count: 1
+
+- lines:
+  - When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1.
+  gives: !trigger
+    when: chosen_by_spell
+    effect:
+      do: draw
+      count: 1
+
+- lines:
+  - If a combat where you are the attacker ends in a tie, recall ALL units instead.
+  gives: !keyword tie-recalls-all
+
+- lines:
+  - While you control 7 or more runes, prevent all damage that enemy spells and abilities would deal to me.
+  gives: !aura
+    to: me
+    grant:
+      keywords:
+      - ward-enemy-effects
+    conditions:
+    - is: count
+      count: runes
+      min: 7
+
+- lines:
+  - Choose an enemy unit at a battlefield. Take control of it and recall it.
+  gives: !effect
+    do: take_control
+    target: enemy_unit_at_battlefield
+
+- lines:
+  - 'Disempower this, Exhaust: Choose a player. They gain control of this and recall it.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    disempower: true
+    effect:
+      do: chosen_player
+      side: any
+      effect:
+        do: take_control
+        target: me
+
+- lines:
+  - When you draw 1 or more cards with 9 or more other cards in your hand, discard your hand, kill this, and choose an opponent. They score 1 point.
+  gives: !trigger
+    when: you_draw
+    effect:
+      do: then
+      steps:
+      - do: discard
+        count: 40
+      - do: kill_self
+      - do: chosen_player
+        side: enemy
+        effect:
+          do: score
+          points: 1
+    condition:
+      is: count
+      count: cards_in_hand
+      min: 10
+
+- lines:
+  - At the end of your turn, reveal cards from the top of your Main Deck until you reveal a unit and banish it. Play it, ignoring its cost, and recycle the rest.
+  gives: !trigger
+    when: end_of_turn
+    effect:
+      do: reveal_until
+      what: unit
+
+- lines:
+  - You may exhaust your legend as an additional cost to play me.
+  gives: !fields
+    cost_action:
+      action:
+        do: exhaust_legend
+      optional: true
+
+- lines:
+  - When you play me, if you paid the additional cost, move any number of your units to an open battlefield.
+  gives: !trigger
+    when: played
+    effect:
+      do: up_to
+      count: 40
+      effect:
+        do: move
+        target: friendly_unit
+        to: open
+    condition:
+      is: paid_additional
+
+- lines:
+  - As you play me, choose Bird, Cat, Dog, or Poro. I gain that tag.
+  gives: !fields
+    gains_tag:
+    - Bird
+    - Cat
+    - Dog
+    - Poro
+
+- lines:
+  - The second time I move each turn, banish the top card of your Main Deck. Until your next Ending Phase, you may play that card.
+  gives: !trigger
+    when: move
+    effect:
+      do: dig
+      count: 1
+      take: permit
+      rest: banish
+    condition:
+      is: moves
+      who: me
+      times: 2
+
+- lines:
+  - This costs {2} less if you choose a Bird, Cat, Dog, or Poro.
+  gives: !fields
+    cost_changes:
+    - me: true
+      chooses_tags:
+      - Bird
+      - Cat
+      - Dog
+      - Poro
+      energy: -2
+
+- lines:
+  - Play a unit with cost no more than {2} and no more than [Rainbow] from your trash, ignoring its cost.
+  gives: !effect
+    do: where
+    filter:
+      max_energy: 2
+      max_power: 1
+    effect:
+      do: play
+      target: trash_unit
+      cost: ignore
+
+- lines:
+  - When you play me, you may kill a friendly gear. If you do, you may play a gear with Energy cost no more than {7} from hand this turn, ignoring its Energy cost.
+  gives: !trigger
+    when: played
+    effect:
+      do: if_you_do
+      action:
+        do: kill
+        target: friendly_gear
+      effect:
+        do: next_costs_less
+        energy: 7
+        play:
+          card_type: gear
+          max_energy: 7
+        this_turn: true
+    optional: true
+
+- lines:
+  - Return up to two cards with [Hidden] from your trash to your hand. You can hide ignoring costs this turn.
+  gives: !effect
+    do: then
+    steps:
+    - do: up_to
+      count: 2
+      effect:
+        do: where
+        filter:
+          keyword: hidden
+        effect:
+          do: put
+          target:
+            what: card
+            whose: friendly
+            at: trash
+          to: hand
+    - do: free_hides
+
+- lines:
+  - When you hold here, you may return your Chosen Champion from your trash to your Champion Zone if it is empty.
+  gives: !trigger
+    when: hold
+    effect:
+      do: return_champion
+    optional: true
+
+- lines:
+  - When a friendly unit moves from my location, I may be moved with it.
+  gives: !trigger
+    when:
+      on: move
+      who: friendly_unit
+    effect:
+      do: move
+      target: me
+      to: with_it
+    optional: true
+    condition:
+      is: left_my_place
+      who: it
+
+# Lines read by hand (rules: effect.picks, cost.any-amount, effect.reveal-top, effect.dig-opponent,
+# cost.by-cost-object, effect.replay).
+- lines:
+  - Choose an enemy unit. Deal 6 to it unless its controller has you draw 2.
+  gives: !effect
+    do: picks
+    by: enemy
+    one:
+    - do: deal
+      amount: 6
+      target: enemy_unit
+    - do: draw
+      count: 2
+
+- lines:
+  - Each other player chooses Cards or Runes. For each player that chooses Cards, you and that player each draw 1. For each player that chooses Runes, you and that player each channel 1 rune exhausted.
+  gives: !effect
+    do: picks
+    by: enemy
+    one:
+    - do: each_player
+      effect:
+        do: draw
+        count: 1
+    - do: each_player
+      effect:
+        do: channel
+        count: 1
+        exhausted: true
+
+- lines:
+  - '{1}, Exhaust: Choose an opponent. They guess a card type. Reveal the top card of your Main Deck. If it has that type, recycle it. Otherwise, draw it.'
+  gives: !activated
+    energy: 1
+    exhaust: true
+    effect:
+      do: picks
+      by: enemy
+      one:
+      - do: guess
+        what: unit
+      - do: guess
+        what: gear
+      - do: guess
+        what: spell
+
+- lines:
+  - Pay any amount of [Rainbow] to deal that much damage to all enemy units at a battlefield.
+  gives: !effect
+    do: at_battlefield
+    effect:
+      do: pay_any
+      power: true
+      effect:
+        do: each
+        group: enemy_unit_here
+        effect:
+          do: deal
+          amount: paid
+          target: any_unit
+
+- lines:
+  - 'Exhaust: [Reaction] — Pay any amount of [Rainbow] to [Add] that much Energy.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: pay_any
+      power: true
+      effect:
+        do: times
+        count: paid
+        effect:
+          do: add
+          energy: 1
+    reaction: true
+
+- lines:
+  - 'Exhaust: [Reaction] — Pay any amount of Energy to [Add] that much [Rainbow].'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: pay_any
+      effect:
+        do: times
+        count: paid
+        effect:
+          do: add
+          energy: 0
+          power:
+          - any
+    reaction: true
+
+- lines:
+  - Starting with the next player, each other player chooses a unit you don't control that hasn't been chosen for this spell. Kill those units.
+  gives: !effect
+    do: each_player
+    effect:
+      do: kill
+      target: friendly_unit
+    from_next: true
+    opponents: true
+
+- lines:
+  - You may kill a friendly unit as an additional cost to play me. If you do, I cost {1} less for each Energy it costs and [Order] less for each Power it costs.
+  gives: !fields
+    cost_action:
+      action:
+        do: kill
+        target: friendly_unit
+      optional: true
+    discounts:
+    - energy: 1
+      per: cost_energy
+    - power:
+      - order
+      per: cost_power
+
+- lines:
+  - When I attack, the defender must kill one of their units here.
+  gives: !trigger
+    when: attack
+    effect:
+      do: each_player
+      effect:
+        do: kill
+        target: friendly_unit_here
+      opponents: true
+
+- lines:
+  - As an additional cost to play me, kill a Bird, Cat, Dog, or Poro you control. You may play me to its battlefield (even if you don't have other units there).
+  gives: !fields
+    keywords:
+    - cost-first
+    - play-to-cost-place
+    cost_action:
+      action:
+        do: where
+        filter:
+          pet: true
+        effect:
+          do: kill
+          target: friendly_unit
+
+- lines:
+  - Play a unit from your trash that costs no more Energy and no more Power than the killed unit, ignoring its cost.
+  gives: !fields
+    keywords:
+    - cost-first
+    effect:
+      do: where
+      filter:
+        within_cost: true
+      effect:
+        do: play
+        target: trash_unit
+        cost: ignore
+
+- lines:
+  - When I defend, choose an enemy unit here and reveal the top 5 cards of your Main Deck. Deal 1 to that unit for each card with [Hidden] revealed this way, then recycle the revealed cards.
+  gives: !fields
+    triggers:
+    - when: defend
+      effect:
+        do: then
+        steps:
+        - do: reveal_top
+          count: 5
+          filter:
+            keyword: hidden
+        - do: deal
+          amount: revealed
+          target: enemy_unit_here
+
+- lines:
+  - At the start of your Beginning Phase, each player reveals the top card of their Main Deck. If you revealed a card with the lowest Energy cost, draw it. Recycle the rest.
+  gives: !trigger
+    when: start_of_turn
+    effect:
+      do: reveal_contest
+
+- lines:
+  - 'When I attack, reveal the top rune of your rune deck, then recycle it. Do one of the following based on its domain: • [Fury] — Deal 2 to an enemy unit here and 1 to all other enemy units here. • [Mind] — Draw 1. • [Order] — Stun an enemy unit.'
+  gives: !trigger
+    when: attack
+    effect:
+      do: reveal_rune
+      cases:
+      - domain: fury
+        effect:
+          do: choose_on_resolve
+          effect:
+            do: then
+            steps:
+            - do: deal
+              amount: 2
+              target: enemy_unit_here
+            - do: each
+              group:
+                what: unit
+                whose: enemy
+                at: here
+                other: true
+              effect:
+                do: deal
+                amount: 1
+                target: any_unit
+      - domain: mind
+        effect:
+          do: draw
+          count: 1
+      - domain: order
+        effect:
+          do: choose_on_resolve
+          effect:
+            do: stun
+            target: enemy_unit
+
+- lines:
+  - When I attack, you may reveal the top 2 cards of your Main Deck. You may play one. Then recycle the rest. If the played card is a unit, you may play it here.
+  gives: !trigger
+    when: attack
+    effect:
+      do: dig
+      count: 2
+      may: true
+      take: play
+      reveal: true
+      here: true
+    optional: true
+
+- lines:
+  - 'Look at the top 5 cards of your Main Deck. You may banish a unit or gear from among them and play it, reducing its Energy cost by {5}. Recycle the rest. Then you may do this: Empower it.'
+  gives: !effect
+    do: then
+    steps:
+    - do: dig
+      count: 5
+      what: unit_or_gear
+      may: true
+      take: play
+      reduce: 5
+    - do: do_this
+      optional: true
+      effect:
+        do: empower
+        target: it
+
+- lines:
+  - '{1}[Order], Exhaust: Kill a friendly unit. Look at the top 5 cards of your Main Deck. You may banish a unit from among them that has Might up to 1 more than the killed unit and play it, ignoring its cost. Then recycle the rest.'
+  gives: !activated
+    energy: 1
+    power:
+    - order
+    exhaust: true
+    effect:
+      do: then
+      steps:
+      - do: kill
+        target: friendly_unit
+      - do: dig
+        count: 5
+        what: unit
+        may: true
+        take: play_free
+        might_over_it: 1
+
+- lines:
+  - Each opponent reveals the top card of their Main Deck. Choose one and banish it, then play it, ignoring its cost. Then recycle the rest.
+  gives: !effect
+    do: dig
+    count: 1
+    take: play_free
+    reveal: true
+    opponent: true
+    they_reveal: true
+
+- lines:
+  - When you play me, reveal the top card of each opponent's Main Deck. Choose one and banish it, then play it, ignoring its cost. Recycle the rest.
+  gives: !trigger
+    when: played
+    effect:
+      do: dig
+      count: 1
+      take: play_free
+      reveal: true
+      opponent: true
+
+- lines:
+  - When I attack, you may pay [Mind] to play a card with [Hidden] from your hand here, ignoring its cost.
+  gives: !trigger
+    when: attack
+    effect:
+      do: pay
+      power:
+      - mind
+      effect:
+        do: choose_on_resolve
+        effect:
+          do: where
+          filter:
+            keyword: hidden
+          effect:
+            do: play
+            target:
+              what: card
+              whose: friendly
+              at: hand
+            cost: ignore
+            here: true
+    optional: true
+
+- lines:
+  - When you play me, you and each opponent may play a Gold gear token exhausted. For each opponent who did, you play a Gold gear token exhausted.
+  gives: !trigger
+    when: played
+    effect:
+      do: then
+      steps:
+      - do: token
+        token:
+          name: Gold
+          card_type: gear
+        count: 1
+        ready: false
+      - do: picks
+        by: enemy
+        one:
+        - do: then
+          steps:
+          - do: each_player
+            effect:
+              do: token
+              token:
+                name: Gold
+                card_type: gear
+              count: 1
+              ready: false
+            opponents: true
+          - do: token
+            token:
+              name: Gold
+              card_type: gear
+            count: 1
+            ready: false
+        - do: then
+          steps: []
+
+- lines:
+  - When you play this, banish all units from your trash.
+  gives: !trigger
+    when: played
+    effect:
+      do: each
+      group: trash_unit
+      effect:
+        do: put
+        target: trash_unit
+        to: banishment_kept
+
+- lines:
+  - 'Exhaust: Play a unit banished with this.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    effect:
+      do: choose_on_resolve
+      effect:
+        do: play
+        target: chosen_card
+
+- lines:
+  - 'When you play this or at the start of your Beginning Phase, [Burn 1]. When you burn a unit this way, do this: Give a friendly unit +Might equal to the burned card''s Might this turn.'
+  gives: !fields
+    triggers:
+    - when: played
+      effect:
+        do: burn
+        count: 1
+        unit:
+          do: do_this
+          effect:
+            do: might_by
+            amount: burned_might
+            target: friendly_unit
+    - when: start_of_turn
+      effect:
+        do: burn
+        count: 1
+        unit:
+          do: do_this
+          effect:
+            do: might_by
+            amount: burned_might
+            target: friendly_unit
+
+- lines:
+  - When you play me, if you paid the additional cost, ready me and give me +Might this turn equal to the Energy cost of the gear you returned.
+  gives: !trigger
+    when: played
+    effect:
+      do: then
+      steps:
+      - do: ready
+        target: me
+      - do: might_by
+        amount: cost_energy
+        target: me
+    condition:
+      is: paid_additional
+
+- lines:
+  - '[Chaos], Exhaust: Return a friendly unit to its owner''s hand. You may play a unit with less Might than that unit had, ignoring its cost.'
+  gives: !activated
+    energy: 0
+    power:
+    - chaos
+    exhaust: true
+    effect:
+      do: then
+      steps:
+      - do: put
+        target: friendly_unit
+        to: hand
+      - do: choose_on_resolve
+        effect:
+          do: may
+          effect:
+            do: play
+            target:
+              what: unit
+              whose: friendly
+              at: hand
+            cost: ignore
+            under: returned_might
+
+- lines:
+  - Choose a unit and an Equipment with the same controller. Attach that Equipment to that unit or detach that Equipment from that unit. Draw 1.
+  gives: !effect
+    do: then
+    steps:
+    - do: attach
+      target:
+        what: equipment
+      to: any_unit
+      or_detach: true
+    - do: draw
+      count: 1
+
+- lines:
+  - '[Calm]: [Action] — Choose a unit you control. Move me to its location and it to my original location. If it''s equipped, you may attach one of its Equipment to me. Use only once per turn.'
+  gives: !activated
+    energy: 0
+    power:
+    - calm
+    exhaust: false
+    once_per_turn: true
+    effect:
+      do: then
+      steps:
+      - do: swap_places
+        target: friendly_unit
+      - do: detach
+        target: it
+        may: true
+        to_me: true
+    action: true
+
+- lines:
+  - Your Equipment everywhere have [Quick-Draw].
+  gives: !fields
+    auras:
+    - to:
+        what: equipment
+        whose: friendly
+        at: everywhere
+      grant:
+        keywords:
+        - quick-draw
+
+- lines:
+  - Kill a unit at a battlefield. Then, if it had 3 Might or less, you may play this from your trash for [Rainbow].
+  gives: !effect
+    do: then
+    steps:
+    - do: kill
+      target: any_unit_at_battlefield
+    - do: if
+      condition:
+        is: passes
+        who: it
+        filter:
+          max_might: 3
+      effect:
+        do: replay
+        cost: any
+
+# Lines read by hand (rules: trigger.you-kill, buff.many, filter.or-paid, token.double,
+# cost.any-number, trigger.seen, keyword.hidden.for-energy, effect.pick-up).
+- lines:
+  - When you kill a stunned enemy unit, you may exhaust this to draw 1.
+  gives: !trigger
+    when:
+      on: you_kill
+      who: enemy_unit
+      where:
+        stunned: true
+    effect:
+      do: pay
+      exhaust: true
+      effect:
+        do: draw
+        count: 1
+    optional: true
+
+- lines:
+  - When you kill a unit with a spell, you may pay {1}[Fury] to play me from your trash.
+  gives: !trash_trigger
+    when:
+      on: you_kill_with_spell
+      who: any_unit
+    effect:
+      do: pay
+      energy: 1
+      power:
+      - fury
+      effect:
+        do: play
+        target: me
+        cost: ignore
+    optional: true
+
+- lines:
+  - I can have any number of buffs.
+  gives: !keyword many-buffs
+
+- lines:
+  - Choose an enemy unit at a battlefield with 3 Might or less. If you paid the additional cost, choose any enemy unit at a battlefield instead. Take control of it, exhaust it, and recall it.
+  gives: !fields
+    keywords:
+    - cost-first
+    effect:
+      do: where
+      filter:
+        max_might: 3
+        or_paid: true
+      effect:
+        do: then
+        steps:
+        - do: take_control
+          target: enemy_unit_at_battlefield
+        - do: exhaust
+          target: it
+
+- lines:
+  - Once each turn, if you would play a token unit while I'm at a battlefield, you may play that token and an additional copy of it instead.
+  gives: !keyword double-tokens
+
+- lines:
+  - As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by [Order] for each killed this way.
+  gives: !fields
+    cost_action:
+      action:
+        do: kill
+        target: friendly_unit
+      optional: true
+      any_number: true
+    discounts:
+    - power:
+      - order
+      per: cost_count
+
+- lines:
+  - As you play me, you may spend any number of buffs as an additional cost. Reduce my cost by [Body] for each buff you spend.
+  gives: !fields
+    cost_action:
+      action:
+        do: where
+        filter:
+          buffed: true
+        effect:
+          do: remove_buff
+          target: friendly_unit
+      optional: true
+      any_number: true
+    discounts:
+    - power:
+      - body
+      per: cost_count
+
+- lines:
+  - As you look at or reveal me from the top of your deck, you may banish me. If you do, you may play me for [Rainbow].
+  gives: !keyword seen-plays
+
+- lines:
+  - You may pay {1} to hide a card with [Hidden] instead of [Rainbow].
+  gives: !keyword hide-for-energy
+
+- lines:
+  - '{1}, Exhaust: Put a Teemo unit you own into your hand from your Champion Zone or the board.'
+  gives: !activated
+    energy: 1
+    exhaust: true
+    effect:
+      do: pick_up
+      tags:
+      - Teemo
+
+# Lines read by hand (rules: control.take-here, target.legend-unit-gear,
+# replacement.chosen-to-might, effect.killed-count).
+- lines:
+  - 'Discard 1, Exhaust: Choose a friendly unit. The next time it dies this turn, you may pay [Fury] to recall it exhausted instead.'
+  gives: !activated
+    energy: 0
+    exhaust: true
+    discard: 1
+    effect:
+      do: instead_of_dying
+      target: friendly_unit
+      effect:
+        do: pay
+        power:
+        - fury
+        effect:
+          do: then
+          steps:
+          - do: heal
+            target: it
+          - do: exhaust
+            target: it
+          - do: put
+            target: it
+            to: base
+
+- lines:
+  - Take control of an enemy unit at a battlefield. Ready it.
+  gives: !effect
+    do: then
+    steps:
+    - do: take_control
+      target: enemy_unit_at_battlefield
+      stay: true
+    - do: ready
+      target: it
+    - do: at_end_of_turn
+      effect:
+        do: return_control
+        target: it
+
+- lines:
+  - Lose control of that unit and recall it at end of turn.
+  gives: !fields {}
+
+- lines:
+  - When you play me, you may disempower something you control to empower a legend, unit, or gear.
+  gives: !trigger
+    when: played
+    effect:
+      do: if_you_do
+      cost: true
+      action:
+        do: where
+        filter:
+          empowered: true
+        effect:
+          do: disempower
+          target:
+            what: legend_unit_or_gear
+            whose: friendly
+      effect:
+        do: empower
+        target:
+          what: legend_unit_or_gear
+    optional: true
+
+- lines:
+  - '[Empowered][>] If a spell or ability that chooses me would stun me, give me -Might, or return me to hand, give me +3 Might instead.'
+  gives: !fields
+    empowered:
+      keywords:
+      - unshaken
+
+- lines:
+  - Kill any number of friendly Bomb tokens. At end of turn, play that many Bomb tokens to a single battlefield.
+  gives: !effect
+    do: then
+    steps:
+    - do: up_to
+      count: 6
+      effect:
+        do: where
+        filter:
+          token: true
+          tag: Bomb
+        effect:
+          do: kill
+          target: friendly_gear
+    - do: at_end_of_turn
+      effect:
+        do: at_battlefield
+        apart: true
+        effect:
+          do: times
+          count: killed
+          effect:
+            do: token
+            token:
+              name: Bomb
+              card_type: gear
+              keywords:
+              - deploy
+              triggers:
+              - when: dies
+                effect:
+                  do: then
+                  steps:
+                  - do: deal
+                    amount: 2
+                    target: enemy_unit_here
+                  - do: each
+                    group:
+                      what: gear
+                      whose: friendly
+                      at: here
+                      other: true
+                      where:
+                        tag: Bomb
+                    effect:
+                      do: kill
+                      target: any_unit_or_gear
+            count: 1
+            here: true
+
+# Lines read by hand (rules: cost.banish-self, replacement.peek-before-reveal, effect.owner-plays,
+# effect.recycle-rest, effect.spell-hits, turn.skip-draw, play.from-trash-any,
+# replacement.trash-to-banish, equipment.copies-text, effect.add-legend).
+- lines:
+  - '{3}[Mind], Banish this: Play all units banished with this, ignoring their costs.'
+  gives: !activated
+    energy: 3
+    power:
+    - mind
+    exhaust: false
+    banish_self: true
+    effect:
+      do: each
+      group:
+        what: unit
+        at: chosen
+      effect:
+        do: play
+        target: chosen_card
+        cost: ignore
+
+- lines:
+  - If you would reveal cards from a deck, look at the top card first. You may recycle it. Then reveal those cards.
+  gives: !keyword peek-before-reveal
+
+- lines:
+  - Choose a battlefield. An opponent reveals their hand. You may choose a unit from it. They play that unit to that battlefield, ignoring any and all costs. When they do, [Stun] it.
+  gives: !effect
+    do: at_battlefield
+    effect:
+      do: then
+      steps:
+      - do: chosen_player
+        side: enemy
+        effect:
+          do: reveal_hand
+          what: unit
+          may: true
+          take: owner_plays
+      - do: stun
+        target: it
+
+- lines:
+  - As an additional cost to play this, pay any amount of Power.
+  gives: !fields
+    any_power: true
+
+- lines:
+  - Banish that many units you control, then for each, its owner plays that unit back to the same location or to their base, ignoring its cost.
+  gives: !effect
+    do: then
+    steps:
+    - do: times
+      count: paid
+      effect:
+        do: choose_on_resolve
+        effect:
+          do: put
+          target: friendly_unit
+          to: banishment_kept
+    - do: each
+      group:
+        what: unit
+        at: chosen
+      effect:
+        do: its_controller
+        owner: true
+        effect:
+          do: play
+          target: chosen_card
+          cost: ignore
+          same_place: true
+          or_base: true
+
+- lines:
+  - Each player chooses 2 units, 2 gear, 2 runes, and 2 cards in their hands. Recycle the rest.
+  gives: !effect
+    do: then
+    steps:
+    - do: times
+      count: 2
+      effect:
+        do: each_player
+        effect:
+          do: spare
+          target: friendly_unit
+    - do: times
+      count: 2
+      effect:
+        do: each_player
+        effect:
+          do: spare
+          target: friendly_gear
+    - do: times
+      count: 2
+      effect:
+        do: each_player
+        effect:
+          do: spare
+          target:
+            what: rune
+            whose: friendly
+    - do: times
+      count: 2
+      effect:
+        do: each_player
+        effect:
+          do: spare
+          target:
+            what: card
+            whose: friendly
+            at: hand
+    - do: the_rest
+      recycle: true
+
+- lines:
+  - Deal 2 to a unit. Its controller may play this spell again for [Rainbow]. If they do, this deals 1 additional Bonus Damage for each time this spell has dealt damage this turn.
+  gives: !effect
+    do: then
+    steps:
+    - do: deal
+      amount:
+        plus: 2
+        count: spell_hits
+      target: any_unit
+    - do: replay
+      cost: any
+      by_target: true
+
+- lines:
+  - When you play this, banish your hand and trash, then [Burn 7].
+  gives: !trigger
+    when: played
+    effect:
+      do: then
+      steps:
+      - do: each
+        group:
+          what: card
+          whose: friendly
+          at: hand
+        effect:
+          do: put
+          target:
+            what: card
+            whose: friendly
+            at: hand
+          to: banishment
+      - do: each
+        group:
+          what: card
+          whose: friendly
+          at: trash
+        effect:
+          do: put
+          target:
+            what: card
+            whose: friendly
+            at: trash
+          to: banishment
+      - do: burn
+        count: 7
+
+- lines:
+  - Skip your Draw Phase.
+  gives: !keyword skip-draw
+
+- lines:
+  - You may play cards from your trash.
+  gives: !keyword play-from-trash
+
+- lines:
+  - If a card would go to your trash from anywhere other than your Main Deck, banish it instead.
+  gives: !keyword trash-to-banish
+
+- lines:
+  - As this is attached to a unit, copy that unit's text to this Equipment's effect text for as long as this is attached to it.
+  gives: !keyword copies-text
+
+- lines:
+  - If Neeko is in your deck, choose 3 different legends in addition to your starting legend.
+  gives: !keyword extra-legends
+
+- lines:
+  - When you play me, choose one of those legends and add it to your Legend Zone while I'm on the board.
+  gives: !trigger
+    when: played
+    effect:
+      do: choose_legend
+

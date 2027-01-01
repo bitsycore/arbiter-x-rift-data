@@ -1,0 +1,115 @@
+legend: Shen, Eye of Twilight
+decks: 2
+cards:
+- card: Charm
+  share: 100
+  copies: 2.0
+- card: Disciple of Shen
+  share: 100
+  copies: 3.0
+- card: Discipline
+  share: 100
+  copies: 2.5
+- card: Kennen, Keeper of Balance
+  share: 100
+  copies: 1.5
+- card: Ki Barrier
+  share: 100
+  copies: 1.5
+- card: Loyal Poro
+  share: 100
+  copies: 2.0
+- card: Mournful Witness
+  share: 100
+  copies: 3.0
+- card: Shen, Scourge of Shadows
+  share: 100
+  copies: 1.5
+- card: Affectionate Poro
+  share: 50
+  copies: 1.0
+- card: B.F. Sword
+  share: 50
+  copies: 2.0
+- card: Back Off
+  share: 50
+  copies: 3.0
+- card: Blitzcrank, Impassive
+  share: 50
+  copies: 1.0
+- card: Block
+  share: 50
+  copies: 1.0
+- card: Defy
+  share: 50
+  copies: 3.0
+- card: Dragon Form
+  share: 50
+  copies: 1.0
+- card: Field Musicians
+  share: 50
+  copies: 2.0
+- card: Hand Hammer
+  share: 50
+  copies: 2.0
+- card: Hidden Blade
+  share: 50
+  copies: 1.0
+- card: Hunting Blind
+  share: 50
+  copies: 2.0
+- card: Keeper of Law
+  share: 50
+  copies: 2.0
+- card: Lacerate
+  share: 50
+  copies: 1.0
+- card: Noxian Emissary
+  share: 50
+  copies: 2.0
+- card: Pakaa Protector
+  share: 50
+  copies: 2.0
+- card: Resonating Strike
+  share: 50
+  copies: 1.0
+- card: Sacred Protector
+  share: 50
+  copies: 2.0
+- card: Scuttle Crab
+  share: 50
+  copies: 2.0
+- card: Serene Ascetic
+  share: 50
+  copies: 2.0
+- card: Shadow Dash
+  share: 50
+  copies: 1.0
+- card: Shen, Kinkou
+  share: 50
+  copies: 1.0
+- card: Shen, Leader of the Kinkou Order
+  share: 50
+  copies: 1.0
+- card: Soulspinner
+  share: 50
+  copies: 2.0
+- card: Steel Paws
+  share: 50
+  copies: 1.0
+- card: Trevor Snoozebottom
+  share: 50
+  copies: 3.0
+- card: Twilight Shroud
+  share: 50
+  copies: 1.0
+- card: Vi, Peacekeeper
+  share: 50
+  copies: 3.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 6.5
+- card: Order Rune
+  share: 100
+  copies: 5.5

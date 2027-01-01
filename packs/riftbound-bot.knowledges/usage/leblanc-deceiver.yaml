@@ -1,0 +1,73 @@
+legend: LeBlanc, Deceiver
+decks: 2
+cards:
+- card: B.F. Sword
+  share: 100
+  copies: 1.0
+- card: Black Rose Dignitary
+  share: 100
+  copies: 1.0
+- card: Cull the Weak
+  share: 100
+  copies: 3.0
+- card: Deathgrip
+  share: 100
+  copies: 3.0
+- card: Glasc Mixologist
+  share: 100
+  copies: 3.0
+- card: Hidden Blade
+  share: 100
+  copies: 2.5
+- card: Honest Broker
+  share: 100
+  copies: 2.0
+- card: Karthus, Eternal
+  share: 100
+  copies: 3.0
+- card: Kennen, Keeper of Balance
+  share: 100
+  copies: 1.5
+- card: Ki Barrier
+  share: 100
+  copies: 1.0
+- card: LeBlanc, Fragmented
+  share: 100
+  copies: 1.0
+- card: Mirror Image
+  share: 100
+  copies: 2.5
+- card: Ruined Rex
+  share: 100
+  copies: 3.0
+- card: Sacrifice
+  share: 100
+  copies: 1.5
+- card: Soaring Scout
+  share: 100
+  copies: 3.0
+- card: Thousand-Tailed Watcher
+  share: 100
+  copies: 2.0
+- card: Vi, Peacekeeper
+  share: 100
+  copies: 1.5
+- card: Watchful Sentry
+  share: 100
+  copies: 3.0
+- card: Chakram Dancer
+  share: 50
+  copies: 1.0
+- card: Sprite Fountain
+  share: 50
+  copies: 1.0
+- card: Stupefy
+  share: 50
+  copies: 1.0
+runes:
+- card: Mind Rune
+  share: 100
+  copies: 4.0
+- card: Order Rune
+  share: 100
+  copies: 8.0

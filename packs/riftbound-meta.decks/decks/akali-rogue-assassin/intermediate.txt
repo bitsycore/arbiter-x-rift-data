@@ -1,0 +1,41 @@
+# source: https://decklab.es/en/riftbound/guides/cheap-riftbound-decks/
+# event or product: Deck Lab budget guide 'Cheapest Riftbound Decks' (store guide; updated 2026-11-20)
+# date: 2026-11-20
+# level: 2
+# placement: n/a (budget guide list)
+# note: Deck Lab is a shop selling these decks
+
+Legend
+1 Akali, Rogue Assassin
+
+Champion
+1 Akali, Silent
+
+Main Deck
+3 Eager Drakehound
+2 Legion Rearguard
+2 Chemtech Enforcer
+3 Sharkling
+2 Noxus Hopeful
+2 Baccai Reaper
+2 Arena Kingpin
+3 Hextech Ray
+3 Cleave
+2 Blood Rush
+2 Smite
+3 Mournful Witness
+2 Lonely Poro
+2 Wielder of Water
+2 Clockwork Keeper
+2 Back Off
+1 Feral Strength
+1 Twilight Shroud
+
+Battlefields
+1 Back-Alley Bar
+1 Windswept Hillock
+1 Void Gate
+
+Rune Pool
+7 Fury Rune
+5 Calm Rune

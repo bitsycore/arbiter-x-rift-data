@@ -1,0 +1,47 @@
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-348/
+# event or product: Budapest Showdown 2026 (545 players; placement data by TopDeck.gg, credit TopDeck.gg)
+# date: 2026-11-28/29
+# level: 2
+# placement: 348th (lower-placing budget pick)
+# note: legal under the 2026-11-23 Standard ban list (checked)
+
+Legend
+1 Jhin, Virtuoso
+
+Champion
+1 Jhin, Meticulous Killer
+
+Main Deck
+3 Forecaster
+2 Inferna
+3 Mischievous Marai
+2 Bilgewater Tracker
+3 Noxus Hopeful
+3 Ferrous Forerunner
+2 Thousand-Tailed Watcher
+1 Clocktower Guardian
+2 The Empyrean
+3 Stupefy
+3 Temporal Breach
+3 Curtain Call
+3 Deadly Flourish
+2 Rocket Barrage
+3 Promising Future
+1 Sprite Burst
+
+Battlefields
+1 Hunters' Circle
+1 Rockfall Path
+1 The Candlelit Sanctum
+
+Rune Pool
+4 Fury Rune
+8 Mind Rune
+
+Sideboard
+2 Decree of Insight
+2 Decree of Rage
+1 Bilgewater Tracker
+2 Sprite Burst
+2 Thermo Beam
+1 Singularity

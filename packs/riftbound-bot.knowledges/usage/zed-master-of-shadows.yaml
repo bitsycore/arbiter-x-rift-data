@@ -1,0 +1,154 @@
+legend: Zed, Master of Shadows
+decks: 3
+cards:
+- card: Traveling Merchant
+  share: 100
+  copies: 2.7
+- card: Death Mark
+  share: 67
+  copies: 1.5
+- card: Gust
+  share: 67
+  copies: 2.0
+- card: Noxus Hopeful
+  share: 67
+  copies: 3.0
+- card: Perfect Execution
+  share: 67
+  copies: 2.0
+- card: Star-Crossed
+  share: 67
+  copies: 1.5
+- card: Zed, From the Shadows
+  share: 67
+  copies: 1.0
+- card: Zed, Without a Sound
+  share: 67
+  copies: 1.5
+- card: Abandon
+  share: 33
+  copies: 1.0
+- card: Acceptable Losses
+  share: 33
+  copies: 1.0
+- card: Battering Ram
+  share: 33
+  copies: 3.0
+- card: Bedeviling Stranger
+  share: 33
+  copies: 2.0
+- card: Bewitching Spirit
+  share: 33
+  copies: 2.0
+- card: Blade Twirler
+  share: 33
+  copies: 3.0
+- card: Boots of Swiftness
+  share: 33
+  copies: 2.0
+- card: Bushwhack
+  share: 33
+  copies: 1.0
+- card: Detonate
+  share: 33
+  copies: 3.0
+- card: Edge of Night
+  share: 33
+  copies: 3.0
+- card: Falling Star
+  share: 33
+  copies: 2.0
+- card: Fizz, Trickster
+  share: 33
+  copies: 1.0
+- card: Gust Monk
+  share: 33
+  copies: 2.0
+- card: Katarina, Reckless
+  share: 33
+  copies: 3.0
+- card: Kinkou Lifeblade
+  share: 33
+  copies: 3.0
+- card: Mel, Defiant Soul
+  share: 33
+  copies: 1.0
+- card: Mischievous Marai
+  share: 33
+  copies: 2.0
+- card: Morgana, Vindictive
+  share: 33
+  copies: 1.0
+- card: Pack of Wonders
+  share: 33
+  copies: 3.0
+- card: Punching Poro
+  share: 33
+  copies: 3.0
+- card: Pyke, Returned
+  share: 33
+  copies: 3.0
+- card: Ravenbloom Prefect
+  share: 33
+  copies: 1.0
+- card: Rek'Sai, Breacher
+  share: 33
+  copies: 3.0
+- card: Ride the Wind
+  share: 33
+  copies: 2.0
+- card: Runeblade Anvil
+  share: 33
+  copies: 3.0
+- card: Ruthless Strike
+  share: 33
+  copies: 3.0
+- card: Seal of Rage
+  share: 33
+  copies: 3.0
+- card: Shadow Assassin
+  share: 33
+  copies: 3.0
+- card: Shadow Fiend
+  share: 33
+  copies: 2.0
+- card: Shadow Order Disciple
+  share: 33
+  copies: 3.0
+- card: Shadowblade Lurker
+  share: 33
+  copies: 3.0
+- card: Switcheroo
+  share: 33
+  copies: 2.0
+- card: Treasure Trove
+  share: 33
+  copies: 3.0
+- card: Twilight Reveler
+  share: 33
+  copies: 1.0
+- card: Twilight Step
+  share: 33
+  copies: 2.0
+- card: Up from the Deep
+  share: 33
+  copies: 2.0
+- card: Vex, Apathetic
+  share: 33
+  copies: 2.0
+- card: Vi, Destructive
+  share: 33
+  copies: 2.0
+- card: Void Seeker
+  share: 33
+  copies: 1.0
+- card: Wind and Ghosts
+  share: 33
+  copies: 1.0
+runes:
+- card: Chaos Rune
+  share: 100
+  copies: 6.7
+- card: Fury Rune
+  share: 100
+  copies: 5.3

@@ -1,0 +1,58 @@
+legend: K'Sante, Pride of Nazumah
+decks: 1
+cards:
+- card: Akali, Silent
+  share: 100
+  copies: 3.0
+- card: Back Off
+  share: 100
+  copies: 2.0
+- card: Block
+  share: 100
+  copies: 2.0
+- card: Charm
+  share: 100
+  copies: 2.0
+- card: Defy
+  share: 100
+  copies: 3.0
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: First Mate
+  share: 100
+  copies: 2.0
+- card: K'Sante, Dauntless
+  share: 100
+  copies: 1.0
+- card: Mutated Mouser
+  share: 100
+  copies: 2.0
+- card: Nazuman Ntofo
+  share: 100
+  copies: 3.0
+- card: Ntofo Strikes
+  share: 100
+  copies: 3.0
+- card: Pit Rookie
+  share: 100
+  copies: 3.0
+- card: Punch First
+  share: 100
+  copies: 3.0
+- card: Rengar, Trophy Hunter
+  share: 100
+  copies: 3.0
+- card: Ruin Runner
+  share: 100
+  copies: 2.0
+- card: Scuttle Crab
+  share: 100
+  copies: 3.0
+runes:
+- card: Body Rune
+  share: 100
+  copies: 6.0
+- card: Calm Rune
+  share: 100
+  copies: 6.0

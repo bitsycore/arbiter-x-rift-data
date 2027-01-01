@@ -1,0 +1,52 @@
+# source: https://riftwatch.gg/decks/los-angeles-showdown-november-6/
+# event or product: Gen.G Los Angeles Showdown 2026 (721 players; list posted by the player on X)
+# date: 2026-11-21/22
+# level: 4
+# placement: 6th (Top 8)
+# note: played before the 2026-11-23 ban list; checked: no banned card in it
+
+Legend
+1 Vi, Piltover Enforcer
+
+Champion
+1 Vi, Peacekeeper
+
+Main Deck
+3 Gem Jammer
+3 Honest Broker
+3 Trifarian Captain
+1 Bilgewater Tracker
+1 Grim Apothecary
+2 Kennen, Keeper of Balance
+2 Pyke, Dockside Butcher
+2 Rek'Sai, Breacher
+1 Rengar, Pouncing
+1 Shen, Kinkou
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+1 Rengar, Unseen
+2 Cleave
+1 Deathgrip
+2 Falling Star
+2 Hidden Blade
+1 Salvage
+2 Long Sword
+3 Hextech Gauntlets
+
+Battlefields
+1 Packed Amphitheater
+1 The Candlelit Sanctum
+1 Vilemaw's Lair
+
+Rune Pool
+7 Fury Rune
+5 Order Rune
+
+Sideboard
+2 Decree of Rage
+1 Deathgrip
+1 Decree of Unity
+1 Falling Star
+1 Salvage
+2 Bilgewater Tracker
+2 Imperial Decree

@@ -1,0 +1,100 @@
+legend: Lillia, Bashful Bloom
+decks: 3
+cards:
+- card: Battle Preparations
+  share: 100
+  copies: 2.0
+- card: Defy
+  share: 100
+  copies: 2.7
+- card: Discipline
+  share: 100
+  copies: 3.0
+- card: Lillia, Fae Fawn
+  share: 100
+  copies: 1.0
+- card: Ravenbloom Student
+  share: 100
+  copies: 3.0
+- card: Smoke and Mirrors
+  share: 100
+  copies: 3.0
+- card: Sprite Fountain
+  share: 100
+  copies: 2.3
+- card: Stupefy
+  share: 100
+  copies: 3.0
+- card: Twilight Shroud
+  share: 100
+  copies: 1.3
+- card: Charm
+  share: 67
+  copies: 2.0
+- card: Consult the Past
+  share: 67
+  copies: 2.0
+- card: Frigid Jewel
+  share: 67
+  copies: 3.0
+- card: Hunker Down
+  share: 67
+  copies: 3.0
+- card: Irelia, Fervent
+  share: 67
+  copies: 3.0
+- card: Life from Stone
+  share: 67
+  copies: 3.0
+- card: Scuttle Crab
+  share: 67
+  copies: 2.0
+- card: Back Off
+  share: 33
+  copies: 1.0
+- card: Blastcone Fae
+  share: 33
+  copies: 1.0
+- card: Brutalizer
+  share: 33
+  copies: 2.0
+- card: En Garde
+  share: 33
+  copies: 2.0
+- card: Heart of Dark Ice
+  share: 33
+  copies: 1.0
+- card: Invigorating Bloom
+  share: 33
+  copies: 1.0
+- card: Lilting Lullaby
+  share: 33
+  copies: 1.0
+- card: Lonely Poro
+  share: 33
+  copies: 2.0
+- card: Mask of Foresight
+  share: 33
+  copies: 3.0
+- card: Resonating Strike
+  share: 33
+  copies: 1.0
+- card: Smoke Screen
+  share: 33
+  copies: 1.0
+- card: Sprite Burst
+  share: 33
+  copies: 2.0
+- card: Tomb-Raider Barbara
+  share: 33
+  copies: 1.0
+- card: Unchecked Power
+  share: 33
+  copies: 1.0
+runes:
+- card: Calm Rune
+  share: 100
+  copies: 6.7
+- card: Mind Rune
+  share: 100
+  copies: 5.3

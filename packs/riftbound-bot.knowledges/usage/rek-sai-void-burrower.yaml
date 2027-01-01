@@ -1,0 +1,88 @@
+legend: Rek'Sai, Void Burrower
+decks: 2
+cards:
+- card: Blood Rush
+  share: 100
+  copies: 2.5
+- card: Carrion Dredger
+  share: 100
+  copies: 3.0
+- card: Cleave
+  share: 100
+  copies: 2.0
+- card: Cull the Weak
+  share: 100
+  copies: 3.0
+- card: Faithful Manufactor
+  share: 100
+  copies: 2.5
+- card: Falling Star
+  share: 100
+  copies: 3.0
+- card: Imperial Decree
+  share: 100
+  copies: 3.0
+- card: Inferna
+  share: 100
+  copies: 3.0
+- card: Noxian Emissary
+  share: 100
+  copies: 2.0
+- card: Noxus Hopeful
+  share: 100
+  copies: 3.0
+- card: Rek'Sai, Breacher
+  share: 100
+  copies: 1.0
+- card: Bilgewater Tracker
+  share: 50
+  copies: 2.0
+- card: Concert Poster
+  share: 50
+  copies: 1.0
+- card: Daring Poro
+  share: 50
+  copies: 1.0
+- card: Dragon Form
+  share: 50
+  copies: 1.0
+- card: Escaped Grayback
+  share: 50
+  copies: 2.0
+- card: Hidden Blade
+  share: 50
+  copies: 1.0
+- card: Honest Broker
+  share: 50
+  copies: 3.0
+- card: Hunting Dog
+  share: 50
+  copies: 3.0
+- card: Lingering Animus
+  share: 50
+  copies: 1.0
+- card: Long Sword
+  share: 50
+  copies: 1.0
+- card: Rengar, Pouncing
+  share: 50
+  copies: 1.0
+- card: Salvage
+  share: 50
+  copies: 1.0
+- card: Undertitan
+  share: 50
+  copies: 3.0
+- card: Vanguard Captain
+  share: 50
+  copies: 1.0
+- card: Void Rush
+  share: 50
+  copies: 2.0
+runes:
+- card: Fury Rune
+  share: 100
+  copies: 6.5
+- card: Order Rune
+  share: 100
+  copies: 5.5

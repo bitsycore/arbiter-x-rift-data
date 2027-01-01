@@ -1,0 +1,41 @@
+# source: https://riftwatch.gg/sets/starter-decks/jinx-champion-deck/
+# event or product: Origins Champion Deck: Jinx (official Riot preconstructed deck)
+# date: 2025-10-31 (release)
+# level: 1
+# placement: n/a (preconstructed)
+# legality: riftwatch marks Rhasa the Sunderer, Fight or Flight, Scrapheap and Reaver's Row as banned in Standard Constructed
+# cross-checked 2026-12-13 against https://riftbound.gg/decks/jinx-champion-deck-5h3b4/
+
+Legend
+1 Jinx, Loose Cannon
+
+Champion
+1 Jinx, Demolitionist
+
+Main Deck
+3 Chemtech Enforcer
+3 Traveling Merchant
+1 Vi, Destructive
+2 Cemetery Attendant
+3 Flame Chompers
+3 Raging Soul
+2 Blazing Scorcher
+2 Undercover Agent
+3 Brazen Buccaneer
+1 Magma Wurm
+1 Rhasa the Sunderer
+3 Gust
+3 Fight or Flight
+2 Get Excited!
+2 Void Seeker
+2 Fading Memories
+3 Scrapheap
+
+Battlefields
+1 Reaver's Row
+1 Targon's Peak
+1 Zaun Warrens
+
+Rune Pool
+6 Chaos Rune
+6 Fury Rune
